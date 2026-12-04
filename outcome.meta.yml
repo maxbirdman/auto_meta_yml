@@ -1,4 +1,4 @@
-# Update: 2026-12-03 18:41
+# Update: 2026-12-04 23:45
 allow-lan: false
 dns:
   enable: true
@@ -18,27 +18,129 @@ log-level: warning
 mixed-port: 7890
 mode: rule
 proxies:
-- cipher: aes-256-gcm
-  name: '[1ms] 🇺🇸[www.v2nodes.com] ss-US-1615... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.128.66.32
-  type: ss
-- alpn:
-  - http/1.1
-  name: '[1ms] 🇸🇬[www.v2nodes.com] vless-SG-1... #4'
-  network: ws
+- name: '[5ms] 🇩🇪DE_2|4.4MB/s'
   port: 443
-  server: 104.16.148.244
-  servername: freeceshi6.frii.site
+  server: 172.64.69.89
+  skip-cert-verify: true
   tls: true
+  type: http
+  udp: true
+- name: '[5ms] 🇳🇱NL_2|2.3MB/s'
+  network: ws
+  port: 2095
+  server: render.com
+  tls: false
   type: vless
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  udp: true
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
   ws-opts:
     headers:
-      Host: freeceshi6.frii.site
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NETfp=chrome
-- name: '[2ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_1'
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
+    path: /
+    v2ray-http-upgrade: true
+- name: '[5ms] 🇸🇬[www.v2nodes.com] vless-SG-3...'
+  network: ws
+  port: 2052
+  server: 104.18.109.147
+  tls: false
+  type: vless
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  ws-opts:
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+    path: /Telegram-XV2ry2?ed=2048
+- name: '[5ms] 🇸🇬[www.v2nodes.com] vless-SG-9...'
+  network: ws
+  port: 8080
+  server: 104.26.13.31
+  servername: ip.sb
+  tls: false
+  type: vless
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  ws-opts:
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+    path: /
+- name: '[5ms] US_speednode_0027'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[5ms] 🏳[www.v2nodes.com] vless- #13'
+  network: ws
+  port: 2083
+  server: www.visa.com
+  servername: v4-77j.pages.dev
+  tls: true
+  type: vless
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  ws-opts:
+    headers:
+      Host: v4-77j.pages.dev
+    path: /fp=chrome
+- client-fingerprint: chrome
+  encryption: none
+  name: '[5ms] 🇩🇪DE_8|3.5MB/s'
+  network: xhttp
+  port: 443
+  server: render.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: ecffe5b3-14b2-4ecf-9fb5-98b9de1bcffd
+  xhttp-opts:
+    host: germ2-orng-hi-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
+    mode: stream-one
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: germ2-orng-hi-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '[5ms] 🇺🇸US_1|1.0MB/s'
+  network: ws
+  port: 443
+  server: qqqqqqq.33-02.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  ws-opts:
+    headers:
+      Host: qqqqqqq.33-02.kdns.fr
+    path: /WszDPCAg5aSGUcUART0iRzqa
+    v2ray-http-upgrade: true
+  servername: qqqqqqq.33-02.kdns.fr
+- client-fingerprint: chrome
+  encryption: none
+  name: '[6ms] 🇫🇮[www.v2nodes.com] vless-FI-1... #2'
+  network: ws
+  port: 443
+  server: 202.166.187.132
+  servername: f.yoptybla.ru
+  tls: true
+  type: vless
+  uuid: 8be20011-59b1-4118-91ed-83e8e6b662cd
+  ws-opts:
+    headers:
+      Host: f.yoptybla.ru
+    path: /
+- name: '[6ms] 🇸🇬[www.v2nodes.com] vless-SG-2...'
+  network: ws
+  port: 2083
+  server: 172.67.74.177
+  servername: edge.yzkvm.top
+  tls: true
+  type: vless
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  ws-opts:
+    headers:
+      Host: edge.yzkvm.top
+    path: /fp=chrome
+- name: '[6ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_1'
   server: 104.17.18.26
   port: 80
   type: vmess
@@ -53,7 +155,58 @@ proxies:
     headers:
       Host: a.109420.xyz
   udp: true
-- name: '[2ms] 🏳[www.v2nodes.com] trojan-'
+- name: '[6ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_2'
+  server: 104.26.8.44
+  port: 80
+  type: vmess
+  uuid: 5180444a-4756-43b4-960b-49eb9052e4e8
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: a.109420.xyz
+  udp: true
+- name: '[6ms] [VMess] 🇺🇸 _US_美国_5'
+  server: 104.21.75.246
+  port: 80
+  type: vmess
+  uuid: c458695d-6908-45c3-9512-e0c46418454c
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sbl2.shabijichang.com
+  udp: true
+- name: '[7ms] 🇱🇰[www.v2nodes.com] vless-LK-7...'
+  network: ws
+  port: 8080
+  server: 104.18.37.228
+  tls: false
+  type: vless
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+    path: /
+- name: '[7ms] 美国-002 |1.9MB/s|GPT|YT-GB|NF|D+'
+  type: trojan
+  network: ws
+  server: 160.153.136.238
+  port: 2096
+  password: 5a2c16f9
+  skip-cert-verify: true
+  sni: snippets.kkii.eu.org
+  ws-opts:
+    path: '%2FTelegram%F0%9F%87%A8%F0%9F%87%B3WangCai2'
+- name: '[9ms] 🇸🇬[www.v2nodes.com] trojan-SG-...'
   network: ws
   password: '123456'
   port: 2096
@@ -65,131 +218,7 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
     path: /
-- name: '[2ms] US_speednode_0027'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-  network: ws
-  port: 8443
-  server: 172.64.154.113
-  servername: freeceshi6.frii.site
-  tls: true
-  type: vless
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  ws-opts:
-    headers:
-      Host: freeceshi6.frii.site
-    path: /proxyip=ProxyIP.JP.CMLiussss.netfp=chrome
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '[2ms] 🇸🇬[www.v2nodes.com] vless-SG'
-  network: ws
-  port: 443
-  server: 172.64.154.211
-  servername: freeceshi6.frii.site
-  tls: true
-  type: vless
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  ws-opts:
-    headers:
-      Host: freeceshi6.frii.site
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-- client-fingerprint: chrome
-  name: '[2ms] 🇺🇸US_10|1.0MB/s'
-  network: ws
-  port: 2083
-  server: 104.17.171.60
-  servername: vlso5.1d.mom
-  tls: true
-  type: vless
-  udp: true
-  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
-  ws-opts:
-    headers:
-      Host: vlso5.1d.mom
-      User-Agent: Mozilla/5.0 (Windows NT 6.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.80 Safari/537.36
-    path: /socks5=888:888@hkip.1d.mom:1080
-- name: '[2ms] 🇩🇪DE_2|2.1MB/s'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: chrome
-  name: '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-2... #2'
-  network: ws
-  port: 8443
-  server: 172.64.154.113
-  servername: freeceshi6.frii.site
-  tls: true
-  type: vless
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  ws-opts:
-    headers:
-      Host: freeceshi6.frii.site
-    path: /proxyip=ProxyIP.JP.CMLiussss.net
-- name: '[2ms] 🇩🇪DE_9|2.0MB/s'
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-2...'
-  network: ws
-  port: 2052
-  server: 104.18.109.147
-  tls: false
-  type: vless
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  ws-opts:
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-    path: /Telegram-XV2ry2?ed=2048
-- name: '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  network: ws
-  port: 2053
-  server: 104.16.244.34
-  servername: cffq.pages.dev
-  tls: true
-  type: vless
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
-  ws-opts:
-    headers:
-      Host: cffq.pages.dev
-    path: /?ed=2560fp=chrome
-- client-fingerprint: chrome
-  name: '[2ms] 🇺🇸US_3|2.9MB/s'
-  network: ws
-  password: 19877587-ed94-4033-88cd-4ac50a5e8718
-  port: 443
-  server: 104.18.153.182
-  skip-cert-verify: false
-  sni: dimskiee.biz.id
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/40.0.2214.115 Safari/537.36
-    path: /WangCai-8
-- name: '[3ms] 美国-002 |1.9MB/s|GPT|YT-GB|NF|D+'
-  type: trojan
-  network: ws
-  server: 160.153.136.238
-  port: 2096
-  password: 5a2c16f9
-  skip-cert-verify: true
-  sni: snippets.kkii.eu.org
-  ws-opts:
-    path: '%2FTelegram%F0%9F%87%A8%F0%9F%87%B3WangCai2'
-- name: '[4ms] 德国-002 |1.4MB/s|GPT|YT-US|NF|D+|GM'
+- name: '[9ms] 德国-002 |1.4MB/s|GPT|YT-US|NF|D+|GM'
   type: trojan
   network: ws
   server: 188.244.122.238
@@ -201,7 +230,294 @@ proxies:
     headers:
       Host: snippets.kkii.eu.org
     path: '%2FTelegram%F0%9F%87%A8%F0%9F%87%B3WangCai2'
-- name: '[8ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-209.126.84.189:443'
+- name: '[14ms] 🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+  network: ws
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  port: 8443
+  server: www.wto.org
+  skip-cert-verify: true
+  sni: jiangjc.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: jiangjc.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '[22ms] 🇸🇬[www.v2nodes.com] vless-SG-8...'
+  network: ws
+  port: 2083
+  server: www.visa.com
+  servername: v4-77j.pages.dev
+  tls: true
+  type: vless
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  ws-opts:
+    headers:
+      Host: v4-77j.pages.dev
+    path: /
+- client-fingerprint: firefox
+  name: '[24ms] 🇪🇸 西班牙 | ESP #1'
+  network: xhttp
+  port: 443
+  server: cdn-411225.poiskfilma.org
+  servername: cdn-411225.poiskfilma.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: ab92c3c2-8ffa-4818-a54b-d901b00e348b
+  xhttp-opts:
+    host: cdn-411225.poiskfilma.org
+    mode: packet-up
+    path: /assets-sync-7f9dbe2a/
+    sc-max-each-post-bytes: 16384
+    sc-min-posts-interval-ms: 10
+- cipher: aes-256-gcm
+  name: '[25ms] 🇺🇸[www.v2nodes.com] ss-US-1615...'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 137.184.89.151
+  type: ss
+- client-fingerprint: firefox
+  name: '[29ms] 🇨🇦 加拿大 | CAN #1'
+  network: xhttp
+  port: 443
+  server: cdn-411946.poiskfilma.org
+  servername: cdn-411946.poiskfilma.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: ab92c3c2-8ffa-4818-a54b-d901b00e348b
+  xhttp-opts:
+    host: cdn-411946.poiskfilma.org
+    mode: packet-up
+    path: /assets-sync-7f9dbe2a/
+    sc-max-each-post-bytes: 16384
+    sc-min-posts-interval-ms: 10
+- name: '[29ms] 🇺🇸US_4|2.3MB/s'
+  password: ''
+  port: 9443
+  server: 38.95.111.226
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[29ms] 🇺🇸US_11|3.1MB/s'
+  password: ''
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: '[29ms] 🇺🇸US_13|1.9MB/s'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[29ms] 🇺🇸US_7|1.4MB/s'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sni: 138.199.35.219
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[29ms] SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080'
+  type: ssr
+  server: 107.151.182.253
+  port: 8080
+  password: 14fFPrbezE3HDZzsMOr6
+  cipher: rc4-md5
+  protocol: origin
+  obfs: plain
+- name: '[29ms] 🇳🇱 荷兰 | NLD #4'
+  network: ws
+  port: 2095
+  server: render.com
+  tls: false
+  type: vless
+  udp: true
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  ws-opts:
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
+    path: /
+- name: '[29ms] 🇺🇸US_18|3.3MB/s'
+  password: ''
+  port: 9002
+  server: 138.199.35.208
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: '[29ms] 🇺🇸US_12|2.5MB/s'
+  password: ''
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: '[30ms] 🇺🇸US_6|1.4MB/s'
+  password: ''
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[30ms] 🇺🇸US_5|1.7MB/s'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sni: 138.199.35.198
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[30ms] 🇺🇸US_17|1.3MB/s'
+  password: None
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- cipher: aes-256-gcm
+  name: '[30ms] 🏳[www.v2nodes.com] ss- #6'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.150.152.38
+  type: ss
+- name: '[30ms] VMESS-美国>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-support.zoom.us:8080'
+  type: vmess
+  server: support.zoom.us
+  port: 8080
+  uuid: 44e57485-eccc-46ef-808f-cd17ac810018
+  alterId: 0
+  cipher: auto
+  network: ws
+  servername: node4.rtxconfigz.com
+  http-opts: {}
+  h2-opts: {}
+  skip-cert-verify: true
+  ws-opts:
+    path: /@Malinda6104
+    headers:
+      HOST: node4.rtxconfigz.com
+- name: '[31ms] 🇺🇸US_10|3.2MB/s'
+  password: l1tlrdx52v
+  port: 62000
+  server: 66.253.2.69
+  skip-cert-verify: true
+  type: socks5
+  username: u_rb1dba2
+  udp: true
+- name: '[31ms] 🇺🇸US_16|2.8MB/s'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- client-fingerprint: random
+  name: '[36ms] 🇺🇸 美国 | USA #1'
+  network: ws
+  port: 443
+  server: 144.34.171.49
+  servername: vpn.pokertool.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9e8ad642-c786-489a-b9b1-22379821fce8
+  ws-opts:
+    headers:
+      Host: vpn.pokertool.site
+    path: /ws-70a22f9c78d4cfa9
+- name: '[37ms] 🇸🇬[www.v2nodes.com] vless-SG #4'
+  network: ws
+  port: 443
+  server: kozel.cc.cd
+  servername: kozel.cc.cd
+  tls: true
+  type: vless
+  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+  ws-opts:
+    headers:
+      Host: kozel.cc.cd
+    path: /118.151.222.66=17317fp=chromefp=chrome
+- name: '[39ms] VMESS-美国>日本-NF解锁日本地区非自制剧-ChatGPT-YouTube-t1.620720.xyz:8443'
+  type: vmess
+  server: t1.620720.xyz
+  port: 8443
+  uuid: 516d8a7a-3f0b-41d3-bad0-246116381516
+  alterId: 0
+  cipher: auto
+  network: ws
+  http-opts: {}
+  h2-opts: {}
+  tls: true
+  skip-cert-verify: true
+  ws-opts:
+    path: /
+    headers:
+      Host: t1.620720.xyz
+- name: '[40ms] VMESS-未知>澳大利亚-NF解锁澳大利亚自制剧-ChatGPT-TikTok-YouTube-sy4.620720.xyz:443'
+  type: vmess
+  server: sy4.620720.xyz
+  port: 443
+  uuid: 516d8a7a-3f0b-41d3-bad0-246116381516
+  alterId: 0
+  cipher: auto
+  network: ws
+  http-opts: {}
+  h2-opts: {}
+  tls: true
+  skip-cert-verify: true
+  ws-opts:
+    path: /
+    headers:
+      Host: sy4.620720.xyz
+- client-fingerprint: chrome
+  name: '[41ms] 🇸🇬[www.v2nodes.com] vless-SG-7...'
+  network: ws
+  port: 443
+  server: kozel.cc.cd
+  servername: kozel.cc.cd
+  tls: true
+  type: vless
+  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+  ws-opts:
+    headers:
+      Host: kozel.cc.cd
+    path: /118.151.222.66=17317fp=chrome
+- name: '[43ms] 🇺🇸US_15|2.9MB/s'
+  password: ''
+  port: 9443
+  server: 198.44.137.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: '[47ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-209.126.84.189:443'
   type: vmess
   server: 209.126.84.189
   port: 443
@@ -216,50 +532,25 @@ proxies:
     path: /vmessws
     headers:
       Host: 209.126.84.189
-- client-fingerprint: chrome
-  name: '[9ms] 🇸🇬[www.v2nodes.com] vless-SG-8...'
-  network: ws
-  port: 2083
-  server: www.visa.com
-  servername: v4-77j.pages.dev
-  tls: true
-  type: vless
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  ws-opts:
-    headers:
-      Host: v4-77j.pages.dev
-    path: /
-- client-fingerprint: chrome
-  name: '[11ms] 🇩🇪DE_6|3.1MB/s'
-  network: ws
-  port: 2053
-  server: 172.67.65.56
-  servername: whitecreeper.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 099244b9-2168-4dbd-870e-cbbe9d6eb573
-  ws-opts:
-    headers:
-      Host: whitecreeper.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1610 Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
-    path: /proxyip=ProxyIP.SG.CMLiussss.Net
-  xudp: true
-- client-fingerprint: unsafe
-  encryption: none
-  name: '[11ms] 🇯🇵[www.v2nodes.com] vless-JP-1... #1'
+- name: '[47ms] 🏳[www.v2nodes.com] vless- #12'
   network: ws
   port: 443
-  server: 104.18.153.10
-  servername: jp3.yohototo.top
+  server: 789156.xyz
+  servername: 789156.xyz
   tls: true
   type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 5f11c240-89df-494c-9c81-8b619023bb58
   ws-opts:
     headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
-- name: '[12ms] VMESS-未知>美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-hgtrojan.zabc.net:2083'
+      Host: 789156.xyz
+    path: /fp=chromefp=chrome
+- cipher: aes-256-gcm
+  name: '[50ms] 🇺🇸[www.v2nodes.com] ss-US-1615... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.128.66.32
+  type: ss
+- name: '[54ms] VMESS-未知>美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-hgtrojan.zabc.net:2083'
   type: vmess
   server: hgtrojan.zabc.net
   port: 2083
@@ -277,518 +568,56 @@ proxies:
     headers:
       HOST: hgtrojan.zabc.net
 - alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '[12ms] 🇸🇬[www.v2nodes.com] vless-SG-3... #1'
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: '[57ms] 🇩🇪DE_7|3.3MB/s'
   network: ws
   port: 443
-  server: 104.16.148.244
-  servername: freeceshi6.frii.site
-  tls: true
-  type: vless
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  ws-opts:
-    headers:
-      Host: freeceshi6.frii.site
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-- name: '[15ms] 🇨🇦CA_1|1000KB/s'
-  port: 443
-  server: 206.223.183.13
-  skip-cert-verify: true
-  tls: true
-  type: http
-- encryption: none
-  name: '[18ms] 🇳🇱NL_13|1.6MB/s'
-  network: ws
-  port: 8080
-  server: 188.114.97.6
-  type: vless
-  udp: true
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-  ws-opts:
-    headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
-    path: /138.2.74.219-28616
-  xudp: true
-- name: '[19ms] 🇸🇬[www.v2nodes.com] vless-SG-9...'
-  network: ws
-  port: 8080
-  server: 104.26.13.31
-  servername: ip.sb
-  tls: false
-  type: vless
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  ws-opts:
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-    path: /
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.oJ09AKdAXxeT1XVH9VHp4x9eQv1dDo6l2BKRNUa48Tw
-  name: '[19ms] 🇩🇪DE_4|1.2MB/s'
-  network: xhttp
-  port: 2087
-  server: 172.67.159.250
-  servername: hybo.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 23b08c57-de3b-4486-ae6e-4256d6009260
-  xhttp-opts:
-    host: hybo.ir
-    mode: auto
-    path: /
-  xudp: true
-- client-fingerprint: chrome
-  name: '[19ms] 🇩🇪DE_18|3.2MB/s'
-  network: ws
-  port: 443
-  server: 172.67.67.178
-  servername: rayan-007.nastaran.dpdns.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
-  ws-opts:
-    headers:
-      Host: rayan-007.nastaran.dpdns.org
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.106 Safari/537.36
-    path: /
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: '[19ms] 🇳🇱NL_8|2.8MB/s'
-  network: ws
-  port: 443
-  server: 188.114.97.6
-  servername: dfsuporte.garena.com.ex33r.eu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4bde8d55-d91c-45e9-9b36-e6448a194527
-  ws-opts:
-    headers:
-      Host: dfsuporte.garena.com.ex33r.eu.cc
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.162 Safari/537.36
-    path: /sg-amz
-  xudp: true
-- client-fingerprint: chrome
-  name: '[19ms] 🇩🇪DE_17|2.9MB/s'
-  network: ws
-  port: 443
-  server: 172.67.67.178
-  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
-  tls: true
-  type: vless
-  udp: true
-  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
-  ws-opts:
-    headers:
-      Host: rAyAn-007.nAsTaRaN.DpDnS.OrG
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: ''
-  xudp: true
-- name: '[19ms] SS-美国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-23.95.76.59:990'
-  type: ss
-  server: 23.95.76.59
-  port: 990
-  password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
-  cipher: chacha20-ietf-poly1305
-- encryption: none
-  name: '[19ms] 🇳🇱NL_18|3.4MB/s'
-  network: ws
-  port: 8080
-  server: 104.21.70.21
-  type: vless
-  udp: true
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-  ws-opts:
-    headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
-      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.7 (KHTML, like Gecko) Chrome/7.0.517.44 Safari/534.7
-    path: /138.2.74.219-28616
-  xudp: true
-- name: '[19ms] 🇨🇦[www.v2nodes.com] trojan-CA-...'
-  network: ws
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  port: 8443
-  server: www.wto.org
-  skip-cert-verify: true
-  sni: jiangjc.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: jiangjc.pages.dev
-    path: /
-- name: '[19ms] 🇺🇸US_6|1.3MB/s'
-  port: 443
-  server: 149.88.21.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- client-fingerprint: chrome
-  encryption: none
-  name: '[20ms] 🇩🇪DE_7|2.4MB/s'
-  network: ws
-  port: 443
-  server: 104.24.30.89
-  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
-  tls: true
-  type: vless
-  udp: true
-  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
-  ws-opts:
-    headers:
-      Host: rayan-007.nastaran.dpdns.org
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-J500M Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /
-  xudp: true
-- name: '[21ms] SS-阿塞拜疆-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-45.154.204.7:990'
-  type: ss
-  server: 45.154.204.7
-  port: 990
-  password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
-  cipher: chacha20-ietf-poly1305
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: ios
-  encryption: none
-  name: '[22ms] 🇩🇪DE_11|3.6MB/s'
-  network: ws
-  port: 443
-  server: 172.67.67.89
-  servername: 1.proxy2.us.ci.
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-  ws-opts:
-    headers:
-      Host: 1.proxy2.us.ci.
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.100 Safari/537.36
-    path: /?ed=2560
-  xudp: true
-- cipher: aes-256-gcm
-  name: '[22ms] 🇨🇦[www.v2nodes.com] ss-CA-1538...'
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.12.127
-  type: ss
-- cipher: aes-256-gcm
-  name: '[22ms] 🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
-  password: g5MeD6Ft3CWlJId
-  port: 5003
-  server: 51.222.155.32
-  type: ss
-- cipher: aes-256-gcm
-  name: '[23ms] 🇨🇦[www.v2nodes.com] ss-CA-1558...'
-  password: Y6R9pAtvxxzmGC
-  port: 5000
-  server: 51.222.200.165
-  type: ss
-- cipher: aes-256-gcm
-  name: '[23ms] 🇨🇦[www.v2nodes.com] ss-CA-1546...'
-  password: Y6R9pAtvxxzmGC
-  port: 5601
-  server: 51.222.155.113
-  type: ss
-- name: '[24ms] SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-23.95.75.146:443'
-  type: ss
-  server: 23.95.75.146
-  port: 443
-  password: NDRySIABARbErNIVsCNVkyYAHiBzhveT
-  cipher: chacha20-ietf-poly1305
-- cipher: aes-256-gcm
-  name: '[24ms] 🇨🇦[www.v2nodes.com] ss-CA-1545...'
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.79.49.116
-  type: ss
-- cipher: aes-256-gcm
-  name: '[25ms] 🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
-  password: cdBIDV42DCwnfIN
-  port: 8118
-  server: 51.79.85.185
-  type: ss
-- cipher: aes-256-gcm
-  name: '[25ms] 🇨🇦[www.v2nodes.com] ss-CA-1557...'
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.222.136.236
-  type: ss
-- alpn:
-  - http/1.1
-  client-fingerprint: unsafe
-  name: '[26ms] 🇳🇱NL_17|2.3MB/s'
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  servername: senflarelink-node-2ott2x.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  ws-opts:
-    headers:
-      Host: senflarelink-node-2ott2x.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/52.0.2743.116 Safari/537.36
-    path: /flow=
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '[26ms] 🇳🇱NL_19|1.3MB/s'
-  network: ws
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  port: 443
-  server: 104.21.79.17
+  server: 204.12.225.226
   skip-cert-verify: false
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-  type: trojan
+  tls: true
+  type: vmess
   udp: true
+  uuid: ee716238-0808-4db5-a6be-145dab475114
   ws-opts:
     headers:
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J710F Build/NRD90M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
-    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- client-fingerprint: firefox
-  name: '[26ms] 🇺🇸 美国 | USA #14'
-  network: xhttp
-  port: 443
-  server: 104.21.24.238
-  servername: d.666866666.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  xhttp-opts:
-    host: d.666866666.xyz
-    path: /nD2OP0o6gTVDnxlb
-- client-fingerprint: chrome
-  name: '[26ms] 🇳🇱NL_22|2.1MB/s'
-  network: ws
-  port: 443
-  server: 172.67.141.182
-  servername: 6qwoom7kdrcoan3ui4ra5dy.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: ce440dcf-e570-4a50-af37-bf588ee8a988
-  ws-opts:
-    headers:
-      Host: 6qwoom7kdrcoan3ui4ra5dy.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.87 Safari/537.36
-    path: /vl/KSPdmco70dfoXFS292o2Nv6yPt?ed=2560#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+      Host: avgobeat.org
+    path: /linkvws
   xudp: true
-- name: '[27ms] [VMess] 🇺🇸 _US_美国_5'
-  server: 104.21.75.246
-  port: 80
-  type: vmess
-  uuid: c458695d-6908-45c3-9512-e0c46418454c
+  packet-encoding: xudp
+  servername: avgobeat.org
+- alpn:
+  - ''
   alterId: 0
   cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sbl2.shabijichang.com
-  udp: true
-- client-fingerprint: firefox
-  encryption: none
-  name: '[29ms] 🇨🇦CA_2|2.4MB/s'
+  name: '[57ms] 🇺🇸 美国 | USA #7'
   network: ws
   port: 443
-  server: 172.67.219.189
-  servername: cdn4.salamfox.ir
+  server: US032010.westmgreen.com
+  servername: US032010.westmgreen.com
+  skip-cert-verify: true
   tls: true
-  type: vless
-  udp: true
-  uuid: d027b485-4e11-4485-9d0f-2ef1f1129eff
-  ws-opts:
-    headers:
-      Host: cdn4.salamfox.ir
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.117 Safari/537.36
-    path: /d027b485-4e11-4485-9d0f-2ef1f1129eff
-  xudp: true
-- cipher: aes-256-gcm
-  name: '[31ms] 🇨🇦[www.v2nodes.com] ss-CA-1559...'
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.141.125
-  type: ss
-- name: '[32ms] VMESS-未知>澳大利亚-NF解锁澳大利亚自制剧-ChatGPT-TikTok-YouTube-sy4.620720.xyz:443'
   type: vmess
-  server: sy4.620720.xyz
-  port: 443
-  uuid: 516d8a7a-3f0b-41d3-bad0-246116381516
-  alterId: 0
-  cipher: auto
-  network: ws
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
+  udp: true
+  uuid: 9fbdc725-5523-457c-a6f6-923073237162
   ws-opts:
-    path: /
     headers:
-      Host: sy4.620720.xyz
-- name: '[44ms] 🇺🇸US_4|1.4MB/s'
-  password: l1tlrdx52v
-  port: 62000
-  server: 66.253.2.69
-  type: socks5
-  username: u_rb1dba2
+      Host: US032010.westmgreen.com
+    path: /wes
 - cipher: aes-256-gcm
-  name: '[45ms] 🏳[www.v2nodes.com] ss- #12'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.150.152.38
+  name: '[59ms] 🇺🇸[www.v2nodes.com] ss-US-1551...'
+  password: kDWvXYZoTBcGkC4
+  port: 8881
+  server: 15.204.246.108
   type: ss
 - cipher: aes-256-gcm
-  name: '[46ms] 🇺🇸[www.v2nodes.com] ss-US-1615...'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 137.184.89.151
+  name: '[59ms] 🇺🇸[www.v2nodes.com] ss-US-1539...'
+  password: faBAoD54k87UJG7
+  port: 2375
+  server: 15.204.247.124
   type: ss
-- name: '[46ms] SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080'
-  type: ssr
-  server: 107.151.182.253
-  port: 8080
-  password: 14fFPrbezE3HDZzsMOr6
-  cipher: rc4-md5
-  protocol: origin
-  obfs: plain
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '[47ms] 🇺🇸 美国 | USA #12'
-  network: xhttp
-  port: 443
-  server: qq.99944444.xyz
-  servername: qq.99944444.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
-  xhttp-opts:
-    host: qq.99944444.xyz
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- name: '[48ms] 🏳[www.v2nodes.com] vless- #9'
-  network: ws
-  port: 443
-  server: 789156.xyz
-  servername: 789156.xyz
-  tls: true
-  type: vless
-  uuid: 5f11c240-89df-494c-9c81-8b619023bb58
-  ws-opts:
-    headers:
-      Host: 789156.xyz
-    path: /fp=chromefp=chrome
-- name: '[49ms] 🇲🇽MX_1|3.4MB/s'
-  password: VvUAFi2E
-  port: 62000
-  server: 72.57.228.87
-  skip-cert-verify: true
-  type: socks5
-  username: UBXich0K
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '[51ms] 🇺🇸 美国 | USA #9'
-  network: xhttp
-  port: 443
-  server: qqqqqqqq.99944444.xyz
-  servername: qqqqqqqq.99944444.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
-  xhttp-opts:
-    host: qqqqqqqq.99944444.xyz
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- name: '[51ms] VMESS-美国>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-support.zoom.us:8080'
-  type: vmess
-  server: support.zoom.us
-  port: 8080
-  uuid: 44e57485-eccc-46ef-808f-cd17ac810018
-  alterId: 0
-  cipher: auto
-  network: ws
-  servername: node4.rtxconfigz.com
-  http-opts: {}
-  h2-opts: {}
-  skip-cert-verify: true
-  ws-opts:
-    path: /@Malinda6104
-    headers:
-      HOST: node4.rtxconfigz.com
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '[53ms] 🇺🇸 美国 | USA #5'
-  network: xhttp
-  port: 443
-  server: qqqq.99944444.xyz
-  servername: qqqq.99944444.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
-  xhttp-opts:
-    host: qqqq.99944444.xyz
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- client-fingerprint: chrome
-  name: '[54ms] 🇺🇸 美国 | USA #4'
-  network: xhttp
-  port: 443
-  server: d.666866666.xyz
-  servername: d.666866666.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  xhttp-opts:
-    host: d.666866666.xyz
-    mode: auto
-    path: /nD2OP0o6gTVDnxlb
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '[54ms] 🇺🇸 美国 | USA #18'
-  network: xhttp
-  port: 443
-  server: qqqqqqq.99944444.xyz
-  servername: qqqqqqq.99944444.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
-  xhttp-opts:
-    host: qqqqqqq.99944444.xyz
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- name: '[57ms] 🇺🇸US_5|2.5MB/s'
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[58ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c14.waimaojd.com:443'
+- name: '[59ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c14.waimaojd.com:443'
   type: vmess
   server: cg1c14.waimaojd.com
   port: 443
@@ -805,29 +634,169 @@ proxies:
     path: /api/v1/graphql
     headers:
       HOST: cg1c14.waimaojd.com
-- name: '[59ms] 🇺🇸US_11|2.8MB/s'
-  port: 9002
-  server: 138.199.35.195
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '[60ms] 🇺🇸 美国 | USA #6'
+  network: http
+  port: 52080
+  server: 172.245.106.236
   skip-cert-verify: true
-  tls: true
-  type: http
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '[60ms] 🇺🇸 美国 | USA #7'
-  network: xhttp
-  port: 443
-  server: qqqqqq.99944444.xyz
-  servername: qqqqqq.99944444.xyz
-  tls: true
-  type: vless
+  tls: false
+  type: vmess
   udp: true
-  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
-  xhttp-opts:
-    host: qqqqqq.99944444.xyz
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- name: '[62ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c01.waimaojd.com:443'
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- name: '[62ms] SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-23.95.75.146:443'
+  type: ss
+  server: 23.95.75.146
+  port: 443
+  password: NDRySIABARbErNIVsCNVkyYAHiBzhveT
+  cipher: chacha20-ietf-poly1305
+- name: '[63ms] 🇺🇸US_9|3.3MB/s'
+  password: 75bPoRcB
+  port: 62000
+  server: 216.132.114.27
+  skip-cert-verify: true
+  type: socks5
+  username: JzufiJ62
+  udp: true
+- name: '[63ms] SS-美国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-23.95.76.59:990'
+  type: ss
+  server: 23.95.76.59
+  port: 990
+  password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+  cipher: chacha20-ietf-poly1305
+- cipher: aes-256-gcm
+  name: '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1559...'
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.141.125
+  type: ss
+- cipher: aes-256-gcm
+  name: '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1546...'
+  password: Y6R9pAtvxxzmGC
+  port: 5601
+  server: 51.222.155.113
+  type: ss
+- cipher: aes-256-gcm
+  name: '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
+  password: g5MeD6Ft3CWlJId
+  port: 5003
+  server: 51.222.155.32
+  type: ss
+- name: '[65ms] SS-阿塞拜疆-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-45.154.204.7:990'
+  type: ss
+  server: 45.154.204.7
+  port: 990
+  password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+  cipher: chacha20-ietf-poly1305
+- cipher: aes-256-gcm
+  name: '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1545...'
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 51.79.49.116
+  type: ss
+- cipher: aes-256-gcm
+  name: '[65ms] 🏳[www.v2nodes.com] ss- #1'
+  password: cdBIDV42DCwnfIN
+  port: 8118
+  server: 51.79.85.185
+  type: ss
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '[66ms] 🇺🇸 美国 | USA #5'
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- name: '[66ms] VMESS-加拿大-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-51.79.102.253:80'
+  type: vmess
+  server: 51.79.102.253
+  port: 80
+  uuid: 58fe1542-5290-40ad-815a-77707a81afe5
+  alterId: 0
+  cipher: auto
+  network: ws
+  servername: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
+  http-opts: {}
+  h2-opts: {}
+  skip-cert-verify: true
+  ws-opts:
+    path: /IOebhLMhl1CTbFHbL95myfRX2
+    headers:
+      HOST: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
+- cipher: aes-256-gcm
+  name: '[66ms] 🇨🇦[www.v2nodes.com] ss-CA-1558...'
+  password: Y6R9pAtvxxzmGC
+  port: 5000
+  server: 51.222.200.165
+  type: ss
+- name: '[67ms] 🇲🇽MX_2|2.8MB/s'
+  password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.87
+  skip-cert-verify: true
+  type: socks5
+  username: UBXich0K
+  udp: true
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '[67ms] 🇺🇸US_2|3.7MB/s'
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- name: '[67ms] 🇲🇽MX_3|2.3MB/s'
+  password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.30
+  skip-cert-verify: true
+  type: socks5
+  username: UBXich0K
+  udp: true
+- name: '[69ms] 🇲🇽MX_1|1.9MB/s'
+  password: lcFa8dTH
+  port: 62000
+  server: 94.194.165.32
+  skip-cert-verify: true
+  type: socks5
+  username: QyVdo5ks
+  udp: true
+- cipher: aes-256-gcm
+  name: '[69ms] 🇨🇦[www.v2nodes.com] ss-CA-1538...'
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.12.127
+  type: ss
+- name: '[69ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c01.waimaojd.com:443'
   type: vmess
   server: cg1c01.waimaojd.com
   port: 443
@@ -843,28 +812,7 @@ proxies:
     path: /api/v1/graphql
     headers:
       Host: cg1c01.waimaojd.com
-- client-fingerprint: firefox
-  name: '[65ms] 🇺🇸 美国 | USA #2'
-  network: xhttp
-  port: 443
-  server: 172.67.221.9
-  servername: ddddddd.666866666.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  xhttp-opts:
-    host: ddddddd.666866666.xyz
-    path: /nD2OP0o6gTVDnxlb
-- name: '[69ms] 🇺🇸US_9|2.3MB/s'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: '[82ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c04.waimaojd.com:443'
+- name: '[70ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c04.waimaojd.com:443'
   type: vmess
   server: cg1c04.waimaojd.com
   port: 443
@@ -881,7 +829,7 @@ proxies:
     path: /api/v1/graphql
     headers:
       HOST: cg1c04.waimaojd.com
-- name: '[86ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c07.waimaojd.com:443'
+- name: '[77ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c07.waimaojd.com:443'
   type: vmess
   server: cg1c07.waimaojd.com
   port: 443
@@ -897,804 +845,21 @@ proxies:
     path: /api/v1/graphql
     headers:
       Host: cg1c07.waimaojd.com
-- cipher: aes-256-gcm
-  name: '[86ms] 🇬🇧[www.v2nodes.com] ss-GB-1615...'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 142.202.51.22
-  type: ss
-- name: '[88ms] IE_speednode_0009'
-  port: 443
-  server: 34.249.214.108
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: '[90ms] 🏳[www.v2nodes.com] ss- #6'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.176.206.9
-  type: ss
-- cipher: aes-256-gcm
-  name: '[90ms] 🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.120.221
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '[92ms] 🇺🇸[www.v2nodes.com] ss-US-1620...'
-  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
-  port: 42878
-  server: 23.230.52.119
-  type: ss
-- name: '[93ms] IE_speednode_0010'
-  port: 443
-  server: 18.200.158.139
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: '[94ms] 🇬🇧[www.v2nodes.com] ss-GB-1616...'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.202.215
-  type: ss
-- cipher: aes-128-gcm
-  name: '[95ms] 🇬🇧[www.v2nodes.com] ss-GB-9184...'
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.181
-  type: ss
-- cipher: aes-256-gcm
-  name: '[95ms] 🏳[www.v2nodes.com] ss- #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.27
-  type: ss
-- cipher: aes-256-gcm
-  name: '[96ms] 🏳[www.v2nodes.com] ss- #5'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.201.129
-  type: ss
-- cipher: aes-256-gcm
-  name: '[97ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.22
-  type: ss
-- name: '[98ms] 🇳🇱[www.v2nodes.com] vless-NL-1...'
+- client-fingerprint: random
+  name: '[80ms] 🇯🇵 日本 | JPN #1'
   network: ws
   port: 443
-  server: 91.215.43.114
-  servername: session.stream-stars.org
+  server: www.visa.com.hk
+  servername: jp-osa.862400.xyz
   tls: true
   type: vless
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  udp: true
+  uuid: fbef0181-7398-41da-9862-98344df04ad4
   ws-opts:
     headers:
-      Host: session.stream-stars.org
-    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd
-- name: '[98ms] 🇬🇧GB_2|2.3MB/s'
-  port: 443
-  server: 37.120.233.50
-  skip-cert-verify: true
-  tls: true
-  type: http
-- cipher: aes-128-gcm
-  name: '[98ms] 🏳[www.v2nodes.com] ss- #7'
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.178
-  type: ss
-- cipher: aes-256-gcm
-  name: '[99ms] 🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.241.19.29
-  type: ss
-- name: '[99ms] GB_speednode_0008'
-  port: 443
-  server: 212.102.63.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: '[99ms] 🇬🇧[www.v2nodes.com] ss-GB-1247...'
-  password: RexnBgU7EV5ADxG
-  port: 7001
-  server: 94.156.250.148
-  type: ss
-- name: '[100ms] NL_speednode_0016'
-  password: 'null'
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- cipher: aes-256-gcm
-  name: '[100ms] 🇫🇷[www.v2nodes.com] ss-FR-1616...'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.22
-  type: ss
-- name: '[100ms] NL_speednode_0015'
-  password: 'null'
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[101ms] 🇳🇱NL_21|2.6MB/s'
-  password: None
-  port: 443
-  server: 51.158.243.91
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: '[101ms] NL_speednode_0014'
-  port: 443
-  server: 149.36.51.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[101ms] 🇩🇪DE_16|3.2MB/s'
-  network: ws
-  port: 8080
-  server: 104.25.0.1
-  servername: nautica-cff.kloningstrife002.workers.dev
-  type: vless
-  udp: true
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-  ws-opts:
-    headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
-    path: /138.2.74.219-28616
-  xudp: true
-- name: '[102ms] NL_speednode_0021'
-  password: None
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[102ms] NL_speednode_0020'
-  password: None
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: '[102ms] 🇳🇱[www.v2nodes.com] ss-NL-1614...'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.241.19.36
-  type: ss
-- name: '[102ms] FR_speednode_0007'
-  port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[103ms] NL_speednode_0022'
-  port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: firefox
-  name: '[103ms] 🇨🇿[www.v2nodes.com] vless-CZ-1...'
-  network: ws
-  port: 2083
-  server: 144.31.174.2
-  servername: onecloudstream.com
-  tls: true
-  type: vless
-  uuid: 7933fe1d-c948-4bd5-87b7-b4ba530cf3c4
-  ws-opts:
-    path: /vless-ws
-- cipher: aes-256-gcm
-  name: '[103ms] 🏳[www.v2nodes.com] ss- #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.110
-  type: ss
-- cipher: aes-256-gcm
-  name: '[103ms] 🏳[www.v2nodes.com] ss- #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.175
-  type: ss
-- name: '[104ms] NL_speednode_0019'
-  password: None
-  port: 9002
-  server: 84.17.47.149
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[104ms] DK_speednode_0006'
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[104ms] NL_speednode_0017'
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '[104ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #3'
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.203
-  type: ss
-- name: '[105ms] NL_speednode_0018'
-  password: 'null'
-  port: 9002
-  server: 84.17.47.147
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '[105ms] 🇺🇸 美国 | USA #17'
-  network: xhttp
-  port: 443
-  server: bbbbbb.1111-08.ccwu.cc
-  servername: bbbbbb.1111-08.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-  xhttp-opts:
-    host: bbbbbb.1111-08.ccwu.cc
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- cipher: aes-256-gcm
-  name: '[105ms] 🇫🇷[www.v2nodes.com] ss-FR-1615...'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.142
-  type: ss
-- name: '[105ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_2'
-  server: 104.26.8.44
-  port: 80
-  type: vmess
-  uuid: 5180444a-4756-43b4-960b-49eb9052e4e8
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: a.109420.xyz
-  udp: true
-- name: '[106ms] BE_speednode_0001'
-  port: 443
-  server: 146.70.123.98
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '[106ms] 🇳🇱[www.v2nodes.com] ss-NL-1618...'
-  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
-  port: 51628
-  server: 156.67.120.205
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '[106ms] 🇳🇱[www.v2nodes.com] ss-NL-1451...'
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.178
-  type: ss
-- name: '[107ms] Telegram@vpnjey #1'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: Telegram
-  port: 443
-  server: 179.61.138.145
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '[107ms] 🇺🇸 美国 | USA #13'
-  network: xhttp
-  port: 443
-  server: qqqqq.99944444.xyz
-  servername: qqqqq.99944444.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
-  xhttp-opts:
-    host: qqqqq.99944444.xyz
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '[108ms] 🇩🇪 德国 | DEU 11'
-  network: grpc
-  port: 443
-  server: 179.254.166.6
-  servername: voucherportal.cleanfoodshop.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '[109ms] 🇺🇸US_7|1.2MB/s'
-  network: xhttp
-  port: 443
-  server: r.260920-006.ccwu.cc
-  servername: r.260920-006.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-  xhttp-opts:
-    host: r.260920-006.ccwu.cc
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- name: '[109ms] DK_speednode_0004'
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[109ms] DK_speednode_0005'
-  password: None
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '[109ms] 🇳🇱[www.v2nodes.com] ss-NL-1400...'
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 178.83.185.156
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '[110ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #2'
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.207
-  type: ss
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: api.v1.StreamService
-  name: '[110ms] 🇩🇪DE_3|1.1MB/s'
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
-    short-id: a2c90a606765ae2f
-  server: 88.216.211.210
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  servername: main.novaencrypt.com
-- name: '[110ms] DE_speednode_0003'
-  password: None
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '[112ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #4'
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 193.29.139.198
-  type: ss
-- cipher: aes-256-gcm
-  name: '[112ms] 🇨🇭[www.v2nodes.com] ss-CH-1616...'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.127
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '[112ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #5'
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.213
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '[113ms] 🇳🇱[www.v2nodes.com] ss-NL-1564...'
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 82.38.31.46
-  type: ss
-- name: '[113ms] 🏳[www.v2nodes.com] vless- #4'
-  port: 8443
-  server: node-uk.connectsuite.org
-  servername: node-uk.connectsuite.org
-  tls: true
-  type: vless
-  uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
-- cipher: chacha20-ietf-poly1305
-  name: '[113ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #1'
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.216
-  type: ss
-- name: '[113ms] 🇨🇿CZ_1|1.2MB/s'
-  port: 443
-  server: 185.216.35.66
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- client-fingerprint: chrome
-  encryption: none
-  grpc-opts:
-    grpc-service-name: api.v1.StreamService
-  name: '[114ms] 🇩🇪DE_1|1.3MB/s'
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
-    short-id: a2c90a606765ae2f
-  server: main.novaencrypt.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  xudp: true
-  packet-encoding: xudp
-  servername: main.novaencrypt.com
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '[114ms] 🇩🇪[www.v2nodes.com] vless-DE-1...'
-  network: grpc
-  port: 443
-  server: 179.254.166.8
-  servername: rankbackoff.cleanfoodshop.org
-  tls: true
-  type: vless
-  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
-- cipher: aes-256-gcm
-  name: '[114ms] 🇨🇭[www.v2nodes.com] ss-CH-1615...'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 186.190.215.251
-  type: ss
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ''
-  name: '[114ms] 🇩🇪 德国 | DEU #11'
-  network: grpc
-  port: 443
-  server: 179.254.166.6
-  servername: voucherportal.cleanfoodshop.org
-  tls: true
-  type: vless
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-- name: '[114ms] 德国-003 |773KB/s|GPT|YT-DE|NF'
-  type: trojan
-  network: ws
-  server: 202.61.254.159
-  port: 443
-  password: 5a2c16f9
-  skip-cert-verify: true
-  sni: snippets.kkii.eu.org
-  ws-opts:
-    headers:
-      Host: snippets.kkii.eu.org
-    path: '%2FTelegram%F0%9F%87%A8%F0%9F%87%B3WangCai2'
-- name: '[114ms] BR_speednode_0002'
-  password: None
-  port: 9443
-  server: 152.233.16.174
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: '[115ms] 🇮🇹IT_10|1.6MB/s'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.90
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '[115ms] 🇩🇪[www.v2nodes.com] ss-DE-1622...'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.170.95
-  type: ss
-- cipher: aes-256-gcm
-  name: '[116ms] 🇫🇮[www.v2nodes.com] ss-FI-1621...'
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  port: 40647
-  server: 213.176.92.148
-  type: ss
-- name: '[116ms] 荷兰 - 阿姆斯特丹 - 1'
-  server: 77.221.132.206
-  port: 24759
-  type: ss
-  country: 🇷🇺 RU
-  password: hCgbUnMaoAfSgvE8IKdnGu
-  cipher: chacha20-ietf-poly1305
-  delay: 1344
-- cipher: chacha20-ietf-poly1305
-  name: '[117ms] 🇦🇹[www.v2nodes.com] ss-AT-1614...'
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  port: 8388
-  server: 152.53.1.57
-  type: ss
-- name: '[117ms] 🇨🇿CZ_1|3.6MB/s'
-  port: 443
-  server: 185.216.35.66
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- cipher: chacha20-ietf-poly1305
-  name: '[117ms] 🇳🇱[www.v2nodes.com] ss-NL-1510...'
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 82.38.31.162
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '[117ms] 🇩🇪DE_3|3.1MB/s'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.143.169
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '[118ms] 🇮🇹IT_5|1.9MB/s'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '[118ms] 意大利 - 米兰 - 8'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.63
-  type: ss
-  udp: true
-  delay: 638
-- cipher: aes-256-gcm
-  name: '[118ms] 🇮🇹IT_4|2.1MB/s'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.27
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '[118ms] 🇮🇹IT_3|1.9MB/s'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '[119ms] 🇦🇹[www.v2nodes.com] ss-AT-1595...'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.110.60.9
-  type: ss
-- name: '[119ms] 意大利 - 米兰 - 1'
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  delay: 1557
-- name: '[119ms] 意大利 - 米兰 - 3'
-  server: 202.50.253.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  delay: 631
-- name: '[119ms] 🇨🇿CZ_2|1.6MB/s'
-  password: None
-  port: 9443
-  server: 152.233.16.174
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: '[119ms] 🇮🇹[www.v2nodes.com] ss-IT-1597...'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.164.175.81
-  type: ss
-- name: '[120ms] 意大利 - 米兰 - 4'
-  server: 202.50.253.36
-  port: 19999
-  type: ss
-  country: 🇳🇿 NZ
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 630
-- cipher: aes-256-gcm
-  name: '[120ms] 🇮🇹IT_7|2.7MB/s'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.63
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '[120ms] 🇮🇹IT_1|1.1MB/s'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.54
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '[121ms] 意大利 - 米兰 - 6'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
-  type: ss
-  udp: true
-  delay: 633
-- name: '[121ms] 🇷🇸RS_1|4.0MB/s'
-  port: 443
-  server: 146.70.221.18
-  skip-cert-verify: true
-  tls: true
-  type: http
-- cipher: aes-256-gcm
-  name: '[121ms] 意大利 - 米兰 - 5'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.54
-  type: ss
-  udp: true
-  delay: 638
-- name: '[121ms] 意大利 - 米兰 - 2'
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  delay: 666
-- name: '[122ms] 意大利 - 米兰 - 7'
-  server: 202.50.253.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  delay: 641
-- cipher: aes-256-gcm
-  name: '[122ms] 🇮🇹 意大利 | ITA #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.99
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '[123ms] 🇮🇹IT_8|1.0MB/s'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '[123ms] 🇮🇹IT_6|1.5MB/s'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.54
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '[123ms] 🇮🇹IT_9|1.6MB/s'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.81
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '[124ms] 🇮🇹 意大利 | ITA #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
-  type: ss
-  udp: true
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-  name: '[124ms] 🇸🇪[www.v2nodes.com] vless-SE-1...'
-  network: grpc
-  port: 48115
-  server: 138.124.86.230
-  servername: 138-124-86-230.sslip.io
-  tls: true
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- name: '[124ms] 🇬🇧GB_3|1.2MB/s'
-  password: 51362ab6-b5e6-11ea-ad28-f23c913c8d2b
-  port: 443
-  server: b7342ec0-t9zts0-tnkuks-wujn.uk.oshuawei.com
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 51362ab6-b5e6-11ea-ad28-f23c913c8d2b
-- name: '[125ms] 🇫🇮[www.v2nodes.com] vless-FI-1... #1'
-  network: ws
-  port: 14430
-  server: 45.144.234.157
-  tls: false
-  type: vless
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-  ws-opts:
-    headers:
-      Host: 45.144.234.157
-    path: /vless
-- name: '[125ms] 🇱🇻LV_1|1.7MB/s'
-  port: 443
-  server: 185.219.159.16
-  skip-cert-verify: true
-  tls: true
-  type: http
-- cipher: aes-256-gcm
-  name: '[126ms] 🇸🇪[www.v2nodes.com] ss-SE-1615...'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 138.199.55.243
-  type: ss
-- name: '[126ms] 🇨🇿[www.v2nodes.com] vless-CZ-8...'
-  network: ws
-  port: 443
-  server: 91.199.147.41
-  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-  tls: true
-  type: vless
-  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
-  ws-opts:
-    headers:
-      Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chromefp=chrome
-- name: '[128ms] 🇺🇸US_2|2.8MB/s'
+      Host: jp-osa.862400.xyz
+    path: /announcement
+- name: '[91ms] 🇺🇸US_2|2.8MB/s'
   password: 16955d72-1794-11f0-a035-f23c95b6f51d
   port: 443
   server: 87992eef-te9j40-teq7xb-dnss.fmtdc1.sghuawei.com
@@ -1702,333 +867,36 @@ proxies:
   tls: true
   type: http
   username: 16955d72-1794-11f0-a035-f23c95b6f51d
-  udp: true
-  sni: 87992eef-te9j40-teq7xb-dnss.fmtdc1.sghuawei.com
-- cipher: chacha20-ietf-poly1305
-  name: '[128ms] 🏳[www.v2nodes.com] ss- #1'
-  password: qItG8SueYQcP
-  port: 443
-  server: 108.181.121.170
-  type: ss
-- name: '[130ms] 🇮🇳 印度 | IND #1'
-  password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
-  port: 20034
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: '[132ms] 🇩🇪DE_5|2.3MB/s'
-  network: ws
-  port: 443
-  server: mybb.com
-  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
-  tls: true
-  type: vless
-  udp: true
-  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
-  ws-opts:
-    headers:
-      Host: rayan-007.nastaran.dpdns.org
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.112 Safari/537.36
-    path: /
-  xudp: true
-- name: '[132ms] 🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  network: ws
-  port: 14430
-  server: 5.178.109.174
-  tls: false
-  type: vless
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  ws-opts:
-    headers:
-      Host: 5.178.109.174
-    path: /vless
-- cipher: chacha20-ietf-poly1305
-  name: '[133ms] 🇷🇺[www.v2nodes.com] ss-RU-1163...'
-  password: VVlAff77CnAU43Aoc5j15Y
-  port: 5112
-  server: 90.156.203.62
-  type: ss
-- name: '[133ms] 🇷🇴RO_1|1012KB/s'
-  password: 'null'
-  port: 9002
-  server: 193.176.84.26
+- name: '[94ms] 🇺🇸US_14|2.9MB/s'
+  password: r8rv5cfp013l
+  port: 44445
+  server: brd.superproxy.io
   skip-cert-verify: true
   tls: true
   type: http
-  username: 'null'
-- client-fingerprint: chrome
-  encryption: none
-  name: '[133ms] 🇨🇾CY_1|1.8MB/s'
-  network: ws
-  port: 443
-  server: 213.111.177.107
-  servername: vlso5.1d.mom
-  tls: true
-  type: vless
+  username: brd-customer-hl_609ff5c8-zone-isp_proxy1-ip-178.171.61.26
   udp: true
-  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
-  ws-opts:
-    headers:
-      Host: vlso5.1d.mom
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36
-    path: /socks5=888:888@hkip.1d.mom:1080
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '[133ms] 🇫🇷[www.v2nodes.com] vless-FR-1...'
+  sni: brd.superproxy.io
+- client-fingerprint: unsafe
+  name: '[98ms] 🇯🇵[www.v2nodes.com] vless-JP-1... #1'
   network: ws
   port: 443
-  server: 108.158.198.2
-  servername: dkfsoyk9ju2as.cloudfront.net
+  server: 193.111.30.37
+  servername: jp3.yohototo.top
   tls: true
   type: vless
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   ws-opts:
     headers:
-      Host: dkfsoyk9ju2as.cloudfront.net
-    path: /
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: ios
-  grpc-opts:
-    grpc-service-name: rpc.v2.ObjectService
-  name: '[133ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  network: grpc
-  port: 443
-  server: 188.225.44.208
-  servername: origin.dgmasterai.org
-  tls: true
-  type: vless
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
-- name: '[134ms] 🇮🇱IL_1|2.3MB/s'
-  port: 443
-  server: 62.90.77.30
-  skip-cert-verify: true
-  tls: true
-  type: http
+      Host: jp3.yohototo.top
+    path: /tyxyws
 - cipher: aes-256-gcm
-  name: '[134ms] 🇪🇬[www.v2nodes.com] ss-EG-1599...'
-  password: pKEW8JPByTVTLtM
-  port: 443
-  server: 38.54.59.102
-  type: ss
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ''
-  name: '[135ms] 🇳🇱 荷兰 | NLD #4'
-  network: grpc
-  port: 443
-  server: 188.225.38.82
-  servername: origin.dgmasterai.org
-  tls: true
-  type: vless
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
-- name: '[135ms] RO_speednode_0024'
-  password: None
-  port: 9002
-  server: 193.176.84.24
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: '[135ms] 🇺🇸 美国 | USA #10'
-  network: xhttp
-  port: 443
-  server: ooo.000-3.kdns.fr
-  servername: ooo.000-3.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  xhttp-opts:
-    host: ooo.000-3.kdns.fr
-    mode: auto
-    path: /QXmGxE0L5EiNTZSLayF79ecS
-- name: '[135ms] 🇧🇾[www.v2nodes.com] vless-BY-1... #1'
-  port: 10443
-  server: 178.172.227.124
-  tls: false
-  type: vless
-  uuid: 1af36694-b548-4b18-89a0-bc076eab4ed7
-- name: '[135ms] 🇧🇾[www.v2nodes.com] vless-BY-1...'
-  network: ws
-  port: 14430
-  server: 178.172.227.228
-  tls: false
-  type: vless
-  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
-  ws-opts:
-    headers:
-      Host: 178.172.227.228
-    path: /vless
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: rpc.v2.ObjectService
-  name: '[136ms] 🇳🇱 荷兰 | NLD 4'
-  network: grpc
-  port: 443
-  server: 188.225.38.82
-  servername: origin.dgmasterai.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
-- cipher: chacha20-ietf-poly1305
-  name: '[136ms] 🇦🇱[www.v2nodes.com] ss-AL-1490...'
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  port: 43558
-  server: 130.49.189.158
-  type: ss
-- name: '[141ms] 🇫🇷[www.v2nodes.com] vless-FR-1... #4'
-  network: ws
-  port: 80
-  server: ov-france1.09vpn.com
-  servername: ov-france1.09vpn.com
-  tls: false
-  type: vless
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
-  ws-opts:
-    headers:
-      Host: ov-france1.09vpn.com
-    path: /vless/
-- client-fingerprint: firefox
-  encryption: none
-  grpc-opts:
-    grpc-service-name: a8925b14bd1b
-  name: '[141ms] 🇳🇱NL_4|1022KB/s'
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: IaCHYhMsOQBbiUkDFvSLUP9jCfmkSgfbh2ng_iJHSH8
-    short-id: eb65f78c05ca55ff
-  server: a6225ag.nl22.h1clayd.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  xudp: true
-  packet-encoding: xudp
-  servername: a6225ag.nl22.h1clayd.shop
-- name: '[141ms] Telegram:@v2rayng3'
-  obfs: salamander
-  obfs-password: uw9b2qq5rx
-  password: 6aab8efdf13945829ae3699c342be406
-  port: 443
-  server: 31.76.80.69
-  skip-cert-verify: false
-  sni: fiproxy1.lockdwn.com
-  tls: false
-  type: hysteria2
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: glush.de5.v1
-  name: '[142ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
-  network: grpc
-  port: 443
-  server: 72.56.238.135
-  servername: cobblestone.merlano.monster
-  tls: true
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- cipher: aes-256-gcm
-  name: '[142ms] 🇯🇵[www.v2nodes.com] ss-JP-1624...'
+  name: '[103ms] 🇯🇵[www.v2nodes.com] ss-JP-1624...'
   password: '123456'
   port: 5555
   server: 47.245.40.193
   type: ss
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: '[142ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #6'
-  network: ws
-  port: 443
-  server: 81.200.158.26
-  servername: bookcloth.merlano.monster
-  tls: true
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: foliose.merlano.monster
-    path: /api/de2/stream
-- client-fingerprint: firefox
-  name: '[143ms] 🇩🇪 德国 | DEU #10'
-  network: xhttp
-  port: 443
-  server: 107.150.93.52
-  servername: 30b206c7.ferrin.uk
-  tls: true
-  type: vless
-  udp: true
-  uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
-  xhttp-opts:
-    path: /
-- name: '[146ms] VMESS-美国>日本-NF解锁日本地区非自制剧-ChatGPT-YouTube-t1.620720.xyz:8443'
-  type: vmess
-  server: t1.620720.xyz
-  port: 8443
-  uuid: 516d8a7a-3f0b-41d3-bad0-246116381516
-  alterId: 0
-  cipher: auto
-  network: ws
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-  ws-opts:
-    path: /
-    headers:
-      Host: t1.620720.xyz
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
-  name: '[147ms] 🏳[www.v2nodes.com] vless- #8'
-  network: grpc
-  port: 443
-  server: 201.34.129.176
-  servername: v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
-  tls: true
-  type: vless
-  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
-- alpn:
-  - h2
-  client-fingerprint: edge
-  grpc-opts:
-    grpc-service-name: api.v1.StreamService
-  name: '[148ms] 🏳[www.v2nodes.com] vless- #7'
-  network: grpc
-  port: 443
-  server: 85.208.86.68
-  servername: river-3-317.rtbcdn.ru
-  tls: true
-  type: vless
-  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: glush.de6.v1
-  name: '[148ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #5'
-  network: grpc
-  port: 443
-  server: sandstone.gerqix.online
-  servername: sandstone.gerqix.online
-  tls: true
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- name: '[149ms] 日本-003 |689KB/s'
+- name: '[105ms] 日本-003 |689KB/s'
   type: trojan
   network: ws
   server: 168.138.46.67
@@ -2042,370 +910,232 @@ proxies:
       User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; vivo 1603 Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.83 Mobile Safari/537.36
     path: /Telegram🇨🇳WangCai2
   client-fingerprint: chrome
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: '[154ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #2'
-  network: ws
-  port: 443
-  server: mintleaf.moltex.click
-  servername: mintleaf.moltex.click
-  tls: true
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  ws-opts:
-    headers:
-      Host: mintleaf.moltex.click
-    path: /api/de4/stream
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '[160ms] 🇺🇸 美国 | USA #15'
-  network: xhttp
-  port: 443
-  server: rrrr.260920-006.ccwu.cc
-  servername: rrrr.260920-006.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-  xhttp-opts:
-    host: rrrr.260920-006.ccwu.cc
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: '[161ms] 🇫🇮FI_1|1.1MB/s'
-  port: 443
-  reality-opts:
-    public-key: tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU
-    short-id: 6fddab1e1e358290
-  server: 45.92.143.2
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  network: tcp
-  servername: f309e0t.fi24.h1clayd.shop
 - cipher: aes-256-gcm
-  name: '[162ms] 🏳[www.v2nodes.com] ss- #11'
-  password: qpowi_vip_tunnel_2026_secure
-  port: 8388
-  server: 211.233.33.228
+  name: '[106ms] 🇨🇦[www.v2nodes.com] ss-CA-1557...'
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 51.222.136.236
   type: ss
-- name: '[162ms] @OutlineReleasedKey #3'
-  password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
-  port: 443
-  server: 136.148.83.69
+- cipher: aes-256-gcm
+  name: '[111ms] 🇺🇸[www.v2nodes.com] ss-US-1544...'
+  password: FoOiGlkAA9yPEGP
+  port: 7307
+  server: 15.204.246.132
+  type: ss
+- name: '[113ms] 🇯🇵JP_1|3.6MB/s'
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
   skip-cert-verify: true
-  sni: szqbx-ru-77dc.my-fade.cloud
-  tls: false
-  type: hysteria2
-- name: '[163ms] 🇷🇴RO_2|1.7MB/s'
-  port: 9002
-  server: 193.176.84.34
+  type: socks5
+  username: tB4vN7qP
+  udp: true
+- name: '[121ms] 韩国-007 |821KB/s'
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+  skip-cert-verify: true
+  udp: true
+  client-fingerprint: chrome
+- name: '[124ms] IE_speednode_0010'
+  port: 443
+  server: 18.200.158.139
   skip-cert-verify: true
   tls: true
   type: http
-- cipher: aes-256-gcm
-  name: '[165ms] 🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.184.104
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '[172ms] 🇩🇪[www.v2nodes.com] ss-DE-1592...'
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  port: 8388
-  server: 57.129.113.16
-  type: ss
-- name: '[174ms] 🇦🇪[www.v2nodes.com] vless-AE-1...'
-  network: ws
-  port: 14430
-  server: 95.174.68.188
-  servername: 95.174.68.188
-  tls: false
-  type: vless
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  ws-opts:
-    headers:
-      Host: 95.174.68.188
-    path: /vless
-- name: '[183ms] 🇦🇪[www.v2nodes.com] vless-AE-1... #1'
-  network: ws
-  port: 22573
-  server: 84.235.244.108
-  servername: uae.unixzone.us
-  tls: false
-  type: vless
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  ws-opts:
-    headers:
-      Host: uae.unixzone.us
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '[187ms] 🇺🇸 美国 | USA #1'
-  network: xhttp
-  port: 443
-  server: bbbbbbb.1111-08.ccwu.cc
-  servername: bbbbbbb.1111-08.ccwu.cc
-  tls: true
-  type: vless
   udp: true
-  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-  xhttp-opts:
-    host: bbbbbbb.1111-08.ccwu.cc
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- name: '[190ms] 🇰🇷[www.v2nodes.com] vless-KR-1...'
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  tls: false
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  ws-opts:
-    path: /
-- name: '[192ms] 🇸🇬[www.v2nodes.com] vless-SG-9... #1'
-  network: ws
-  port: 8080
-  server: www.gov.se
-  servername: www.gov.se
-  tls: false
-  type: vless
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  ws-opts:
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: '[193ms] 🇮🇳[www.v2nodes.com] vless-IN-1...'
-  network: ws
-  port: 8443
-  server: 147.93.171.8
-  servername: 147-93-171-8.sslip.io
+- name: '[136ms] ❓Other_4|1.0MB/s'
+  password: ''
+  port: 999
+  server: 45.65.137.218
+  skip-cert-verify: true
+  type: http
+  username: ''
+  udp: true
+- name: '[136ms] IE_speednode_0009'
+  port: 443
+  server: 34.249.214.108
+  skip-cert-verify: true
   tls: true
-  type: vless
-  uuid: 591e7de6-f2dd-4ff9-ae21-8e00d5affa2a
-  ws-opts:
-    headers:
-      Host: 147-93-171-8.sslip.io
-    path: /vpn-live
+  type: http
+  udp: true
 - client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: g3x
-  name: '[194ms] 🇱🇻[www.v2nodes.com] vless-LV-1...'
-  network: grpc
-  port: 443
-  server: 46.247.41.18
-  servername: g-it-3.newdomainreska.beer
-  tls: true
-  type: vless
-  uuid: 81c91c05-179f-4b87-95ca-3306677fb310
-- cipher: aes-256-gcm
-  name: '[203ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
-  type: ss
-- cipher: aes-256-gcm
-  name: '[203ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
-- name: '[208ms] 🏳[www.v2nodes.com] vless- #5'
+  name: '[137ms] 🇨🇿[www.v2nodes.com] vless-CZ-1...'
   network: ws
-  port: 14430
-  server: 13.140.56.100
-  tls: false
-  type: vless
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  ws-opts:
-    headers:
-      Host: 13.140.56.100
-    path: /vless
-- name: '[209ms] 🇲🇾[www.v2nodes.com] trojan-MY-...'
-  password: 5931134d1cde66bf83a54acdfebe7ab2
-  port: 443
-  server: 47.250.84.25
-  type: trojan
-- cipher: aes-256-gcm
-  name: '[209ms] 🇸🇬[www.v2nodes.com] ss-SG-1615...'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.74
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '[230ms] 🇿🇦[www.v2nodes.com] ss-ZA-1333...'
-  password: Xsy8Ox4yOV3xLlpxtjzs3X
-  port: 16233
-  server: 102.133.165.160
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '[236ms] 🏳[www.v2nodes.com] ss- #13'
-  password: aduB9HGxQHjA2SBMRjkHX6
-  port: 443
-  server: 102.37.156.224
-  type: ss
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '[236ms] 🇺🇸 美国 | USA #6'
-  network: xhttp
-  port: 443
-  server: c.88-02.kdns.fr
-  servername: c.88-02.kdns.fr
+  port: 2083
+  server: 144.31.174.2
+  servername: onecloudstream.com
   tls: true
   type: vless
-  udp: true
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  xhttp-opts:
-    host: c.88-02.kdns.fr
-    mode: auto
-    path: /1GW9HhXbMLBqRcqr4PeJdwP0bZt
-- name: '[241ms] 🏳[www.v2nodes.com] vless-'
-  network: ws
-  port: 14430
-  server: 95.128.71.79
-  tls: false
-  type: vless
-  uuid: 8cef7621-c6f0-486e-b51d-59c30c5b0b25
+  uuid: 7933fe1d-c948-4bd5-87b7-b4ba530cf3c4
   ws-opts:
-    headers:
-      Host: 95.128.71.79
-    path: /vless
-- name: '[251ms] 🇸🇦[www.v2nodes.com] vless-SA-1...'
-  network: ws
-  port: 80
-  server: platform128.golnamakcert.top
-  tls: false
-  type: vless
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  ws-opts:
-    headers:
-      Host: platform128.halalkhor.info
-    path: /platform128
-- name: '[261ms] [VMess] 🇺🇸 美国 东北部七州电讯网'
-  server: v30.hdacd.com
-  port: 30830
-  type: vmess
-  uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '[264ms] 🇺🇸 美国 | USA #8'
-  network: xhttp
+    path: /vless-ws
+- name: '[137ms] 🇬🇧GB_1|2.8MB/s'
   port: 443
-  server: oooooo.000-3.kdns.fr
-  servername: oooooo.000-3.kdns.fr
+  server: 212.102.63.31
+  skip-cert-verify: true
   tls: true
-  type: vless
-  udp: true
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  xhttp-opts:
-    host: oooooo.000-3.kdns.fr
-    mode: auto
-    path: /1GW9HhXbMLBqRcqr4PeJdwP0bZt
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '[273ms] 🇺🇸 美国 | USA #3'
-  network: xhttp
-  port: 443
-  server: cccc.88-02.kdns.fr
-  servername: cccc.88-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  xhttp-opts:
-    host: cccc.88-02.kdns.fr
-    mode: auto
-    path: /1GW9HhXbMLBqRcqr4PeJdwP0bZt
-- client-fingerprint: random
-  grpc-opts:
-    grpc-service-name: grpc-ru
-  name: '[355ms] 🇷🇺[www.v2nodes.com] vless-RU-1... #2'
-  network: grpc
-  port: 443
-  server: xssite.webredirect.org
-  servername: xssite.webredirect.org
-  tls: true
-  type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-- alpn:
-  - h2
-  grpc-opts:
-    grpc-service-name: trgrpc
-  name: '[371ms] 🇫🇮[www.v2nodes.com] trojan-FI-...'
-  network: grpc
-  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
-  port: 8228
-  server: msl-fl-100.marshonet.store
-  skip-cert-verify: true
-  sni: msl-fl-100.marshonet.store
-  type: trojan
-- name: '[487ms] 韩国-008 |4.2MB/s|GPT⁺|YT-KR|NF|D+'
-  type: trojan
-  network: ws
-  server: 121.159.68.210
-  port: 12088
-  password: 5a2c16f9
-  skip-cert-verify: true
-  sni: snippets.kkii.eu.org
-  ws-opts:
-    headers:
-      Host: snippets.kkii.eu.org
-    path: '%2FTelegram%F0%9F%87%A8%F0%9F%87%B3WangCai2'
-- name: '[564ms] undefined - undefined - 1'
-  server: ja304.magiclampcloud.cn
-  type: trojan
-  country: 🇨🇳CN
-  port: 59443
-  password: 06cf12a7fab279375e55e2f0cfdef381
-  skip-cert-verify: true
-  udp: true
-  delay: 2867
-- name: '[600ms] 🏳[www.v2nodes.com] vless- #1'
-  network: ws
-  port: 443
-  server: kozel.cc.cd
-  servername: kozel.cc.cd
-  tls: true
-  type: vless
-  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
-  ws-opts:
-    headers:
-      Host: kozel.cc.cd
-    path: /118.151.222.66=17317fp=chrome
-- name: '[693ms] 🇺🇸 美国 | USA 5'
-  password: 0324fbc29561
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
+  type: http
   udp: true
 - client-fingerprint: chrome
-  name: '[702ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #4'
+  flow: xtls-rprx-vision
+  name: '[137ms] 🇳🇱NL_14|3.1MB/s'
   port: 443
-  server: free-server.techsonic.dev
-  servername: aka.ms
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  server: 94.228.222.89
   tls: true
   type: vless
-  uuid: 9afdc92d-4e88-4787-8d75-c95f7685d294
-- name: '[1156ms] 🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  udp: true
+  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
+  network: tcp
+  servername: key-master-saver.com
+- cipher: aes-256-gcm
+  name: '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 198.244.202.215
+  type: ss
+- cipher: aes-256-gcm
+  name: '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1247...'
+  password: RexnBgU7EV5ADxG
+  port: 7001
+  server: 94.156.250.148
+  type: ss
+- cipher: aes-256-gcm
+  name: '[138ms] 🇳🇱[www.v2nodes.com] ss-NL-1614...'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.241.19.36
+  type: ss
+- cipher: aes-256-gcm
+  name: '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1602...'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.176.206.9
+  type: ss
+- cipher: aes-256-gcm
+  name: '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1616...'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 198.244.201.129
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '[139ms] 🇳🇱[www.v2nodes.com] ss-NL-1618...'
+  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
+  port: 51628
+  server: 156.67.120.205
+  type: ss
+- name: '[139ms] GB_speednode_0008'
+  port: 443
+  server: 212.102.63.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[140ms] 🇳🇱NL_7|4.4MB/s'
+  password: 'null'
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[140ms] NL_speednode_0020'
+  password: None
+  port: 9002
+  server: 84.17.47.123
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[140ms] 🇳🇱NL_6|4.3MB/s'
+  password: 'null'
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[140ms] NL_speednode_0015'
+  password: 'null'
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[140ms] NL_speednode_0021'
+  password: None
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[140ms] NL_speednode_0022'
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: '[140ms] 🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.241.19.29
+  type: ss
+- name: '[140ms] 🇳🇱NL_11|3.2MB/s'
+  password: None
+  port: 9002
+  server: 84.17.47.123
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[141ms] FR_speednode_0007'
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[141ms] 🇫🇷FR_2|3.6MB/s'
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: '[142ms] 🏳[www.v2nodes.com] ss- #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.221
+  type: ss
+- client-fingerprint: firefox
+  name: '[142ms] 🇳🇱NL_1|1.2MB/s'
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y
+    short-id: fced7dc1d1f38b1e
+  server: 72.57.78.170
+  tls: true
+  type: vless
+  udp: true
+  uuid: 30371d35-af2a-4ed4-a7c7-d45a03a37a4d
+  xhttp-opts:
+    host: www.samsung.com
+    mode: auto
+    path: /_next/static/chunks/fca6e13b84a56e74-47a74c7d.js
+  servername: www.samsung.com
+- name: '[142ms] 🇫🇷[www.v2nodes.com] vless-FR-1...'
   network: ws
   port: 14430
   server: 138.124.70.41
@@ -2417,32 +1147,1396 @@ proxies:
     headers:
       Host: 138.124.70.41
     path: /vless
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '[1176ms] 🏳[www.v2nodes.com] ss-'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- cipher: aes-256-gcm
+  name: '[142ms] 🇬🇧[www.v2nodes.com] ss-GB-1615...'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.202.51.22
+  type: ss
+- name: '[144ms] 🇰🇷[www.v2nodes.com] vless-KR-1...'
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    path: /
+- name: '[144ms] 🏳[www.v2nodes.com] vless- #8'
+  network: ws
   port: 443
-  server: 47.254.128.109
+  server: 91.215.43.114
+  servername: session.stream-stars.org
+  tls: true
+  type: vless
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  ws-opts:
+    headers:
+      Host: session.stream-stars.org
+    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd
+- cipher: aes-256-gcm
+  name: '[144ms] 🇫🇷[www.v2nodes.com] ss-FR-1616...'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.22
+  type: ss
+- name: '[145ms] 🇳🇱NL_15|3.5MB/s'
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 82.196.9.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: testuser1
+  udp: true
+- cipher: aes-256-gcm
+  name: '[145ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.175
+  type: ss
+- name: '[146ms] BE_speednode_0001'
+  port: 443
+  server: 146.70.123.98
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[146ms] 🇧🇪BE_1|2.8MB/s'
+  port: 443
+  server: 146.70.123.98
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: '[146ms] 🇫🇷[www.v2nodes.com] ss-FR-1615...'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.110
+  type: ss
+- cipher: aes-256-gcm
+  name: '[146ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.22
+  type: ss
+- name: '[147ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  network: tcp
+  port: 49313
+  server: 159.195.207.238
+  tls: false
+  type: vless
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  ws-opts:
+    path: /
+- cipher: aes-256-gcm
+  name: '[147ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.27
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '[147ms] 🇺🇸[www.v2nodes.com] ss-US-1620...'
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+  port: 42878
+  server: 23.230.52.119
+  type: ss
+- cipher: aes-256-gcm
+  name: '[148ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
+  type: ss
+- name: '[148ms] 🇩🇪DE_5|1.2MB/s'
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[148ms] DK_speednode_0005'
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[148ms] 🇩🇪DE_4|2.1MB/s'
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[149ms] 🇩🇪DE_3|2.5MB/s'
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[150ms] 🇨🇿CZ_1|3.4MB/s'
+  port: 443
+  server: 185.216.35.66
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[150ms] DK_speednode_0004'
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-128-gcm
+  name: '[151ms] 🇬🇧[www.v2nodes.com] ss-GB-9184...'
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.181
+  type: ss
+- cipher: aes-128-gcm
+  name: '[151ms] 🏳[www.v2nodes.com] ss- #4'
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.178
+  type: ss
+- name: '[151ms] DE_speednode_0003'
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[152ms] 🏳[www.v2nodes.com] vless- #5'
+  port: 23576
+  server: 62.210.91.2
+  tls: false
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- cipher: chacha20-ietf-poly1305
+  name: '[152ms] 🇩🇪[www.v2nodes.com] ss-DE-1592...'
+  password: NcAXc0UZI6yQJE1p8QmOv8
+  port: 8388
+  server: 57.129.113.16
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '[1177ms] 🇩🇪[www.v2nodes.com] ss-DE-1608...'
+  name: '[152ms] 🇩🇪DE_1|2.2MB/s'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.183.65
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[153ms] 🇩🇪[www.v2nodes.com] ss-DE-1622...'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.143.169
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[153ms] 🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.170.95
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[154ms] 🇩🇪 德国 | DEU #1'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.149.216
   type: ss
-- name: '[1186ms] 韩国-007 |821KB/s'
-  type: socks5
-  server: 121.169.46.116
-  port: 1090
-  skip-cert-verify: true
   udp: true
-  client-fingerprint: chrome
-- name: '[1218ms] 🇷🇴RO_3|3.8MB/s'
+- cipher: aes-256-gcm
+  name: '[154ms] 🇫🇮[www.v2nodes.com] ss-FI-1621...'
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  port: 40647
+  server: 213.176.92.148
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '[154ms] 🇳🇱[www.v2nodes.com] ss-NL-1564...'
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 82.38.31.46
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[154ms] 🇩🇪[www.v2nodes.com] ss-DE-1608...'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.171.1
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '[155ms] 🏳[www.v2nodes.com] ss-'
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  port: 8388
+  server: 152.53.1.57
+  type: ss
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: '[155ms] 🏳[www.v2nodes.com] vless- #4'
+  network: grpc
+  port: 443
+  server: 179.254.166.8
+  servername: rankbackoff.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+- name: '[155ms] 🇩🇪DE_9|2.6MB/s'
+  password: ''
+  port: 443
+  server: 213.109.163.119
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: '[156ms] DK_speednode_0006'
   port: 9002
-  server: 193.176.84.33
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[156ms] 德国-003 |773KB/s|GPT|YT-DE|NF'
+  type: trojan
+  network: ws
+  server: 202.61.254.159
+  port: 443
+  password: 5a2c16f9
+  skip-cert-verify: true
+  sni: snippets.kkii.eu.org
+  ws-opts:
+    headers:
+      Host: snippets.kkii.eu.org
+    path: '%2FTelegram%F0%9F%87%A8%F0%9F%87%B3WangCai2'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[156ms] 🇸🇪SE_1|1.6MB/s'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  server: 94.185.83.38
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
+  xudp: true
+  packet-encoding: xudp
+  servername: key-master-saver.com
+- name: '[156ms] 🇫🇮[www.v2nodes.com] vless-FI-1... #1'
+  network: ws
+  port: 14430
+  server: 45.144.234.157
+  tls: false
+  type: vless
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  ws-opts:
+    headers:
+      Host: 45.144.234.157
+    path: /vless
+- client-fingerprint: firefox
+  name: '[156ms] 🇺🇸[www.v2nodes.com] vless-US-1... #4'
+  network: ws
+  port: 443
+  server: 146.75.117.242
+  servername: barbered-mattocks.video-streams.org
+  tls: true
+  type: vless
+  uuid: c9c52e8d-1866-4dee-8f54-fa8c625c3ac1
+  ws-opts:
+    headers:
+      Host: barbered-mattocks.video-streams.org
+    path: /ws
+- cipher: aes-256-gcm
+  name: '[157ms] 🇮🇹[www.v2nodes.com] ss-IT-1597...'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.164.175.81
+  type: ss
+- name: '[157ms] 🇸🇪[www.v2nodes.com] vless-SE-1...'
+  network: ws
+  port: 14430
+  server: 5.178.109.174
+  tls: false
+  type: vless
+  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
+  ws-opts:
+    headers:
+      Host: 5.178.109.174
+    path: /vless
+- cipher: chacha20-ietf-poly1305
+  name: '[157ms] 🇳🇱[www.v2nodes.com] ss-NL-1510...'
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 443
+  server: 82.38.31.162
+  type: ss
+- cipher: aes-256-gcm
+  name: '[157ms] 🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.104
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[157ms] 🇩🇪[www.v2nodes.com] ss-DE-1624...'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.128.109
+  type: ss
+- name: '[158ms] 🇨🇿CZ_1|1.2MB/s'
+  port: 443
+  server: 185.216.35.66
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- cipher: aes-256-gcm
+  name: '[158ms] 🇨🇭[www.v2nodes.com] ss-CH-1616...'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.166.88.127
+  type: ss
+- name: '[159ms] 🇳🇱NL_10|3.8MB/s'
+  password: None
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[159ms] 🇳🇱NL_5|2.7MB/s'
+  port: 443
+  server: 149.36.51.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[159ms] 🇳🇱NL_9|2.6MB/s'
+  password: 'null'
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[159ms] 🇳🇱NL_13|3.5MB/s'
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[159ms] 🇨🇿[www.v2nodes.com] vless-CZ-8...'
+  network: ws
+  port: 443
+  server: 91.199.147.41
+  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+  tls: true
+  type: vless
+  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
+  ws-opts:
+    headers:
+      Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chromefp=chrome
+- name: '[159ms] NL_speednode_0014'
+  port: 443
+  server: 149.36.51.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[159ms] NL_speednode_0017'
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: '[160ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.74
+  type: ss
+- name: '[160ms] NL_speednode_0016'
+  password: 'null'
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[160ms] 🇳🇱NL_12|2.5MB/s'
+  password: None
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[160ms] 🇯🇵JP_2|2.0MB/s'
+  password: ''
+  port: 443
+  server: fan.571589.xyz
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+  sni: fan.571589.xyz
+- cipher: aes-256-gcm
+  name: '[160ms] 🇸🇬[www.v2nodes.com] ss-SG-1615...'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.74
+  type: ss
+- name: '[160ms] 🇳🇱NL_8|3.8MB/s'
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[160ms] 🇨🇿CZ_2|2.8MB/s'
+  password: None
+  port: 9443
+  server: 152.233.16.174
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: '[160ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  network: grpc
+  port: 443
+  server: 179.254.166.6
+  servername: voucherportal.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+- cipher: aes-256-gcm
+  name: '[160ms] 🇮🇹 意大利 | ITA #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '[160ms] 🇮🇹 意大利 | ITA #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.45
+  type: ss
+  udp: true
+- name: '[160ms] NL_speednode_0018'
+  password: 'null'
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- cipher: aes-256-gcm
+  name: '[161ms] 🇮🇹 意大利 | ITA #6'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '[161ms] 🇮🇹IT_7|1.6MB/s'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.90
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: '[161ms] 🏳[www.v2nodes.com] vless- #11'
+  port: 443
+  server: 172.104.55.246
+  servername: free.server.darknetlk.com
+  tls: true
+  type: vless
+  uuid: 076799f8-d922-4bf1-805d-e758e6eb925f
+- cipher: aes-256-gcm
+  name: '[161ms] 🇮🇹IT_8|3.0MB/s'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '[162ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+- name: '[162ms] Telegram@vpnjey #1'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: Telegram
+  port: 443
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- cipher: aes-256-gcm
+  name: '[162ms] 🇮🇹IT_2|2.9MB/s'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.27
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '[162ms] 意大利 - 米兰 - 8'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  type: ss
+  udp: true
+  delay: 638
+- cipher: aes-256-gcm
+  name: '[162ms] 🇮🇹 意大利 | ITA #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '[162ms] 🇮🇹 意大利 | ITA #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.27
+  type: ss
+  udp: true
+- name: '[162ms] 意大利 - 米兰 - 7'
+  server: 202.50.253.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  delay: 641
+- name: '[162ms] NL_speednode_0019'
+  password: None
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: '[162ms] 🇮🇹 意大利 | ITA #8'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.81
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '[162ms] 🇮🇹 意大利 | ITA #10'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '[162ms] 🇮🇹 意大利 | ITA #9'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.90
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '[162ms] 🇮🇹IT_1|2.4MB/s'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '[162ms] 🇮🇹IT_4|3.6MB/s'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.54
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '[162ms] 🇮🇹 意大利 | ITA #7'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.72
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '[163ms] 🇮🇹 意大利 | ITA #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.54
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: '[164ms] 🇪🇸[www.v2nodes.com] ss-ES-1443...'
+  password: qItG8SueYQcP
+  port: 443
+  server: 108.181.121.170
+  type: ss
+- cipher: aes-256-gcm
+  name: '[164ms] 🇦🇹[www.v2nodes.com] ss-AT-1595...'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.110.60.9
+  type: ss
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+  name: '[165ms] 🏳[www.v2nodes.com] vless- #10'
+  network: grpc
+  port: 48115
+  server: 138.124.86.230
+  servername: 138-124-86-230.sslip.io
+  tls: true
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+- cipher: aes-256-gcm
+  name: '[165ms] 🇸🇪[www.v2nodes.com] ss-SE-1615...'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 138.199.55.243
+  type: ss
+- cipher: aes-256-gcm
+  name: '[165ms] 意大利 - 米兰 - 5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.54
+  type: ss
+  udp: true
+  delay: 638
+- name: '[166ms] 意大利 - 米兰 - 2'
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  delay: 666
+- name: '[166ms] BR_speednode_0002'
+  password: None
+  port: 9443
+  server: 152.233.16.174
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: '[166ms] 🇮🇹IT_5|3.7MB/s'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '[166ms] 意大利 - 米兰 - 6'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.72
+  type: ss
+  udp: true
+  delay: 633
+- cipher: aes-256-gcm
+  name: '[166ms] 🇨🇭[www.v2nodes.com] ss-CH-1615...'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.251
+  type: ss
+- name: '[166ms] 🇲🇾[www.v2nodes.com] trojan-MY-...'
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+  port: 443
+  server: 47.250.84.25
+  type: trojan
+- name: '[167ms] 🇱🇹LT_1|3.3MB/s'
+  password: ''
+  port: 443
+  server: 89.124.11.9
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- client-fingerprint: chrome
+  name: '[167ms] 🏳[www.v2nodes.com] vless- #2'
+  network: ws
+  port: 443
+  server: saas.sin.fan
+  servername: v2n6.11676767.xyz
+  tls: true
+  type: vless
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v2n6.11676767.xyz
+    path: /ranking/htm
+- name: '[169ms] 意大利 - 米兰 - 3'
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  delay: 631
+- cipher: aes-256-gcm
+  name: '[169ms] 🇮🇹IT_6|4.0MB/s'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.81
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '[169ms] 🇮🇹IT_3|2.9MB/s'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  type: ss
+  udp: true
+- name: '[170ms] 意大利 - 米兰 - 1'
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  delay: 1557
+- name: '[170ms] 🏳[www.v2nodes.com] vless- #1'
+  port: 10443
+  server: 178.172.227.124
+  tls: false
+  type: vless
+  uuid: 1af36694-b548-4b18-89a0-bc076eab4ed7
+- name: '[171ms] 意大利 - 米兰 - 4'
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  country: 🇳🇿 NZ
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 630
+- name: '[172ms] 🇮🇩ID_1|1.6MB/s'
+  password: APJ7RmY9
+  port: 62000
+  server: 202.155.99.212
+  skip-cert-verify: true
+  type: socks5
+  username: gebHTLF6
+  udp: true
+- name: '[173ms] 🇷🇴RO_13|2.7MB/s'
+  port: 9002
+  server: 193.176.84.35
   skip-cert-verify: true
   sni: www.bing.com
   tls: true
   type: http
+  udp: true
+- name: '[173ms] 🇧🇾[www.v2nodes.com] vless-BY-1...'
+  network: ws
+  port: 14430
+  server: 178.172.227.228
+  tls: false
+  type: vless
+  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
+  ws-opts:
+    headers:
+      Host: 178.172.227.228
+    path: /vless
+- name: '[174ms] 🇷🇴RO_11|3.9MB/s'
+  port: 9002
+  server: 193.176.84.40
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- name: '[174ms] 🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  network: ws
+  port: 80
+  server: ov-france1.09vpn.com
+  servername: ov-france1.09vpn.com
+  tls: false
+  type: vless
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  ws-opts:
+    headers:
+      Host: ov-france1.09vpn.com
+    path: /vless/
+- name: '[175ms] 🇱🇻LV_1|1.2MB/s'
+  password: ''
+  port: 443
+  server: 185.219.159.15
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: '[175ms] RO_speednode_0024'
+  password: None
+  port: 9002
+  server: 193.176.84.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[177ms] 🇷🇴RO_8|3.1MB/s'
+  port: 9002
+  server: 193.176.84.19
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: firefox
+  encryption: none
+  grpc-opts:
+    grpc-service-name: 9de69a52a650
+  name: '[178ms] 🇵🇱PL_1|4.8MB/s'
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
+    short-id: 761e084bfa7e0c78
+  server: 153.56.231.249
+  tls: true
+  type: vless
+  udp: true
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  xudp: true
+  packet-encoding: xudp
+  servername: b1fca7g.pl11.hopnode.icu
+- name: '[178ms] 🇦🇺AU_1|1.3MB/s'
+  port: 443
+  server: 103.62.50.130
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[179ms] 🇷🇴RO_2|2.2MB/s'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.26
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  grpc-opts:
+    grpc-service-name: grpc
+  name: '[181ms] 🇳🇱NL_4|1.7MB/s'
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: WScRDlKWcs7NSnn1ljMxB-eN4fcMhpc_Zgb_J3XmzDU
+    short-id: 8f6b499e
+  server: 94.103.2.48
+  tls: true
+  type: vless
+  udp: true
+  uuid: ca416814-a49f-4994-8558-b0475df6b217
+  xudp: true
+  packet-encoding: xudp
+  servername: www.nespresso.com
+- cipher: chacha20-ietf-poly1305
+  name: '[181ms] 🇷🇺[www.v2nodes.com] ss-RU-1163...'
+  password: VVlAff77CnAU43Aoc5j15Y
+  port: 5112
+  server: 90.156.203.62
+  type: ss
+- name: '[181ms] 🇷🇴RO_10|1.2MB/s'
+  port: 9002
+  server: 193.176.84.22
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- name: '[181ms] 🇷🇴RO_3|2.0MB/s'
+  port: 9002
+  server: 193.176.84.37
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- name: '[181ms] 🇷🇴RO_5|1.1MB/s'
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[183ms] Telegram:@v2rayng3'
+  obfs: salamander
+  obfs-password: uw9b2qq5rx
+  password: 6aab8efdf13945829ae3699c342be406
+  port: 443
+  server: 31.76.80.69
+  skip-cert-verify: false
+  sni: fiproxy1.lockdwn.com
+  tls: false
+  type: hysteria2
+- name: '[184ms] 🇷🇴RO_4|3.0MB/s'
+  port: 9002
+  server: 193.176.84.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: firefox
+  name: '[184ms] 🇩🇪 德国 | DEU #5'
+  network: xhttp
+  port: 443
+  server: 107.150.93.52
+  servername: 30b206c7.ferrin.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
+  xhttp-opts:
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '[185ms] 🇺🇸 美国 | USA #4'
+  network: ws
+  port: 443
+  server: qqqqqqq.33-02.kdns.fr
+  servername: qqqqqqq.33-02.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  ws-opts:
+    headers:
+      Host: qqqqqqq.33-02.kdns.fr
+    path: /WszDPCAg5aSGUcUART0iRzqa
+- cipher: chacha20-ietf-poly1305
+  name: '[187ms] 🇦🇱[www.v2nodes.com] ss-AL-1490...'
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  port: 43558
+  server: 130.49.189.158
+  type: ss
+- name: '[187ms] 🇹🇭TH_1|2.2MB/s'
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  port: 42000
+  server: 103.14.164.202
+  skip-cert-verify: true
+  type: socks5
+  username: route164JIa2CBPxfy
+  udp: true
+- name: '[187ms] 🇷🇴RO_6|3.3MB/s'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.19
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[190ms] 🇨🇾[www.v2nodes.com] vless-CY-1...'
+  network: ws
+  port: 443
+  server: 213.111.177.107
+  servername: vlso5.1d.mom
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  ws-opts:
+    headers:
+      Host: vlso5.1d.mom
+    path: /fp=chrome
+- name: '[190ms] 🇷🇴RO_1|1.1MB/s'
+  password: None
+  port: 9002
+  server: 193.176.84.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[191ms] 🇷🇴RO_12|3.4MB/s'
+  port: 9002
+  server: 193.176.84.20
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- name: '[191ms] 🇷🇴RO_9|2.6MB/s'
+  port: 9002
+  server: 193.176.84.36
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[212ms] 🇧🇾[www.v2nodes.com] vless-BY-1... #1'
+  network: ws
+  port: 14430
+  server: 95.128.71.79
+  tls: false
+  type: vless
+  uuid: 8cef7621-c6f0-486e-b51d-59c30c5b0b25
+  ws-opts:
+    headers:
+      Host: 95.128.71.79
+    path: /vless
+- client-fingerprint: chrome
+  name: '[217ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #11'
+  port: 443
+  server: free-server.techsonic.dev
+  servername: aka.ms
+  tls: true
+  type: vless
+  uuid: 9afdc92d-4e88-4787-8d75-c95f7685d294
+- name: '[221ms] 🇷🇴RO_7|1.3MB/s'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.23
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[223ms] 🇮🇳[www.v2nodes.com] vless-IN-1...'
+  network: ws
+  port: 14430
+  server: 13.140.56.100
+  tls: false
+  type: vless
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  ws-opts:
+    headers:
+      Host: 13.140.56.100
+    path: /vless
+- client-fingerprint: firefox
+  encryption: none
+  name: '[224ms] 🇩🇪DE_6|3.0MB/s'
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: ''
+  server: r9.pythonmakemigreat.wiki
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    mode: packet-up
+    path: /
+    reuse-settings:
+      max-connections: '3'
+    x-padding-bytes: 100-500
+  xudp: true
+  packet-encoding: xudp
+  servername: assets.study.golangwikito.cfd
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: ios
+  grpc-opts:
+    grpc-service-name: rpc.v2.ObjectService
+  name: '[228ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #9'
+  network: grpc
+  port: 443
+  server: 188.225.44.208
+  servername: origin.dgmasterai.org
+  tls: true
+  type: vless
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: rpc.v2.ObjectService
+  name: '[230ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #7'
+  network: grpc
+  port: 443
+  server: 188.225.38.82
+  servername: origin.dgmasterai.org
+  tls: true
+  type: vless
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: g3x
+  name: '[237ms] 🇱🇻[www.v2nodes.com] vless-LV-1...'
+  network: grpc
+  port: 443
+  server: 46.247.41.18
+  servername: g-it-3.newdomainreska.beer
+  tls: true
+  type: vless
+  uuid: 81c91c05-179f-4b87-95ca-3306677fb310
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
+  name: '[242ms] 🏳[www.v2nodes.com] vless- #9'
+  network: grpc
+  port: 443
+  server: 201.34.129.176
+  servername: v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
+  tls: true
+  type: vless
+  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
+- name: '[244ms] 🇦🇪[www.v2nodes.com] vless-AE-1...'
+  network: ws
+  port: 22573
+  server: 84.235.244.108
+  servername: uae.unixzone.us
+  tls: false
+  type: vless
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  ws-opts:
+    headers:
+      Host: uae.unixzone.us
+    path: /
+- cipher: xchacha20-ietf-poly1305
+  name: '[244ms] 🇳🇬[www.v2nodes.com] ss-NG-1624...'
+  password: npjPVNklV0ria/kdt6A6g70+y3NsKifcFAFLSvSz2Mg=
+  port: 12947
+  server: dlc.deltapc.digital
+  type: ss
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '[245ms] 🇬🇧 英国 | GBR #1'
+  network: ws
+  port: 16645
+  server: b3z1a.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- name: '[246ms] 🏳[www.v2nodes.com] vless-'
+  network: ws
+  port: 14430
+  server: 95.174.68.188
+  servername: 95.174.68.188
+  tls: false
+  type: vless
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  ws-opts:
+    headers:
+      Host: 95.174.68.188
+    path: /vless
+- cipher: aes-256-gcm
+  name: '[254ms] 🇯🇵[www.v2nodes.com] ss-JP-1544...'
+  password: 3eOFeNssde7PYYMv
+  port: 80
+  server: 84.247.155.196
+  type: ss
+- name: '[270ms] [VMess] 🇺🇸 美国 东北部七州电讯网'
+  server: v30.hdacd.com
+  port: 30830
+  type: vmess
+  uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: '[275ms] 🇿🇦[www.v2nodes.com] ss-ZA-1333...'
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
+  port: 16233
+  server: 102.133.165.160
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '[279ms] 🇿🇦[www.v2nodes.com] ss-ZA-1336...'
+  password: aduB9HGxQHjA2SBMRjkHX6
+  port: 443
+  server: 102.37.156.224
+  type: ss
+- name: '[289ms] 🇸🇬[www.v2nodes.com] vless-SG-4...'
+  network: ws
+  port: 8080
+  server: www.gov.se
+  servername: www.gov.se
+  tls: false
+  type: vless
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  ws-opts:
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+    path: /
+- name: '[338ms] undefined - undefined - 1'
+  server: ja304.magiclampcloud.cn
+  type: trojan
+  country: 🇨🇳CN
+  port: 59443
+  password: 06cf12a7fab279375e55e2f0cfdef381
+  skip-cert-verify: true
+  udp: true
+  delay: 2867
+- alterId: 0
+  cipher: auto
+  name: '[341ms] 🇩🇪 德国 | DEU #6'
+  network: tcp
+  port: 5390
+  server: 94.182.145.114
+  tls: false
+  type: vmess
+  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
+- alterId: 0
+  cipher: auto
+  name: '[364ms] 🇩🇪 德国 | DEU 6'
+  port: 5390
+  server: 94.182.145.114
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
+- client-fingerprint: chrome
+  name: '[374ms] 🇺🇸[www.v2nodes.com] vless-US-1...'
+  network: tcp
+  port: 443
+  server: 199.102.217.41
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
+  ws-opts:
+    path: /
+- client-fingerprint: chrome
+  name: '[375ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  network: ws
+  port: 3535
+  server: detun.primesell.ir
+  servername: pars.aitseller.ir
+  tls: true
+  type: vless
+  uuid: 83e56eb0-0876-4647-8ff2-e408cf4247e3
+  ws-opts:
+    headers:
+      Host: ttuit.aitseller.ir
+    path: /
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '[381ms] 🇬🇧 英国 | GBR #2'
+  network: ws
+  port: 16645
+  server: r5g9m.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[410ms] 🇮🇹 意大利 | ITA #12'
+  network: tcp
+  port: 5389
+  server: dashboard.greenstore.top
+  tls: false
+  type: vmess
+  uuid: cd38ed1a-84a1-466b-9c39-0b6366b29b00
+- alterId: 0
+  cipher: auto
+  name: '[425ms] 🇮🇹 意大利 | ITA 12'
+  port: 5389
+  server: dashboard.greenstore.top
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: cd38ed1a-84a1-466b-9c39-0b6366b29b00
+- name: '[458ms] 韩国-008 |4.2MB/s|GPT⁺|YT-KR|NF|D+'
+  type: trojan
+  network: ws
+  server: 121.159.68.210
+  port: 12088
+  password: 5a2c16f9
+  skip-cert-verify: true
+  sni: snippets.kkii.eu.org
+  ws-opts:
+    headers:
+      Host: snippets.kkii.eu.org
+    path: '%2FTelegram%F0%9F%87%A8%F0%9F%87%B3WangCai2'
+- client-fingerprint: chrome
+  name: '[493ms] 🇩🇪[www.v2nodes.com] vless-DE-1...'
+  network: ws
+  port: 443
+  server: xray-bzvhnc.cranl.net
+  servername: xray-bzvhnc.cranl.net
+  tls: true
+  type: vless
+  uuid: 3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07
+  ws-opts:
+    headers:
+      Host: xray-bzvhnc.cranl.net
+    path: /vless
+- client-fingerprint: random
+  grpc-opts:
+    grpc-service-name: grpc-ru
+  name: '[862ms] 🇷🇺[www.v2nodes.com] vless-RU-1... #1'
+  network: grpc
+  port: 443
+  server: xssite.webredirect.org
+  servername: xssite.webredirect.org
+  tls: true
+  type: vless
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+- name: '[1098ms] 🇬🇧[www.v2nodes.com] vless-GB-1...'
+  port: 8443
+  server: node-uk.connectsuite.org
+  servername: node-uk.connectsuite.org
+  tls: true
+  type: vless
+  uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
+- cipher: aes-256-gcm
+  name: '[1179ms] 🇰🇷[www.v2nodes.com] ss-KR-1624...'
+  password: qpowi_vip_tunnel_2026_secure
+  port: 8388
+  server: 211.233.33.228
+  type: ss
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: '[4484ms] 🇷🇺RU_1|3.3MB/s'
+  network: xhttp
+  port: 443
+  server: ru1.meowcat.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    mode: auto
+    path: /3d1dff6cb6b2
+  xudp: true
+  packet-encoding: xudp
+  servername: ru1.meowcat.me
 proxy-groups:
 - name: 🚀 选择代理
   type: select
@@ -2456,750 +2550,828 @@ proxy-groups:
   url: https://www.google.com/
   interval: 300
   proxies:
-  - '[1ms] 🇺🇸[www.v2nodes.com] ss-US-1615... #1'
-  - '[1ms] 🇸🇬[www.v2nodes.com] vless-SG-1... #4'
-  - '[2ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_1'
-  - '[2ms] 🏳[www.v2nodes.com] trojan-'
-  - '[2ms] US_speednode_0027'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG'
-  - '[2ms] 🇺🇸US_10|1.0MB/s'
-  - '[2ms] 🇩🇪DE_2|2.1MB/s'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-2... #2'
-  - '[2ms] 🇩🇪DE_9|2.0MB/s'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-2...'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  - '[2ms] 🇺🇸US_3|2.9MB/s'
-  - '[3ms] 美国-002 |1.9MB/s|GPT|YT-GB|NF|D+'
-  - '[4ms] 德国-002 |1.4MB/s|GPT|YT-US|NF|D+|GM'
-  - '[8ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-209.126.84.189:443'
-  - '[9ms] 🇸🇬[www.v2nodes.com] vless-SG-8...'
-  - '[11ms] 🇩🇪DE_6|3.1MB/s'
-  - '[11ms] 🇯🇵[www.v2nodes.com] vless-JP-1... #1'
-  - '[12ms] VMESS-未知>美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-hgtrojan.zabc.net:2083'
-  - '[12ms] 🇸🇬[www.v2nodes.com] vless-SG-3... #1'
-  - '[15ms] 🇨🇦CA_1|1000KB/s'
-  - '[18ms] 🇳🇱NL_13|1.6MB/s'
-  - '[19ms] 🇸🇬[www.v2nodes.com] vless-SG-9...'
-  - '[19ms] 🇩🇪DE_4|1.2MB/s'
-  - '[19ms] 🇩🇪DE_18|3.2MB/s'
-  - '[19ms] 🇳🇱NL_8|2.8MB/s'
-  - '[19ms] 🇩🇪DE_17|2.9MB/s'
-  - '[19ms] SS-美国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-23.95.76.59:990'
-  - '[19ms] 🇳🇱NL_18|3.4MB/s'
-  - '[19ms] 🇨🇦[www.v2nodes.com] trojan-CA-...'
-  - '[19ms] 🇺🇸US_6|1.3MB/s'
-  - '[20ms] 🇩🇪DE_7|2.4MB/s'
-  - '[21ms] SS-阿塞拜疆-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-45.154.204.7:990'
-  - '[22ms] 🇩🇪DE_11|3.6MB/s'
-  - '[22ms] 🇨🇦[www.v2nodes.com] ss-CA-1538...'
-  - '[22ms] 🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
-  - '[23ms] 🇨🇦[www.v2nodes.com] ss-CA-1558...'
-  - '[23ms] 🇨🇦[www.v2nodes.com] ss-CA-1546...'
-  - '[24ms] SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-23.95.75.146:443'
-  - '[24ms] 🇨🇦[www.v2nodes.com] ss-CA-1545...'
-  - '[25ms] 🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
-  - '[25ms] 🇨🇦[www.v2nodes.com] ss-CA-1557...'
-  - '[26ms] 🇳🇱NL_17|2.3MB/s'
-  - '[26ms] 🇳🇱NL_19|1.3MB/s'
-  - '[26ms] 🇺🇸 美国 | USA #14'
-  - '[26ms] 🇳🇱NL_22|2.1MB/s'
-  - '[27ms] [VMess] 🇺🇸 _US_美国_5'
-  - '[29ms] 🇨🇦CA_2|2.4MB/s'
-  - '[31ms] 🇨🇦[www.v2nodes.com] ss-CA-1559...'
-  - '[32ms] VMESS-未知>澳大利亚-NF解锁澳大利亚自制剧-ChatGPT-TikTok-YouTube-sy4.620720.xyz:443'
-  - '[44ms] 🇺🇸US_4|1.4MB/s'
-  - '[45ms] 🏳[www.v2nodes.com] ss- #12'
-  - '[46ms] 🇺🇸[www.v2nodes.com] ss-US-1615...'
-  - '[46ms] SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080'
-  - '[47ms] 🇺🇸 美国 | USA #12'
-  - '[48ms] 🏳[www.v2nodes.com] vless- #9'
-  - '[49ms] 🇲🇽MX_1|3.4MB/s'
-  - '[51ms] 🇺🇸 美国 | USA #9'
-  - '[51ms] VMESS-美国>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-support.zoom.us:8080'
-  - '[53ms] 🇺🇸 美国 | USA #5'
-  - '[54ms] 🇺🇸 美国 | USA #4'
-  - '[54ms] 🇺🇸 美国 | USA #18'
-  - '[57ms] 🇺🇸US_5|2.5MB/s'
-  - '[58ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c14.waimaojd.com:443'
-  - '[59ms] 🇺🇸US_11|2.8MB/s'
-  - '[60ms] 🇺🇸 美国 | USA #7'
-  - '[62ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c01.waimaojd.com:443'
-  - '[65ms] 🇺🇸 美国 | USA #2'
-  - '[69ms] 🇺🇸US_9|2.3MB/s'
-  - '[82ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c04.waimaojd.com:443'
-  - '[86ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c07.waimaojd.com:443'
-  - '[86ms] 🇬🇧[www.v2nodes.com] ss-GB-1615...'
-  - '[88ms] IE_speednode_0009'
-  - '[90ms] 🏳[www.v2nodes.com] ss- #6'
-  - '[90ms] 🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
-  - '[92ms] 🇺🇸[www.v2nodes.com] ss-US-1620...'
-  - '[93ms] IE_speednode_0010'
-  - '[94ms] 🇬🇧[www.v2nodes.com] ss-GB-1616...'
-  - '[95ms] 🇬🇧[www.v2nodes.com] ss-GB-9184...'
-  - '[95ms] 🏳[www.v2nodes.com] ss- #3'
-  - '[96ms] 🏳[www.v2nodes.com] ss- #5'
-  - '[97ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  - '[98ms] 🇳🇱[www.v2nodes.com] vless-NL-1...'
-  - '[98ms] 🇬🇧GB_2|2.3MB/s'
-  - '[98ms] 🏳[www.v2nodes.com] ss- #7'
-  - '[99ms] 🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  - '[99ms] GB_speednode_0008'
-  - '[99ms] 🇬🇧[www.v2nodes.com] ss-GB-1247...'
-  - '[100ms] NL_speednode_0016'
-  - '[100ms] 🇫🇷[www.v2nodes.com] ss-FR-1616...'
-  - '[100ms] NL_speednode_0015'
-  - '[101ms] 🇳🇱NL_21|2.6MB/s'
-  - '[101ms] NL_speednode_0014'
-  - '[101ms] 🇩🇪DE_16|3.2MB/s'
-  - '[102ms] NL_speednode_0021'
-  - '[102ms] NL_speednode_0020'
-  - '[102ms] 🇳🇱[www.v2nodes.com] ss-NL-1614...'
-  - '[102ms] FR_speednode_0007'
-  - '[103ms] NL_speednode_0022'
-  - '[103ms] 🇨🇿[www.v2nodes.com] vless-CZ-1...'
-  - '[103ms] 🏳[www.v2nodes.com] ss- #2'
-  - '[103ms] 🏳[www.v2nodes.com] ss- #4'
-  - '[104ms] NL_speednode_0019'
-  - '[104ms] DK_speednode_0006'
-  - '[104ms] NL_speednode_0017'
-  - '[104ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #3'
-  - '[105ms] NL_speednode_0018'
-  - '[105ms] 🇺🇸 美国 | USA #17'
-  - '[105ms] 🇫🇷[www.v2nodes.com] ss-FR-1615...'
-  - '[105ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_2'
-  - '[106ms] BE_speednode_0001'
-  - '[106ms] 🇳🇱[www.v2nodes.com] ss-NL-1618...'
-  - '[106ms] 🇳🇱[www.v2nodes.com] ss-NL-1451...'
-  - '[107ms] Telegram@vpnjey #1'
-  - '[107ms] 🇺🇸 美国 | USA #13'
-  - '[108ms] 🇩🇪 德国 | DEU 11'
-  - '[109ms] 🇺🇸US_7|1.2MB/s'
-  - '[109ms] DK_speednode_0004'
-  - '[109ms] DK_speednode_0005'
-  - '[109ms] 🇳🇱[www.v2nodes.com] ss-NL-1400...'
-  - '[110ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #2'
-  - '[110ms] 🇩🇪DE_3|1.1MB/s'
-  - '[110ms] DE_speednode_0003'
-  - '[112ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #4'
-  - '[112ms] 🇨🇭[www.v2nodes.com] ss-CH-1616...'
-  - '[112ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #5'
-  - '[113ms] 🇳🇱[www.v2nodes.com] ss-NL-1564...'
-  - '[113ms] 🏳[www.v2nodes.com] vless- #4'
-  - '[113ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #1'
-  - '[113ms] 🇨🇿CZ_1|1.2MB/s'
-  - '[114ms] 🇩🇪DE_1|1.3MB/s'
-  - '[114ms] 🇩🇪[www.v2nodes.com] vless-DE-1...'
-  - '[114ms] 🇨🇭[www.v2nodes.com] ss-CH-1615...'
-  - '[114ms] 🇩🇪 德国 | DEU #11'
-  - '[114ms] 德国-003 |773KB/s|GPT|YT-DE|NF'
-  - '[114ms] BR_speednode_0002'
-  - '[115ms] 🇮🇹IT_10|1.6MB/s'
-  - '[115ms] 🇩🇪[www.v2nodes.com] ss-DE-1622...'
-  - '[116ms] 🇫🇮[www.v2nodes.com] ss-FI-1621...'
-  - '[116ms] 荷兰 - 阿姆斯特丹 - 1'
-  - '[117ms] 🇦🇹[www.v2nodes.com] ss-AT-1614...'
-  - '[117ms] 🇨🇿CZ_1|3.6MB/s'
-  - '[117ms] 🇳🇱[www.v2nodes.com] ss-NL-1510...'
-  - '[117ms] 🇩🇪DE_3|3.1MB/s'
-  - '[118ms] 🇮🇹IT_5|1.9MB/s'
-  - '[118ms] 意大利 - 米兰 - 8'
-  - '[118ms] 🇮🇹IT_4|2.1MB/s'
-  - '[118ms] 🇮🇹IT_3|1.9MB/s'
-  - '[119ms] 🇦🇹[www.v2nodes.com] ss-AT-1595...'
-  - '[119ms] 意大利 - 米兰 - 1'
-  - '[119ms] 意大利 - 米兰 - 3'
-  - '[119ms] 🇨🇿CZ_2|1.6MB/s'
-  - '[119ms] 🇮🇹[www.v2nodes.com] ss-IT-1597...'
-  - '[120ms] 意大利 - 米兰 - 4'
-  - '[120ms] 🇮🇹IT_7|2.7MB/s'
-  - '[120ms] 🇮🇹IT_1|1.1MB/s'
-  - '[121ms] 意大利 - 米兰 - 6'
-  - '[121ms] 🇷🇸RS_1|4.0MB/s'
-  - '[121ms] 意大利 - 米兰 - 5'
-  - '[121ms] 意大利 - 米兰 - 2'
-  - '[122ms] 意大利 - 米兰 - 7'
-  - '[122ms] 🇮🇹 意大利 | ITA #1'
-  - '[123ms] 🇮🇹IT_8|1.0MB/s'
-  - '[123ms] 🇮🇹IT_6|1.5MB/s'
-  - '[123ms] 🇮🇹IT_9|1.6MB/s'
-  - '[124ms] 🇮🇹 意大利 | ITA #2'
-  - '[124ms] 🇸🇪[www.v2nodes.com] vless-SE-1...'
-  - '[124ms] 🇬🇧GB_3|1.2MB/s'
-  - '[125ms] 🇫🇮[www.v2nodes.com] vless-FI-1... #1'
-  - '[125ms] 🇱🇻LV_1|1.7MB/s'
-  - '[126ms] 🇸🇪[www.v2nodes.com] ss-SE-1615...'
-  - '[126ms] 🇨🇿[www.v2nodes.com] vless-CZ-8...'
-  - '[128ms] 🇺🇸US_2|2.8MB/s'
-  - '[128ms] 🏳[www.v2nodes.com] ss- #1'
-  - '[130ms] 🇮🇳 印度 | IND #1'
-  - '[132ms] 🇩🇪DE_5|2.3MB/s'
-  - '[132ms] 🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - '[133ms] 🇷🇺[www.v2nodes.com] ss-RU-1163...'
-  - '[133ms] 🇷🇴RO_1|1012KB/s'
-  - '[133ms] 🇨🇾CY_1|1.8MB/s'
-  - '[133ms] 🇫🇷[www.v2nodes.com] vless-FR-1...'
-  - '[133ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - '[134ms] 🇮🇱IL_1|2.3MB/s'
-  - '[134ms] 🇪🇬[www.v2nodes.com] ss-EG-1599...'
-  - '[135ms] 🇳🇱 荷兰 | NLD #4'
-  - '[135ms] RO_speednode_0024'
-  - '[135ms] 🇺🇸 美国 | USA #10'
-  - '[135ms] 🇧🇾[www.v2nodes.com] vless-BY-1... #1'
-  - '[135ms] 🇧🇾[www.v2nodes.com] vless-BY-1...'
-  - '[136ms] 🇳🇱 荷兰 | NLD 4'
-  - '[136ms] 🇦🇱[www.v2nodes.com] ss-AL-1490...'
-  - '[141ms] 🇫🇷[www.v2nodes.com] vless-FR-1... #4'
-  - '[141ms] 🇳🇱NL_4|1022KB/s'
-  - '[141ms] Telegram:@v2rayng3'
-  - '[142ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
-  - '[142ms] 🇯🇵[www.v2nodes.com] ss-JP-1624...'
-  - '[142ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #6'
-  - '[143ms] 🇩🇪 德国 | DEU #10'
-  - '[146ms] VMESS-美国>日本-NF解锁日本地区非自制剧-ChatGPT-YouTube-t1.620720.xyz:8443'
-  - '[147ms] 🏳[www.v2nodes.com] vless- #8'
-  - '[148ms] 🏳[www.v2nodes.com] vless- #7'
-  - '[148ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #5'
-  - '[149ms] 日本-003 |689KB/s'
-  - '[154ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #2'
-  - '[160ms] 🇺🇸 美国 | USA #15'
-  - '[161ms] 🇫🇮FI_1|1.1MB/s'
-  - '[162ms] 🏳[www.v2nodes.com] ss- #11'
-  - '[162ms] @OutlineReleasedKey #3'
-  - '[163ms] 🇷🇴RO_2|1.7MB/s'
-  - '[165ms] 🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
-  - '[172ms] 🇩🇪[www.v2nodes.com] ss-DE-1592...'
-  - '[174ms] 🇦🇪[www.v2nodes.com] vless-AE-1...'
-  - '[183ms] 🇦🇪[www.v2nodes.com] vless-AE-1... #1'
-  - '[187ms] 🇺🇸 美国 | USA #1'
-  - '[190ms] 🇰🇷[www.v2nodes.com] vless-KR-1...'
-  - '[192ms] 🇸🇬[www.v2nodes.com] vless-SG-9... #1'
-  - '[193ms] 🇮🇳[www.v2nodes.com] vless-IN-1...'
-  - '[194ms] 🇱🇻[www.v2nodes.com] vless-LV-1...'
-  - '[203ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  - '[203ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  - '[208ms] 🏳[www.v2nodes.com] vless- #5'
-  - '[209ms] 🇲🇾[www.v2nodes.com] trojan-MY-...'
-  - '[209ms] 🇸🇬[www.v2nodes.com] ss-SG-1615...'
-  - '[230ms] 🇿🇦[www.v2nodes.com] ss-ZA-1333...'
-  - '[236ms] 🏳[www.v2nodes.com] ss- #13'
-  - '[236ms] 🇺🇸 美国 | USA #6'
-  - '[241ms] 🏳[www.v2nodes.com] vless-'
-  - '[251ms] 🇸🇦[www.v2nodes.com] vless-SA-1...'
-  - '[261ms] [VMess] 🇺🇸 美国 东北部七州电讯网'
-  - '[264ms] 🇺🇸 美国 | USA #8'
-  - '[273ms] 🇺🇸 美国 | USA #3'
-  - '[355ms] 🇷🇺[www.v2nodes.com] vless-RU-1... #2'
-  - '[371ms] 🇫🇮[www.v2nodes.com] trojan-FI-...'
-  - '[487ms] 韩国-008 |4.2MB/s|GPT⁺|YT-KR|NF|D+'
-  - '[564ms] undefined - undefined - 1'
-  - '[600ms] 🏳[www.v2nodes.com] vless- #1'
-  - '[693ms] 🇺🇸 美国 | USA 5'
-  - '[702ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #4'
-  - '[1156ms] 🇫🇷[www.v2nodes.com] vless-FR-1... #1'
-  - '[1176ms] 🏳[www.v2nodes.com] ss-'
-  - '[1177ms] 🇩🇪[www.v2nodes.com] ss-DE-1608...'
-  - '[1186ms] 韩国-007 |821KB/s'
-  - '[1218ms] 🇷🇴RO_3|3.8MB/s'
+  - '[5ms] 🇩🇪DE_2|4.4MB/s'
+  - '[5ms] 🇳🇱NL_2|2.3MB/s'
+  - '[5ms] 🇸🇬[www.v2nodes.com] vless-SG-3...'
+  - '[5ms] 🇸🇬[www.v2nodes.com] vless-SG-9...'
+  - '[5ms] US_speednode_0027'
+  - '[5ms] 🏳[www.v2nodes.com] vless- #13'
+  - '[5ms] 🇩🇪DE_8|3.5MB/s'
+  - '[5ms] 🇺🇸US_1|1.0MB/s'
+  - '[6ms] 🇫🇮[www.v2nodes.com] vless-FI-1... #2'
+  - '[6ms] 🇸🇬[www.v2nodes.com] vless-SG-2...'
+  - '[6ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_1'
+  - '[6ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_2'
+  - '[6ms] [VMess] 🇺🇸 _US_美国_5'
+  - '[7ms] 🇱🇰[www.v2nodes.com] vless-LK-7...'
+  - '[7ms] 美国-002 |1.9MB/s|GPT|YT-GB|NF|D+'
+  - '[9ms] 🇸🇬[www.v2nodes.com] trojan-SG-...'
+  - '[9ms] 德国-002 |1.4MB/s|GPT|YT-US|NF|D+|GM'
+  - '[14ms] 🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+  - '[22ms] 🇸🇬[www.v2nodes.com] vless-SG-8...'
+  - '[24ms] 🇪🇸 西班牙 | ESP #1'
+  - '[25ms] 🇺🇸[www.v2nodes.com] ss-US-1615...'
+  - '[29ms] 🇨🇦 加拿大 | CAN #1'
+  - '[29ms] 🇺🇸US_4|2.3MB/s'
+  - '[29ms] 🇺🇸US_11|3.1MB/s'
+  - '[29ms] 🇺🇸US_13|1.9MB/s'
+  - '[29ms] 🇺🇸US_7|1.4MB/s'
+  - '[29ms] SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080'
+  - '[29ms] 🇳🇱 荷兰 | NLD #4'
+  - '[29ms] 🇺🇸US_18|3.3MB/s'
+  - '[29ms] 🇺🇸US_12|2.5MB/s'
+  - '[30ms] 🇺🇸US_6|1.4MB/s'
+  - '[30ms] 🇺🇸US_5|1.7MB/s'
+  - '[30ms] 🇺🇸US_17|1.3MB/s'
+  - '[30ms] 🏳[www.v2nodes.com] ss- #6'
+  - '[30ms] VMESS-美国>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-support.zoom.us:8080'
+  - '[31ms] 🇺🇸US_10|3.2MB/s'
+  - '[31ms] 🇺🇸US_16|2.8MB/s'
+  - '[36ms] 🇺🇸 美国 | USA #1'
+  - '[37ms] 🇸🇬[www.v2nodes.com] vless-SG #4'
+  - '[39ms] VMESS-美国>日本-NF解锁日本地区非自制剧-ChatGPT-YouTube-t1.620720.xyz:8443'
+  - '[40ms] VMESS-未知>澳大利亚-NF解锁澳大利亚自制剧-ChatGPT-TikTok-YouTube-sy4.620720.xyz:443'
+  - '[41ms] 🇸🇬[www.v2nodes.com] vless-SG-7...'
+  - '[43ms] 🇺🇸US_15|2.9MB/s'
+  - '[47ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-209.126.84.189:443'
+  - '[47ms] 🏳[www.v2nodes.com] vless- #12'
+  - '[50ms] 🇺🇸[www.v2nodes.com] ss-US-1615... #1'
+  - '[54ms] VMESS-未知>美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-hgtrojan.zabc.net:2083'
+  - '[57ms] 🇩🇪DE_7|3.3MB/s'
+  - '[57ms] 🇺🇸 美国 | USA #7'
+  - '[59ms] 🇺🇸[www.v2nodes.com] ss-US-1551...'
+  - '[59ms] 🇺🇸[www.v2nodes.com] ss-US-1539...'
+  - '[59ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c14.waimaojd.com:443'
+  - '[60ms] 🇺🇸 美国 | USA #6'
+  - '[62ms] SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-23.95.75.146:443'
+  - '[63ms] 🇺🇸US_9|3.3MB/s'
+  - '[63ms] SS-美国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-23.95.76.59:990'
+  - '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1559...'
+  - '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1546...'
+  - '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
+  - '[65ms] SS-阿塞拜疆-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-45.154.204.7:990'
+  - '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1545...'
+  - '[65ms] 🏳[www.v2nodes.com] ss- #1'
+  - '[66ms] 🇺🇸 美国 | USA #5'
+  - '[66ms] VMESS-加拿大-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-51.79.102.253:80'
+  - '[66ms] 🇨🇦[www.v2nodes.com] ss-CA-1558...'
+  - '[67ms] 🇲🇽MX_2|2.8MB/s'
+  - '[67ms] 🇺🇸US_2|3.7MB/s'
+  - '[67ms] 🇲🇽MX_3|2.3MB/s'
+  - '[69ms] 🇲🇽MX_1|1.9MB/s'
+  - '[69ms] 🇨🇦[www.v2nodes.com] ss-CA-1538...'
+  - '[69ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c01.waimaojd.com:443'
+  - '[70ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c04.waimaojd.com:443'
+  - '[77ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c07.waimaojd.com:443'
+  - '[80ms] 🇯🇵 日本 | JPN #1'
+  - '[91ms] 🇺🇸US_2|2.8MB/s'
+  - '[94ms] 🇺🇸US_14|2.9MB/s'
+  - '[98ms] 🇯🇵[www.v2nodes.com] vless-JP-1... #1'
+  - '[103ms] 🇯🇵[www.v2nodes.com] ss-JP-1624...'
+  - '[105ms] 日本-003 |689KB/s'
+  - '[106ms] 🇨🇦[www.v2nodes.com] ss-CA-1557...'
+  - '[111ms] 🇺🇸[www.v2nodes.com] ss-US-1544...'
+  - '[113ms] 🇯🇵JP_1|3.6MB/s'
+  - '[121ms] 韩国-007 |821KB/s'
+  - '[124ms] IE_speednode_0010'
+  - '[136ms] ❓Other_4|1.0MB/s'
+  - '[136ms] IE_speednode_0009'
+  - '[137ms] 🇨🇿[www.v2nodes.com] vless-CZ-1...'
+  - '[137ms] 🇬🇧GB_1|2.8MB/s'
+  - '[137ms] 🇳🇱NL_14|3.1MB/s'
+  - '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  - '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1247...'
+  - '[138ms] 🇳🇱[www.v2nodes.com] ss-NL-1614...'
+  - '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1602...'
+  - '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1616...'
+  - '[139ms] 🇳🇱[www.v2nodes.com] ss-NL-1618...'
+  - '[139ms] GB_speednode_0008'
+  - '[140ms] 🇳🇱NL_7|4.4MB/s'
+  - '[140ms] NL_speednode_0020'
+  - '[140ms] 🇳🇱NL_6|4.3MB/s'
+  - '[140ms] NL_speednode_0015'
+  - '[140ms] NL_speednode_0021'
+  - '[140ms] NL_speednode_0022'
+  - '[140ms] 🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
+  - '[140ms] 🇳🇱NL_11|3.2MB/s'
+  - '[141ms] FR_speednode_0007'
+  - '[141ms] 🇫🇷FR_2|3.6MB/s'
+  - '[142ms] 🏳[www.v2nodes.com] ss- #3'
+  - '[142ms] 🇳🇱NL_1|1.2MB/s'
+  - '[142ms] 🇫🇷[www.v2nodes.com] vless-FR-1...'
+  - '[142ms] 🇬🇧[www.v2nodes.com] ss-GB-1615...'
+  - '[144ms] 🇰🇷[www.v2nodes.com] vless-KR-1...'
+  - '[144ms] 🏳[www.v2nodes.com] vless- #8'
+  - '[144ms] 🇫🇷[www.v2nodes.com] ss-FR-1616...'
+  - '[145ms] 🇳🇱NL_15|3.5MB/s'
+  - '[145ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  - '[146ms] BE_speednode_0001'
+  - '[146ms] 🇧🇪BE_1|2.8MB/s'
+  - '[146ms] 🇫🇷[www.v2nodes.com] ss-FR-1615...'
+  - '[146ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
+  - '[147ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  - '[147ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  - '[147ms] 🇺🇸[www.v2nodes.com] ss-US-1620...'
+  - '[148ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+  - '[148ms] 🇩🇪DE_5|1.2MB/s'
+  - '[148ms] DK_speednode_0005'
+  - '[148ms] 🇩🇪DE_4|2.1MB/s'
+  - '[149ms] 🇩🇪DE_3|2.5MB/s'
+  - '[150ms] 🇨🇿CZ_1|3.4MB/s'
+  - '[150ms] DK_speednode_0004'
+  - '[151ms] 🇬🇧[www.v2nodes.com] ss-GB-9184...'
+  - '[151ms] 🏳[www.v2nodes.com] ss- #4'
+  - '[151ms] DE_speednode_0003'
+  - '[152ms] 🏳[www.v2nodes.com] vless- #5'
+  - '[152ms] 🇩🇪[www.v2nodes.com] ss-DE-1592...'
+  - '[152ms] 🇩🇪DE_1|2.2MB/s'
+  - '[153ms] 🇩🇪[www.v2nodes.com] ss-DE-1622...'
+  - '[153ms] 🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  - '[154ms] 🇩🇪 德国 | DEU #1'
+  - '[154ms] 🇫🇮[www.v2nodes.com] ss-FI-1621...'
+  - '[154ms] 🇳🇱[www.v2nodes.com] ss-NL-1564...'
+  - '[154ms] 🇩🇪[www.v2nodes.com] ss-DE-1608...'
+  - '[155ms] 🏳[www.v2nodes.com] ss-'
+  - '[155ms] 🏳[www.v2nodes.com] vless- #4'
+  - '[155ms] 🇩🇪DE_9|2.6MB/s'
+  - '[156ms] DK_speednode_0006'
+  - '[156ms] 德国-003 |773KB/s|GPT|YT-DE|NF'
+  - '[156ms] 🇸🇪SE_1|1.6MB/s'
+  - '[156ms] 🇫🇮[www.v2nodes.com] vless-FI-1... #1'
+  - '[156ms] 🇺🇸[www.v2nodes.com] vless-US-1... #4'
+  - '[157ms] 🇮🇹[www.v2nodes.com] ss-IT-1597...'
+  - '[157ms] 🇸🇪[www.v2nodes.com] vless-SE-1...'
+  - '[157ms] 🇳🇱[www.v2nodes.com] ss-NL-1510...'
+  - '[157ms] 🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
+  - '[157ms] 🇩🇪[www.v2nodes.com] ss-DE-1624...'
+  - '[158ms] 🇨🇿CZ_1|1.2MB/s'
+  - '[158ms] 🇨🇭[www.v2nodes.com] ss-CH-1616...'
+  - '[159ms] 🇳🇱NL_10|3.8MB/s'
+  - '[159ms] 🇳🇱NL_5|2.7MB/s'
+  - '[159ms] 🇳🇱NL_9|2.6MB/s'
+  - '[159ms] 🇳🇱NL_13|3.5MB/s'
+  - '[159ms] 🇨🇿[www.v2nodes.com] vless-CZ-8...'
+  - '[159ms] NL_speednode_0014'
+  - '[159ms] NL_speednode_0017'
+  - '[160ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - '[160ms] NL_speednode_0016'
+  - '[160ms] 🇳🇱NL_12|2.5MB/s'
+  - '[160ms] 🇯🇵JP_2|2.0MB/s'
+  - '[160ms] 🇸🇬[www.v2nodes.com] ss-SG-1615...'
+  - '[160ms] 🇳🇱NL_8|3.8MB/s'
+  - '[160ms] 🇨🇿CZ_2|2.8MB/s'
+  - '[160ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  - '[160ms] 🇮🇹 意大利 | ITA #1'
+  - '[160ms] 🇮🇹 意大利 | ITA #4'
+  - '[160ms] NL_speednode_0018'
+  - '[161ms] 🇮🇹 意大利 | ITA #6'
+  - '[161ms] 🇮🇹IT_7|1.6MB/s'
+  - '[161ms] 🏳[www.v2nodes.com] vless- #11'
+  - '[161ms] 🇮🇹IT_8|3.0MB/s'
+  - '[162ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  - '[162ms] Telegram@vpnjey #1'
+  - '[162ms] 🇮🇹IT_2|2.9MB/s'
+  - '[162ms] 意大利 - 米兰 - 8'
+  - '[162ms] 🇮🇹 意大利 | ITA #3'
+  - '[162ms] 🇮🇹 意大利 | ITA #2'
+  - '[162ms] 意大利 - 米兰 - 7'
+  - '[162ms] NL_speednode_0019'
+  - '[162ms] 🇮🇹 意大利 | ITA #8'
+  - '[162ms] 🇮🇹 意大利 | ITA #10'
+  - '[162ms] 🇮🇹 意大利 | ITA #9'
+  - '[162ms] 🇮🇹IT_1|2.4MB/s'
+  - '[162ms] 🇮🇹IT_4|3.6MB/s'
+  - '[162ms] 🇮🇹 意大利 | ITA #7'
+  - '[163ms] 🇮🇹 意大利 | ITA #5'
+  - '[164ms] 🇪🇸[www.v2nodes.com] ss-ES-1443...'
+  - '[164ms] 🇦🇹[www.v2nodes.com] ss-AT-1595...'
+  - '[165ms] 🏳[www.v2nodes.com] vless- #10'
+  - '[165ms] 🇸🇪[www.v2nodes.com] ss-SE-1615...'
+  - '[165ms] 意大利 - 米兰 - 5'
+  - '[166ms] 意大利 - 米兰 - 2'
+  - '[166ms] BR_speednode_0002'
+  - '[166ms] 🇮🇹IT_5|3.7MB/s'
+  - '[166ms] 意大利 - 米兰 - 6'
+  - '[166ms] 🇨🇭[www.v2nodes.com] ss-CH-1615...'
+  - '[166ms] 🇲🇾[www.v2nodes.com] trojan-MY-...'
+  - '[167ms] 🇱🇹LT_1|3.3MB/s'
+  - '[167ms] 🏳[www.v2nodes.com] vless- #2'
+  - '[169ms] 意大利 - 米兰 - 3'
+  - '[169ms] 🇮🇹IT_6|4.0MB/s'
+  - '[169ms] 🇮🇹IT_3|2.9MB/s'
+  - '[170ms] 意大利 - 米兰 - 1'
+  - '[170ms] 🏳[www.v2nodes.com] vless- #1'
+  - '[171ms] 意大利 - 米兰 - 4'
+  - '[172ms] 🇮🇩ID_1|1.6MB/s'
+  - '[173ms] 🇷🇴RO_13|2.7MB/s'
+  - '[173ms] 🇧🇾[www.v2nodes.com] vless-BY-1...'
+  - '[174ms] 🇷🇴RO_11|3.9MB/s'
+  - '[174ms] 🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  - '[175ms] 🇱🇻LV_1|1.2MB/s'
+  - '[175ms] RO_speednode_0024'
+  - '[177ms] 🇷🇴RO_8|3.1MB/s'
+  - '[178ms] 🇵🇱PL_1|4.8MB/s'
+  - '[178ms] 🇦🇺AU_1|1.3MB/s'
+  - '[179ms] 🇷🇴RO_2|2.2MB/s'
+  - '[181ms] 🇳🇱NL_4|1.7MB/s'
+  - '[181ms] 🇷🇺[www.v2nodes.com] ss-RU-1163...'
+  - '[181ms] 🇷🇴RO_10|1.2MB/s'
+  - '[181ms] 🇷🇴RO_3|2.0MB/s'
+  - '[181ms] 🇷🇴RO_5|1.1MB/s'
+  - '[183ms] Telegram:@v2rayng3'
+  - '[184ms] 🇷🇴RO_4|3.0MB/s'
+  - '[184ms] 🇩🇪 德国 | DEU #5'
+  - '[185ms] 🇺🇸 美国 | USA #4'
+  - '[187ms] 🇦🇱[www.v2nodes.com] ss-AL-1490...'
+  - '[187ms] 🇹🇭TH_1|2.2MB/s'
+  - '[187ms] 🇷🇴RO_6|3.3MB/s'
+  - '[190ms] 🇨🇾[www.v2nodes.com] vless-CY-1...'
+  - '[190ms] 🇷🇴RO_1|1.1MB/s'
+  - '[191ms] 🇷🇴RO_12|3.4MB/s'
+  - '[191ms] 🇷🇴RO_9|2.6MB/s'
+  - '[212ms] 🇧🇾[www.v2nodes.com] vless-BY-1... #1'
+  - '[217ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #11'
+  - '[221ms] 🇷🇴RO_7|1.3MB/s'
+  - '[223ms] 🇮🇳[www.v2nodes.com] vless-IN-1...'
+  - '[224ms] 🇩🇪DE_6|3.0MB/s'
+  - '[228ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #9'
+  - '[230ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #7'
+  - '[237ms] 🇱🇻[www.v2nodes.com] vless-LV-1...'
+  - '[242ms] 🏳[www.v2nodes.com] vless- #9'
+  - '[244ms] 🇦🇪[www.v2nodes.com] vless-AE-1...'
+  - '[244ms] 🇳🇬[www.v2nodes.com] ss-NG-1624...'
+  - '[245ms] 🇬🇧 英国 | GBR #1'
+  - '[246ms] 🏳[www.v2nodes.com] vless-'
+  - '[254ms] 🇯🇵[www.v2nodes.com] ss-JP-1544...'
+  - '[270ms] [VMess] 🇺🇸 美国 东北部七州电讯网'
+  - '[275ms] 🇿🇦[www.v2nodes.com] ss-ZA-1333...'
+  - '[279ms] 🇿🇦[www.v2nodes.com] ss-ZA-1336...'
+  - '[289ms] 🇸🇬[www.v2nodes.com] vless-SG-4...'
+  - '[338ms] undefined - undefined - 1'
+  - '[341ms] 🇩🇪 德国 | DEU #6'
+  - '[364ms] 🇩🇪 德国 | DEU 6'
+  - '[374ms] 🇺🇸[www.v2nodes.com] vless-US-1...'
+  - '[375ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  - '[381ms] 🇬🇧 英国 | GBR #2'
+  - '[410ms] 🇮🇹 意大利 | ITA #12'
+  - '[425ms] 🇮🇹 意大利 | ITA 12'
+  - '[458ms] 韩国-008 |4.2MB/s|GPT⁺|YT-KR|NF|D+'
+  - '[493ms] 🇩🇪[www.v2nodes.com] vless-DE-1...'
+  - '[862ms] 🇷🇺[www.v2nodes.com] vless-RU-1... #1'
+  - '[1098ms] 🇬🇧[www.v2nodes.com] vless-GB-1...'
+  - '[1179ms] 🇰🇷[www.v2nodes.com] ss-KR-1624...'
+  - '[4484ms] 🇷🇺RU_1|3.3MB/s'
 - name: 🔰 延迟最低
   type: url-test
   url: https://www.google.com/
   interval: 300
   tolerance: 20
   proxies:
-  - '[1ms] 🇺🇸[www.v2nodes.com] ss-US-1615... #1'
-  - '[1ms] 🇸🇬[www.v2nodes.com] vless-SG-1... #4'
-  - '[2ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_1'
-  - '[2ms] 🏳[www.v2nodes.com] trojan-'
-  - '[2ms] US_speednode_0027'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG'
-  - '[2ms] 🇺🇸US_10|1.0MB/s'
-  - '[2ms] 🇩🇪DE_2|2.1MB/s'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-2... #2'
-  - '[2ms] 🇩🇪DE_9|2.0MB/s'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-2...'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  - '[2ms] 🇺🇸US_3|2.9MB/s'
-  - '[3ms] 美国-002 |1.9MB/s|GPT|YT-GB|NF|D+'
-  - '[4ms] 德国-002 |1.4MB/s|GPT|YT-US|NF|D+|GM'
-  - '[8ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-209.126.84.189:443'
-  - '[9ms] 🇸🇬[www.v2nodes.com] vless-SG-8...'
-  - '[11ms] 🇩🇪DE_6|3.1MB/s'
-  - '[11ms] 🇯🇵[www.v2nodes.com] vless-JP-1... #1'
-  - '[12ms] VMESS-未知>美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-hgtrojan.zabc.net:2083'
-  - '[12ms] 🇸🇬[www.v2nodes.com] vless-SG-3... #1'
-  - '[15ms] 🇨🇦CA_1|1000KB/s'
-  - '[18ms] 🇳🇱NL_13|1.6MB/s'
-  - '[19ms] 🇸🇬[www.v2nodes.com] vless-SG-9...'
-  - '[19ms] 🇩🇪DE_4|1.2MB/s'
-  - '[19ms] 🇩🇪DE_18|3.2MB/s'
-  - '[19ms] 🇳🇱NL_8|2.8MB/s'
-  - '[19ms] 🇩🇪DE_17|2.9MB/s'
-  - '[19ms] SS-美国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-23.95.76.59:990'
-  - '[19ms] 🇳🇱NL_18|3.4MB/s'
-  - '[19ms] 🇨🇦[www.v2nodes.com] trojan-CA-...'
-  - '[19ms] 🇺🇸US_6|1.3MB/s'
-  - '[20ms] 🇩🇪DE_7|2.4MB/s'
-  - '[21ms] SS-阿塞拜疆-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-45.154.204.7:990'
-  - '[22ms] 🇩🇪DE_11|3.6MB/s'
-  - '[22ms] 🇨🇦[www.v2nodes.com] ss-CA-1538...'
-  - '[22ms] 🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
-  - '[23ms] 🇨🇦[www.v2nodes.com] ss-CA-1558...'
-  - '[23ms] 🇨🇦[www.v2nodes.com] ss-CA-1546...'
-  - '[24ms] SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-23.95.75.146:443'
-  - '[24ms] 🇨🇦[www.v2nodes.com] ss-CA-1545...'
-  - '[25ms] 🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
-  - '[25ms] 🇨🇦[www.v2nodes.com] ss-CA-1557...'
-  - '[26ms] 🇳🇱NL_17|2.3MB/s'
-  - '[26ms] 🇳🇱NL_19|1.3MB/s'
-  - '[26ms] 🇺🇸 美国 | USA #14'
-  - '[26ms] 🇳🇱NL_22|2.1MB/s'
-  - '[27ms] [VMess] 🇺🇸 _US_美国_5'
-  - '[29ms] 🇨🇦CA_2|2.4MB/s'
-  - '[31ms] 🇨🇦[www.v2nodes.com] ss-CA-1559...'
-  - '[32ms] VMESS-未知>澳大利亚-NF解锁澳大利亚自制剧-ChatGPT-TikTok-YouTube-sy4.620720.xyz:443'
-  - '[44ms] 🇺🇸US_4|1.4MB/s'
-  - '[45ms] 🏳[www.v2nodes.com] ss- #12'
-  - '[46ms] 🇺🇸[www.v2nodes.com] ss-US-1615...'
-  - '[46ms] SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080'
-  - '[47ms] 🇺🇸 美国 | USA #12'
-  - '[48ms] 🏳[www.v2nodes.com] vless- #9'
-  - '[49ms] 🇲🇽MX_1|3.4MB/s'
-  - '[51ms] 🇺🇸 美国 | USA #9'
-  - '[51ms] VMESS-美国>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-support.zoom.us:8080'
-  - '[53ms] 🇺🇸 美国 | USA #5'
-  - '[54ms] 🇺🇸 美国 | USA #4'
-  - '[54ms] 🇺🇸 美国 | USA #18'
-  - '[57ms] 🇺🇸US_5|2.5MB/s'
-  - '[58ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c14.waimaojd.com:443'
-  - '[59ms] 🇺🇸US_11|2.8MB/s'
-  - '[60ms] 🇺🇸 美国 | USA #7'
-  - '[62ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c01.waimaojd.com:443'
-  - '[65ms] 🇺🇸 美国 | USA #2'
-  - '[69ms] 🇺🇸US_9|2.3MB/s'
-  - '[82ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c04.waimaojd.com:443'
-  - '[86ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c07.waimaojd.com:443'
-  - '[86ms] 🇬🇧[www.v2nodes.com] ss-GB-1615...'
-  - '[88ms] IE_speednode_0009'
-  - '[90ms] 🏳[www.v2nodes.com] ss- #6'
-  - '[90ms] 🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
-  - '[92ms] 🇺🇸[www.v2nodes.com] ss-US-1620...'
-  - '[93ms] IE_speednode_0010'
-  - '[94ms] 🇬🇧[www.v2nodes.com] ss-GB-1616...'
-  - '[95ms] 🇬🇧[www.v2nodes.com] ss-GB-9184...'
-  - '[95ms] 🏳[www.v2nodes.com] ss- #3'
-  - '[96ms] 🏳[www.v2nodes.com] ss- #5'
-  - '[97ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  - '[98ms] 🇳🇱[www.v2nodes.com] vless-NL-1...'
-  - '[98ms] 🇬🇧GB_2|2.3MB/s'
-  - '[98ms] 🏳[www.v2nodes.com] ss- #7'
-  - '[99ms] 🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  - '[99ms] GB_speednode_0008'
-  - '[99ms] 🇬🇧[www.v2nodes.com] ss-GB-1247...'
-  - '[100ms] NL_speednode_0016'
-  - '[100ms] 🇫🇷[www.v2nodes.com] ss-FR-1616...'
-  - '[100ms] NL_speednode_0015'
-  - '[101ms] 🇳🇱NL_21|2.6MB/s'
-  - '[101ms] NL_speednode_0014'
-  - '[101ms] 🇩🇪DE_16|3.2MB/s'
-  - '[102ms] NL_speednode_0021'
-  - '[102ms] NL_speednode_0020'
-  - '[102ms] 🇳🇱[www.v2nodes.com] ss-NL-1614...'
-  - '[102ms] FR_speednode_0007'
-  - '[103ms] NL_speednode_0022'
-  - '[103ms] 🇨🇿[www.v2nodes.com] vless-CZ-1...'
-  - '[103ms] 🏳[www.v2nodes.com] ss- #2'
-  - '[103ms] 🏳[www.v2nodes.com] ss- #4'
-  - '[104ms] NL_speednode_0019'
-  - '[104ms] DK_speednode_0006'
-  - '[104ms] NL_speednode_0017'
-  - '[104ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #3'
-  - '[105ms] NL_speednode_0018'
-  - '[105ms] 🇺🇸 美国 | USA #17'
-  - '[105ms] 🇫🇷[www.v2nodes.com] ss-FR-1615...'
-  - '[105ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_2'
-  - '[106ms] BE_speednode_0001'
-  - '[106ms] 🇳🇱[www.v2nodes.com] ss-NL-1618...'
-  - '[106ms] 🇳🇱[www.v2nodes.com] ss-NL-1451...'
-  - '[107ms] Telegram@vpnjey #1'
-  - '[107ms] 🇺🇸 美国 | USA #13'
-  - '[108ms] 🇩🇪 德国 | DEU 11'
-  - '[109ms] 🇺🇸US_7|1.2MB/s'
-  - '[109ms] DK_speednode_0004'
-  - '[109ms] DK_speednode_0005'
-  - '[109ms] 🇳🇱[www.v2nodes.com] ss-NL-1400...'
-  - '[110ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #2'
-  - '[110ms] 🇩🇪DE_3|1.1MB/s'
-  - '[110ms] DE_speednode_0003'
-  - '[112ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #4'
-  - '[112ms] 🇨🇭[www.v2nodes.com] ss-CH-1616...'
-  - '[112ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #5'
-  - '[113ms] 🇳🇱[www.v2nodes.com] ss-NL-1564...'
-  - '[113ms] 🏳[www.v2nodes.com] vless- #4'
-  - '[113ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #1'
-  - '[113ms] 🇨🇿CZ_1|1.2MB/s'
-  - '[114ms] 🇩🇪DE_1|1.3MB/s'
-  - '[114ms] 🇩🇪[www.v2nodes.com] vless-DE-1...'
-  - '[114ms] 🇨🇭[www.v2nodes.com] ss-CH-1615...'
-  - '[114ms] 🇩🇪 德国 | DEU #11'
-  - '[114ms] 德国-003 |773KB/s|GPT|YT-DE|NF'
-  - '[114ms] BR_speednode_0002'
-  - '[115ms] 🇮🇹IT_10|1.6MB/s'
-  - '[115ms] 🇩🇪[www.v2nodes.com] ss-DE-1622...'
-  - '[116ms] 🇫🇮[www.v2nodes.com] ss-FI-1621...'
-  - '[116ms] 荷兰 - 阿姆斯特丹 - 1'
-  - '[117ms] 🇦🇹[www.v2nodes.com] ss-AT-1614...'
-  - '[117ms] 🇨🇿CZ_1|3.6MB/s'
-  - '[117ms] 🇳🇱[www.v2nodes.com] ss-NL-1510...'
-  - '[117ms] 🇩🇪DE_3|3.1MB/s'
-  - '[118ms] 🇮🇹IT_5|1.9MB/s'
-  - '[118ms] 意大利 - 米兰 - 8'
-  - '[118ms] 🇮🇹IT_4|2.1MB/s'
-  - '[118ms] 🇮🇹IT_3|1.9MB/s'
-  - '[119ms] 🇦🇹[www.v2nodes.com] ss-AT-1595...'
-  - '[119ms] 意大利 - 米兰 - 1'
-  - '[119ms] 意大利 - 米兰 - 3'
-  - '[119ms] 🇨🇿CZ_2|1.6MB/s'
-  - '[119ms] 🇮🇹[www.v2nodes.com] ss-IT-1597...'
-  - '[120ms] 意大利 - 米兰 - 4'
-  - '[120ms] 🇮🇹IT_7|2.7MB/s'
-  - '[120ms] 🇮🇹IT_1|1.1MB/s'
-  - '[121ms] 意大利 - 米兰 - 6'
-  - '[121ms] 🇷🇸RS_1|4.0MB/s'
-  - '[121ms] 意大利 - 米兰 - 5'
-  - '[121ms] 意大利 - 米兰 - 2'
-  - '[122ms] 意大利 - 米兰 - 7'
-  - '[122ms] 🇮🇹 意大利 | ITA #1'
-  - '[123ms] 🇮🇹IT_8|1.0MB/s'
-  - '[123ms] 🇮🇹IT_6|1.5MB/s'
-  - '[123ms] 🇮🇹IT_9|1.6MB/s'
-  - '[124ms] 🇮🇹 意大利 | ITA #2'
-  - '[124ms] 🇸🇪[www.v2nodes.com] vless-SE-1...'
-  - '[124ms] 🇬🇧GB_3|1.2MB/s'
-  - '[125ms] 🇫🇮[www.v2nodes.com] vless-FI-1... #1'
-  - '[125ms] 🇱🇻LV_1|1.7MB/s'
-  - '[126ms] 🇸🇪[www.v2nodes.com] ss-SE-1615...'
-  - '[126ms] 🇨🇿[www.v2nodes.com] vless-CZ-8...'
-  - '[128ms] 🇺🇸US_2|2.8MB/s'
-  - '[128ms] 🏳[www.v2nodes.com] ss- #1'
-  - '[130ms] 🇮🇳 印度 | IND #1'
-  - '[132ms] 🇩🇪DE_5|2.3MB/s'
-  - '[132ms] 🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - '[133ms] 🇷🇺[www.v2nodes.com] ss-RU-1163...'
-  - '[133ms] 🇷🇴RO_1|1012KB/s'
-  - '[133ms] 🇨🇾CY_1|1.8MB/s'
-  - '[133ms] 🇫🇷[www.v2nodes.com] vless-FR-1...'
-  - '[133ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - '[134ms] 🇮🇱IL_1|2.3MB/s'
-  - '[134ms] 🇪🇬[www.v2nodes.com] ss-EG-1599...'
-  - '[135ms] 🇳🇱 荷兰 | NLD #4'
-  - '[135ms] RO_speednode_0024'
-  - '[135ms] 🇺🇸 美国 | USA #10'
-  - '[135ms] 🇧🇾[www.v2nodes.com] vless-BY-1... #1'
-  - '[135ms] 🇧🇾[www.v2nodes.com] vless-BY-1...'
-  - '[136ms] 🇳🇱 荷兰 | NLD 4'
-  - '[136ms] 🇦🇱[www.v2nodes.com] ss-AL-1490...'
-  - '[141ms] 🇫🇷[www.v2nodes.com] vless-FR-1... #4'
-  - '[141ms] 🇳🇱NL_4|1022KB/s'
-  - '[141ms] Telegram:@v2rayng3'
-  - '[142ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
-  - '[142ms] 🇯🇵[www.v2nodes.com] ss-JP-1624...'
-  - '[142ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #6'
-  - '[143ms] 🇩🇪 德国 | DEU #10'
-  - '[146ms] VMESS-美国>日本-NF解锁日本地区非自制剧-ChatGPT-YouTube-t1.620720.xyz:8443'
-  - '[147ms] 🏳[www.v2nodes.com] vless- #8'
-  - '[148ms] 🏳[www.v2nodes.com] vless- #7'
-  - '[148ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #5'
-  - '[149ms] 日本-003 |689KB/s'
-  - '[154ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #2'
-  - '[160ms] 🇺🇸 美国 | USA #15'
-  - '[161ms] 🇫🇮FI_1|1.1MB/s'
-  - '[162ms] 🏳[www.v2nodes.com] ss- #11'
-  - '[162ms] @OutlineReleasedKey #3'
-  - '[163ms] 🇷🇴RO_2|1.7MB/s'
-  - '[165ms] 🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
-  - '[172ms] 🇩🇪[www.v2nodes.com] ss-DE-1592...'
-  - '[174ms] 🇦🇪[www.v2nodes.com] vless-AE-1...'
-  - '[183ms] 🇦🇪[www.v2nodes.com] vless-AE-1... #1'
-  - '[187ms] 🇺🇸 美国 | USA #1'
-  - '[190ms] 🇰🇷[www.v2nodes.com] vless-KR-1...'
-  - '[192ms] 🇸🇬[www.v2nodes.com] vless-SG-9... #1'
-  - '[193ms] 🇮🇳[www.v2nodes.com] vless-IN-1...'
-  - '[194ms] 🇱🇻[www.v2nodes.com] vless-LV-1...'
-  - '[203ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  - '[203ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  - '[208ms] 🏳[www.v2nodes.com] vless- #5'
-  - '[209ms] 🇲🇾[www.v2nodes.com] trojan-MY-...'
-  - '[209ms] 🇸🇬[www.v2nodes.com] ss-SG-1615...'
-  - '[230ms] 🇿🇦[www.v2nodes.com] ss-ZA-1333...'
-  - '[236ms] 🏳[www.v2nodes.com] ss- #13'
-  - '[236ms] 🇺🇸 美国 | USA #6'
-  - '[241ms] 🏳[www.v2nodes.com] vless-'
-  - '[251ms] 🇸🇦[www.v2nodes.com] vless-SA-1...'
-  - '[261ms] [VMess] 🇺🇸 美国 东北部七州电讯网'
-  - '[264ms] 🇺🇸 美国 | USA #8'
-  - '[273ms] 🇺🇸 美国 | USA #3'
-  - '[355ms] 🇷🇺[www.v2nodes.com] vless-RU-1... #2'
-  - '[371ms] 🇫🇮[www.v2nodes.com] trojan-FI-...'
-  - '[487ms] 韩国-008 |4.2MB/s|GPT⁺|YT-KR|NF|D+'
-  - '[564ms] undefined - undefined - 1'
-  - '[600ms] 🏳[www.v2nodes.com] vless- #1'
-  - '[693ms] 🇺🇸 美国 | USA 5'
-  - '[702ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #4'
-  - '[1156ms] 🇫🇷[www.v2nodes.com] vless-FR-1... #1'
-  - '[1176ms] 🏳[www.v2nodes.com] ss-'
-  - '[1177ms] 🇩🇪[www.v2nodes.com] ss-DE-1608...'
-  - '[1186ms] 韩国-007 |821KB/s'
-  - '[1218ms] 🇷🇴RO_3|3.8MB/s'
+  - '[5ms] 🇩🇪DE_2|4.4MB/s'
+  - '[5ms] 🇳🇱NL_2|2.3MB/s'
+  - '[5ms] 🇸🇬[www.v2nodes.com] vless-SG-3...'
+  - '[5ms] 🇸🇬[www.v2nodes.com] vless-SG-9...'
+  - '[5ms] US_speednode_0027'
+  - '[5ms] 🏳[www.v2nodes.com] vless- #13'
+  - '[5ms] 🇩🇪DE_8|3.5MB/s'
+  - '[5ms] 🇺🇸US_1|1.0MB/s'
+  - '[6ms] 🇫🇮[www.v2nodes.com] vless-FI-1... #2'
+  - '[6ms] 🇸🇬[www.v2nodes.com] vless-SG-2...'
+  - '[6ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_1'
+  - '[6ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_2'
+  - '[6ms] [VMess] 🇺🇸 _US_美国_5'
+  - '[7ms] 🇱🇰[www.v2nodes.com] vless-LK-7...'
+  - '[7ms] 美国-002 |1.9MB/s|GPT|YT-GB|NF|D+'
+  - '[9ms] 🇸🇬[www.v2nodes.com] trojan-SG-...'
+  - '[9ms] 德国-002 |1.4MB/s|GPT|YT-US|NF|D+|GM'
+  - '[14ms] 🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+  - '[22ms] 🇸🇬[www.v2nodes.com] vless-SG-8...'
+  - '[24ms] 🇪🇸 西班牙 | ESP #1'
+  - '[25ms] 🇺🇸[www.v2nodes.com] ss-US-1615...'
+  - '[29ms] 🇨🇦 加拿大 | CAN #1'
+  - '[29ms] 🇺🇸US_4|2.3MB/s'
+  - '[29ms] 🇺🇸US_11|3.1MB/s'
+  - '[29ms] 🇺🇸US_13|1.9MB/s'
+  - '[29ms] 🇺🇸US_7|1.4MB/s'
+  - '[29ms] SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080'
+  - '[29ms] 🇳🇱 荷兰 | NLD #4'
+  - '[29ms] 🇺🇸US_18|3.3MB/s'
+  - '[29ms] 🇺🇸US_12|2.5MB/s'
+  - '[30ms] 🇺🇸US_6|1.4MB/s'
+  - '[30ms] 🇺🇸US_5|1.7MB/s'
+  - '[30ms] 🇺🇸US_17|1.3MB/s'
+  - '[30ms] 🏳[www.v2nodes.com] ss- #6'
+  - '[30ms] VMESS-美国>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-support.zoom.us:8080'
+  - '[31ms] 🇺🇸US_10|3.2MB/s'
+  - '[31ms] 🇺🇸US_16|2.8MB/s'
+  - '[36ms] 🇺🇸 美国 | USA #1'
+  - '[37ms] 🇸🇬[www.v2nodes.com] vless-SG #4'
+  - '[39ms] VMESS-美国>日本-NF解锁日本地区非自制剧-ChatGPT-YouTube-t1.620720.xyz:8443'
+  - '[40ms] VMESS-未知>澳大利亚-NF解锁澳大利亚自制剧-ChatGPT-TikTok-YouTube-sy4.620720.xyz:443'
+  - '[41ms] 🇸🇬[www.v2nodes.com] vless-SG-7...'
+  - '[43ms] 🇺🇸US_15|2.9MB/s'
+  - '[47ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-209.126.84.189:443'
+  - '[47ms] 🏳[www.v2nodes.com] vless- #12'
+  - '[50ms] 🇺🇸[www.v2nodes.com] ss-US-1615... #1'
+  - '[54ms] VMESS-未知>美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-hgtrojan.zabc.net:2083'
+  - '[57ms] 🇩🇪DE_7|3.3MB/s'
+  - '[57ms] 🇺🇸 美国 | USA #7'
+  - '[59ms] 🇺🇸[www.v2nodes.com] ss-US-1551...'
+  - '[59ms] 🇺🇸[www.v2nodes.com] ss-US-1539...'
+  - '[59ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c14.waimaojd.com:443'
+  - '[60ms] 🇺🇸 美国 | USA #6'
+  - '[62ms] SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-23.95.75.146:443'
+  - '[63ms] 🇺🇸US_9|3.3MB/s'
+  - '[63ms] SS-美国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-23.95.76.59:990'
+  - '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1559...'
+  - '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1546...'
+  - '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
+  - '[65ms] SS-阿塞拜疆-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-45.154.204.7:990'
+  - '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1545...'
+  - '[65ms] 🏳[www.v2nodes.com] ss- #1'
+  - '[66ms] 🇺🇸 美国 | USA #5'
+  - '[66ms] VMESS-加拿大-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-51.79.102.253:80'
+  - '[66ms] 🇨🇦[www.v2nodes.com] ss-CA-1558...'
+  - '[67ms] 🇲🇽MX_2|2.8MB/s'
+  - '[67ms] 🇺🇸US_2|3.7MB/s'
+  - '[67ms] 🇲🇽MX_3|2.3MB/s'
+  - '[69ms] 🇲🇽MX_1|1.9MB/s'
+  - '[69ms] 🇨🇦[www.v2nodes.com] ss-CA-1538...'
+  - '[69ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c01.waimaojd.com:443'
+  - '[70ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c04.waimaojd.com:443'
+  - '[77ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c07.waimaojd.com:443'
+  - '[80ms] 🇯🇵 日本 | JPN #1'
+  - '[91ms] 🇺🇸US_2|2.8MB/s'
+  - '[94ms] 🇺🇸US_14|2.9MB/s'
+  - '[98ms] 🇯🇵[www.v2nodes.com] vless-JP-1... #1'
+  - '[103ms] 🇯🇵[www.v2nodes.com] ss-JP-1624...'
+  - '[105ms] 日本-003 |689KB/s'
+  - '[106ms] 🇨🇦[www.v2nodes.com] ss-CA-1557...'
+  - '[111ms] 🇺🇸[www.v2nodes.com] ss-US-1544...'
+  - '[113ms] 🇯🇵JP_1|3.6MB/s'
+  - '[121ms] 韩国-007 |821KB/s'
+  - '[124ms] IE_speednode_0010'
+  - '[136ms] ❓Other_4|1.0MB/s'
+  - '[136ms] IE_speednode_0009'
+  - '[137ms] 🇨🇿[www.v2nodes.com] vless-CZ-1...'
+  - '[137ms] 🇬🇧GB_1|2.8MB/s'
+  - '[137ms] 🇳🇱NL_14|3.1MB/s'
+  - '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  - '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1247...'
+  - '[138ms] 🇳🇱[www.v2nodes.com] ss-NL-1614...'
+  - '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1602...'
+  - '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1616...'
+  - '[139ms] 🇳🇱[www.v2nodes.com] ss-NL-1618...'
+  - '[139ms] GB_speednode_0008'
+  - '[140ms] 🇳🇱NL_7|4.4MB/s'
+  - '[140ms] NL_speednode_0020'
+  - '[140ms] 🇳🇱NL_6|4.3MB/s'
+  - '[140ms] NL_speednode_0015'
+  - '[140ms] NL_speednode_0021'
+  - '[140ms] NL_speednode_0022'
+  - '[140ms] 🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
+  - '[140ms] 🇳🇱NL_11|3.2MB/s'
+  - '[141ms] FR_speednode_0007'
+  - '[141ms] 🇫🇷FR_2|3.6MB/s'
+  - '[142ms] 🏳[www.v2nodes.com] ss- #3'
+  - '[142ms] 🇳🇱NL_1|1.2MB/s'
+  - '[142ms] 🇫🇷[www.v2nodes.com] vless-FR-1...'
+  - '[142ms] 🇬🇧[www.v2nodes.com] ss-GB-1615...'
+  - '[144ms] 🇰🇷[www.v2nodes.com] vless-KR-1...'
+  - '[144ms] 🏳[www.v2nodes.com] vless- #8'
+  - '[144ms] 🇫🇷[www.v2nodes.com] ss-FR-1616...'
+  - '[145ms] 🇳🇱NL_15|3.5MB/s'
+  - '[145ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  - '[146ms] BE_speednode_0001'
+  - '[146ms] 🇧🇪BE_1|2.8MB/s'
+  - '[146ms] 🇫🇷[www.v2nodes.com] ss-FR-1615...'
+  - '[146ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
+  - '[147ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  - '[147ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  - '[147ms] 🇺🇸[www.v2nodes.com] ss-US-1620...'
+  - '[148ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+  - '[148ms] 🇩🇪DE_5|1.2MB/s'
+  - '[148ms] DK_speednode_0005'
+  - '[148ms] 🇩🇪DE_4|2.1MB/s'
+  - '[149ms] 🇩🇪DE_3|2.5MB/s'
+  - '[150ms] 🇨🇿CZ_1|3.4MB/s'
+  - '[150ms] DK_speednode_0004'
+  - '[151ms] 🇬🇧[www.v2nodes.com] ss-GB-9184...'
+  - '[151ms] 🏳[www.v2nodes.com] ss- #4'
+  - '[151ms] DE_speednode_0003'
+  - '[152ms] 🏳[www.v2nodes.com] vless- #5'
+  - '[152ms] 🇩🇪[www.v2nodes.com] ss-DE-1592...'
+  - '[152ms] 🇩🇪DE_1|2.2MB/s'
+  - '[153ms] 🇩🇪[www.v2nodes.com] ss-DE-1622...'
+  - '[153ms] 🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  - '[154ms] 🇩🇪 德国 | DEU #1'
+  - '[154ms] 🇫🇮[www.v2nodes.com] ss-FI-1621...'
+  - '[154ms] 🇳🇱[www.v2nodes.com] ss-NL-1564...'
+  - '[154ms] 🇩🇪[www.v2nodes.com] ss-DE-1608...'
+  - '[155ms] 🏳[www.v2nodes.com] ss-'
+  - '[155ms] 🏳[www.v2nodes.com] vless- #4'
+  - '[155ms] 🇩🇪DE_9|2.6MB/s'
+  - '[156ms] DK_speednode_0006'
+  - '[156ms] 德国-003 |773KB/s|GPT|YT-DE|NF'
+  - '[156ms] 🇸🇪SE_1|1.6MB/s'
+  - '[156ms] 🇫🇮[www.v2nodes.com] vless-FI-1... #1'
+  - '[156ms] 🇺🇸[www.v2nodes.com] vless-US-1... #4'
+  - '[157ms] 🇮🇹[www.v2nodes.com] ss-IT-1597...'
+  - '[157ms] 🇸🇪[www.v2nodes.com] vless-SE-1...'
+  - '[157ms] 🇳🇱[www.v2nodes.com] ss-NL-1510...'
+  - '[157ms] 🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
+  - '[157ms] 🇩🇪[www.v2nodes.com] ss-DE-1624...'
+  - '[158ms] 🇨🇿CZ_1|1.2MB/s'
+  - '[158ms] 🇨🇭[www.v2nodes.com] ss-CH-1616...'
+  - '[159ms] 🇳🇱NL_10|3.8MB/s'
+  - '[159ms] 🇳🇱NL_5|2.7MB/s'
+  - '[159ms] 🇳🇱NL_9|2.6MB/s'
+  - '[159ms] 🇳🇱NL_13|3.5MB/s'
+  - '[159ms] 🇨🇿[www.v2nodes.com] vless-CZ-8...'
+  - '[159ms] NL_speednode_0014'
+  - '[159ms] NL_speednode_0017'
+  - '[160ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - '[160ms] NL_speednode_0016'
+  - '[160ms] 🇳🇱NL_12|2.5MB/s'
+  - '[160ms] 🇯🇵JP_2|2.0MB/s'
+  - '[160ms] 🇸🇬[www.v2nodes.com] ss-SG-1615...'
+  - '[160ms] 🇳🇱NL_8|3.8MB/s'
+  - '[160ms] 🇨🇿CZ_2|2.8MB/s'
+  - '[160ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  - '[160ms] 🇮🇹 意大利 | ITA #1'
+  - '[160ms] 🇮🇹 意大利 | ITA #4'
+  - '[160ms] NL_speednode_0018'
+  - '[161ms] 🇮🇹 意大利 | ITA #6'
+  - '[161ms] 🇮🇹IT_7|1.6MB/s'
+  - '[161ms] 🏳[www.v2nodes.com] vless- #11'
+  - '[161ms] 🇮🇹IT_8|3.0MB/s'
+  - '[162ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  - '[162ms] Telegram@vpnjey #1'
+  - '[162ms] 🇮🇹IT_2|2.9MB/s'
+  - '[162ms] 意大利 - 米兰 - 8'
+  - '[162ms] 🇮🇹 意大利 | ITA #3'
+  - '[162ms] 🇮🇹 意大利 | ITA #2'
+  - '[162ms] 意大利 - 米兰 - 7'
+  - '[162ms] NL_speednode_0019'
+  - '[162ms] 🇮🇹 意大利 | ITA #8'
+  - '[162ms] 🇮🇹 意大利 | ITA #10'
+  - '[162ms] 🇮🇹 意大利 | ITA #9'
+  - '[162ms] 🇮🇹IT_1|2.4MB/s'
+  - '[162ms] 🇮🇹IT_4|3.6MB/s'
+  - '[162ms] 🇮🇹 意大利 | ITA #7'
+  - '[163ms] 🇮🇹 意大利 | ITA #5'
+  - '[164ms] 🇪🇸[www.v2nodes.com] ss-ES-1443...'
+  - '[164ms] 🇦🇹[www.v2nodes.com] ss-AT-1595...'
+  - '[165ms] 🏳[www.v2nodes.com] vless- #10'
+  - '[165ms] 🇸🇪[www.v2nodes.com] ss-SE-1615...'
+  - '[165ms] 意大利 - 米兰 - 5'
+  - '[166ms] 意大利 - 米兰 - 2'
+  - '[166ms] BR_speednode_0002'
+  - '[166ms] 🇮🇹IT_5|3.7MB/s'
+  - '[166ms] 意大利 - 米兰 - 6'
+  - '[166ms] 🇨🇭[www.v2nodes.com] ss-CH-1615...'
+  - '[166ms] 🇲🇾[www.v2nodes.com] trojan-MY-...'
+  - '[167ms] 🇱🇹LT_1|3.3MB/s'
+  - '[167ms] 🏳[www.v2nodes.com] vless- #2'
+  - '[169ms] 意大利 - 米兰 - 3'
+  - '[169ms] 🇮🇹IT_6|4.0MB/s'
+  - '[169ms] 🇮🇹IT_3|2.9MB/s'
+  - '[170ms] 意大利 - 米兰 - 1'
+  - '[170ms] 🏳[www.v2nodes.com] vless- #1'
+  - '[171ms] 意大利 - 米兰 - 4'
+  - '[172ms] 🇮🇩ID_1|1.6MB/s'
+  - '[173ms] 🇷🇴RO_13|2.7MB/s'
+  - '[173ms] 🇧🇾[www.v2nodes.com] vless-BY-1...'
+  - '[174ms] 🇷🇴RO_11|3.9MB/s'
+  - '[174ms] 🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  - '[175ms] 🇱🇻LV_1|1.2MB/s'
+  - '[175ms] RO_speednode_0024'
+  - '[177ms] 🇷🇴RO_8|3.1MB/s'
+  - '[178ms] 🇵🇱PL_1|4.8MB/s'
+  - '[178ms] 🇦🇺AU_1|1.3MB/s'
+  - '[179ms] 🇷🇴RO_2|2.2MB/s'
+  - '[181ms] 🇳🇱NL_4|1.7MB/s'
+  - '[181ms] 🇷🇺[www.v2nodes.com] ss-RU-1163...'
+  - '[181ms] 🇷🇴RO_10|1.2MB/s'
+  - '[181ms] 🇷🇴RO_3|2.0MB/s'
+  - '[181ms] 🇷🇴RO_5|1.1MB/s'
+  - '[183ms] Telegram:@v2rayng3'
+  - '[184ms] 🇷🇴RO_4|3.0MB/s'
+  - '[184ms] 🇩🇪 德国 | DEU #5'
+  - '[185ms] 🇺🇸 美国 | USA #4'
+  - '[187ms] 🇦🇱[www.v2nodes.com] ss-AL-1490...'
+  - '[187ms] 🇹🇭TH_1|2.2MB/s'
+  - '[187ms] 🇷🇴RO_6|3.3MB/s'
+  - '[190ms] 🇨🇾[www.v2nodes.com] vless-CY-1...'
+  - '[190ms] 🇷🇴RO_1|1.1MB/s'
+  - '[191ms] 🇷🇴RO_12|3.4MB/s'
+  - '[191ms] 🇷🇴RO_9|2.6MB/s'
+  - '[212ms] 🇧🇾[www.v2nodes.com] vless-BY-1... #1'
+  - '[217ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #11'
+  - '[221ms] 🇷🇴RO_7|1.3MB/s'
+  - '[223ms] 🇮🇳[www.v2nodes.com] vless-IN-1...'
+  - '[224ms] 🇩🇪DE_6|3.0MB/s'
+  - '[228ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #9'
+  - '[230ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #7'
+  - '[237ms] 🇱🇻[www.v2nodes.com] vless-LV-1...'
+  - '[242ms] 🏳[www.v2nodes.com] vless- #9'
+  - '[244ms] 🇦🇪[www.v2nodes.com] vless-AE-1...'
+  - '[244ms] 🇳🇬[www.v2nodes.com] ss-NG-1624...'
+  - '[245ms] 🇬🇧 英国 | GBR #1'
+  - '[246ms] 🏳[www.v2nodes.com] vless-'
+  - '[254ms] 🇯🇵[www.v2nodes.com] ss-JP-1544...'
+  - '[270ms] [VMess] 🇺🇸 美国 东北部七州电讯网'
+  - '[275ms] 🇿🇦[www.v2nodes.com] ss-ZA-1333...'
+  - '[279ms] 🇿🇦[www.v2nodes.com] ss-ZA-1336...'
+  - '[289ms] 🇸🇬[www.v2nodes.com] vless-SG-4...'
+  - '[338ms] undefined - undefined - 1'
+  - '[341ms] 🇩🇪 德国 | DEU #6'
+  - '[364ms] 🇩🇪 德国 | DEU 6'
+  - '[374ms] 🇺🇸[www.v2nodes.com] vless-US-1...'
+  - '[375ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  - '[381ms] 🇬🇧 英国 | GBR #2'
+  - '[410ms] 🇮🇹 意大利 | ITA #12'
+  - '[425ms] 🇮🇹 意大利 | ITA 12'
+  - '[458ms] 韩国-008 |4.2MB/s|GPT⁺|YT-KR|NF|D+'
+  - '[493ms] 🇩🇪[www.v2nodes.com] vless-DE-1...'
+  - '[862ms] 🇷🇺[www.v2nodes.com] vless-RU-1... #1'
+  - '[1098ms] 🇬🇧[www.v2nodes.com] vless-GB-1...'
+  - '[1179ms] 🇰🇷[www.v2nodes.com] ss-KR-1624...'
+  - '[4484ms] 🇷🇺RU_1|3.3MB/s'
 - name: ✅ 手动选择
   type: select
   proxies:
-  - '[1ms] 🇺🇸[www.v2nodes.com] ss-US-1615... #1'
-  - '[1ms] 🇸🇬[www.v2nodes.com] vless-SG-1... #4'
-  - '[2ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_1'
-  - '[2ms] 🏳[www.v2nodes.com] trojan-'
-  - '[2ms] US_speednode_0027'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG'
-  - '[2ms] 🇺🇸US_10|1.0MB/s'
-  - '[2ms] 🇩🇪DE_2|2.1MB/s'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-2... #2'
-  - '[2ms] 🇩🇪DE_9|2.0MB/s'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-2...'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  - '[2ms] 🇺🇸US_3|2.9MB/s'
-  - '[3ms] 美国-002 |1.9MB/s|GPT|YT-GB|NF|D+'
-  - '[4ms] 德国-002 |1.4MB/s|GPT|YT-US|NF|D+|GM'
-  - '[8ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-209.126.84.189:443'
-  - '[9ms] 🇸🇬[www.v2nodes.com] vless-SG-8...'
-  - '[11ms] 🇩🇪DE_6|3.1MB/s'
-  - '[11ms] 🇯🇵[www.v2nodes.com] vless-JP-1... #1'
-  - '[12ms] VMESS-未知>美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-hgtrojan.zabc.net:2083'
-  - '[12ms] 🇸🇬[www.v2nodes.com] vless-SG-3... #1'
-  - '[15ms] 🇨🇦CA_1|1000KB/s'
-  - '[18ms] 🇳🇱NL_13|1.6MB/s'
-  - '[19ms] 🇸🇬[www.v2nodes.com] vless-SG-9...'
-  - '[19ms] 🇩🇪DE_4|1.2MB/s'
-  - '[19ms] 🇩🇪DE_18|3.2MB/s'
-  - '[19ms] 🇳🇱NL_8|2.8MB/s'
-  - '[19ms] 🇩🇪DE_17|2.9MB/s'
-  - '[19ms] SS-美国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-23.95.76.59:990'
-  - '[19ms] 🇳🇱NL_18|3.4MB/s'
-  - '[19ms] 🇨🇦[www.v2nodes.com] trojan-CA-...'
-  - '[19ms] 🇺🇸US_6|1.3MB/s'
-  - '[20ms] 🇩🇪DE_7|2.4MB/s'
-  - '[21ms] SS-阿塞拜疆-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-45.154.204.7:990'
-  - '[22ms] 🇩🇪DE_11|3.6MB/s'
-  - '[22ms] 🇨🇦[www.v2nodes.com] ss-CA-1538...'
-  - '[22ms] 🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
-  - '[23ms] 🇨🇦[www.v2nodes.com] ss-CA-1558...'
-  - '[23ms] 🇨🇦[www.v2nodes.com] ss-CA-1546...'
-  - '[24ms] SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-23.95.75.146:443'
-  - '[24ms] 🇨🇦[www.v2nodes.com] ss-CA-1545...'
-  - '[25ms] 🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
-  - '[25ms] 🇨🇦[www.v2nodes.com] ss-CA-1557...'
-  - '[26ms] 🇳🇱NL_17|2.3MB/s'
-  - '[26ms] 🇳🇱NL_19|1.3MB/s'
-  - '[26ms] 🇺🇸 美国 | USA #14'
-  - '[26ms] 🇳🇱NL_22|2.1MB/s'
-  - '[27ms] [VMess] 🇺🇸 _US_美国_5'
-  - '[29ms] 🇨🇦CA_2|2.4MB/s'
-  - '[31ms] 🇨🇦[www.v2nodes.com] ss-CA-1559...'
-  - '[32ms] VMESS-未知>澳大利亚-NF解锁澳大利亚自制剧-ChatGPT-TikTok-YouTube-sy4.620720.xyz:443'
-  - '[44ms] 🇺🇸US_4|1.4MB/s'
-  - '[45ms] 🏳[www.v2nodes.com] ss- #12'
-  - '[46ms] 🇺🇸[www.v2nodes.com] ss-US-1615...'
-  - '[46ms] SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080'
-  - '[47ms] 🇺🇸 美国 | USA #12'
-  - '[48ms] 🏳[www.v2nodes.com] vless- #9'
-  - '[49ms] 🇲🇽MX_1|3.4MB/s'
-  - '[51ms] 🇺🇸 美国 | USA #9'
-  - '[51ms] VMESS-美国>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-support.zoom.us:8080'
-  - '[53ms] 🇺🇸 美国 | USA #5'
-  - '[54ms] 🇺🇸 美国 | USA #4'
-  - '[54ms] 🇺🇸 美国 | USA #18'
-  - '[57ms] 🇺🇸US_5|2.5MB/s'
-  - '[58ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c14.waimaojd.com:443'
-  - '[59ms] 🇺🇸US_11|2.8MB/s'
-  - '[60ms] 🇺🇸 美国 | USA #7'
-  - '[62ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c01.waimaojd.com:443'
-  - '[65ms] 🇺🇸 美国 | USA #2'
-  - '[69ms] 🇺🇸US_9|2.3MB/s'
-  - '[82ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c04.waimaojd.com:443'
-  - '[86ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c07.waimaojd.com:443'
-  - '[86ms] 🇬🇧[www.v2nodes.com] ss-GB-1615...'
-  - '[88ms] IE_speednode_0009'
-  - '[90ms] 🏳[www.v2nodes.com] ss- #6'
-  - '[90ms] 🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
-  - '[92ms] 🇺🇸[www.v2nodes.com] ss-US-1620...'
-  - '[93ms] IE_speednode_0010'
-  - '[94ms] 🇬🇧[www.v2nodes.com] ss-GB-1616...'
-  - '[95ms] 🇬🇧[www.v2nodes.com] ss-GB-9184...'
-  - '[95ms] 🏳[www.v2nodes.com] ss- #3'
-  - '[96ms] 🏳[www.v2nodes.com] ss- #5'
-  - '[97ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  - '[98ms] 🇳🇱[www.v2nodes.com] vless-NL-1...'
-  - '[98ms] 🇬🇧GB_2|2.3MB/s'
-  - '[98ms] 🏳[www.v2nodes.com] ss- #7'
-  - '[99ms] 🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  - '[99ms] GB_speednode_0008'
-  - '[99ms] 🇬🇧[www.v2nodes.com] ss-GB-1247...'
-  - '[100ms] NL_speednode_0016'
-  - '[100ms] 🇫🇷[www.v2nodes.com] ss-FR-1616...'
-  - '[100ms] NL_speednode_0015'
-  - '[101ms] 🇳🇱NL_21|2.6MB/s'
-  - '[101ms] NL_speednode_0014'
-  - '[101ms] 🇩🇪DE_16|3.2MB/s'
-  - '[102ms] NL_speednode_0021'
-  - '[102ms] NL_speednode_0020'
-  - '[102ms] 🇳🇱[www.v2nodes.com] ss-NL-1614...'
-  - '[102ms] FR_speednode_0007'
-  - '[103ms] NL_speednode_0022'
-  - '[103ms] 🇨🇿[www.v2nodes.com] vless-CZ-1...'
-  - '[103ms] 🏳[www.v2nodes.com] ss- #2'
-  - '[103ms] 🏳[www.v2nodes.com] ss- #4'
-  - '[104ms] NL_speednode_0019'
-  - '[104ms] DK_speednode_0006'
-  - '[104ms] NL_speednode_0017'
-  - '[104ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #3'
-  - '[105ms] NL_speednode_0018'
-  - '[105ms] 🇺🇸 美国 | USA #17'
-  - '[105ms] 🇫🇷[www.v2nodes.com] ss-FR-1615...'
-  - '[105ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_2'
-  - '[106ms] BE_speednode_0001'
-  - '[106ms] 🇳🇱[www.v2nodes.com] ss-NL-1618...'
-  - '[106ms] 🇳🇱[www.v2nodes.com] ss-NL-1451...'
-  - '[107ms] Telegram@vpnjey #1'
-  - '[107ms] 🇺🇸 美国 | USA #13'
-  - '[108ms] 🇩🇪 德国 | DEU 11'
-  - '[109ms] 🇺🇸US_7|1.2MB/s'
-  - '[109ms] DK_speednode_0004'
-  - '[109ms] DK_speednode_0005'
-  - '[109ms] 🇳🇱[www.v2nodes.com] ss-NL-1400...'
-  - '[110ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #2'
-  - '[110ms] 🇩🇪DE_3|1.1MB/s'
-  - '[110ms] DE_speednode_0003'
-  - '[112ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #4'
-  - '[112ms] 🇨🇭[www.v2nodes.com] ss-CH-1616...'
-  - '[112ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #5'
-  - '[113ms] 🇳🇱[www.v2nodes.com] ss-NL-1564...'
-  - '[113ms] 🏳[www.v2nodes.com] vless- #4'
-  - '[113ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #1'
-  - '[113ms] 🇨🇿CZ_1|1.2MB/s'
-  - '[114ms] 🇩🇪DE_1|1.3MB/s'
-  - '[114ms] 🇩🇪[www.v2nodes.com] vless-DE-1...'
-  - '[114ms] 🇨🇭[www.v2nodes.com] ss-CH-1615...'
-  - '[114ms] 🇩🇪 德国 | DEU #11'
-  - '[114ms] 德国-003 |773KB/s|GPT|YT-DE|NF'
-  - '[114ms] BR_speednode_0002'
-  - '[115ms] 🇮🇹IT_10|1.6MB/s'
-  - '[115ms] 🇩🇪[www.v2nodes.com] ss-DE-1622...'
-  - '[116ms] 🇫🇮[www.v2nodes.com] ss-FI-1621...'
-  - '[116ms] 荷兰 - 阿姆斯特丹 - 1'
-  - '[117ms] 🇦🇹[www.v2nodes.com] ss-AT-1614...'
-  - '[117ms] 🇨🇿CZ_1|3.6MB/s'
-  - '[117ms] 🇳🇱[www.v2nodes.com] ss-NL-1510...'
-  - '[117ms] 🇩🇪DE_3|3.1MB/s'
-  - '[118ms] 🇮🇹IT_5|1.9MB/s'
-  - '[118ms] 意大利 - 米兰 - 8'
-  - '[118ms] 🇮🇹IT_4|2.1MB/s'
-  - '[118ms] 🇮🇹IT_3|1.9MB/s'
-  - '[119ms] 🇦🇹[www.v2nodes.com] ss-AT-1595...'
-  - '[119ms] 意大利 - 米兰 - 1'
-  - '[119ms] 意大利 - 米兰 - 3'
-  - '[119ms] 🇨🇿CZ_2|1.6MB/s'
-  - '[119ms] 🇮🇹[www.v2nodes.com] ss-IT-1597...'
-  - '[120ms] 意大利 - 米兰 - 4'
-  - '[120ms] 🇮🇹IT_7|2.7MB/s'
-  - '[120ms] 🇮🇹IT_1|1.1MB/s'
-  - '[121ms] 意大利 - 米兰 - 6'
-  - '[121ms] 🇷🇸RS_1|4.0MB/s'
-  - '[121ms] 意大利 - 米兰 - 5'
-  - '[121ms] 意大利 - 米兰 - 2'
-  - '[122ms] 意大利 - 米兰 - 7'
-  - '[122ms] 🇮🇹 意大利 | ITA #1'
-  - '[123ms] 🇮🇹IT_8|1.0MB/s'
-  - '[123ms] 🇮🇹IT_6|1.5MB/s'
-  - '[123ms] 🇮🇹IT_9|1.6MB/s'
-  - '[124ms] 🇮🇹 意大利 | ITA #2'
-  - '[124ms] 🇸🇪[www.v2nodes.com] vless-SE-1...'
-  - '[124ms] 🇬🇧GB_3|1.2MB/s'
-  - '[125ms] 🇫🇮[www.v2nodes.com] vless-FI-1... #1'
-  - '[125ms] 🇱🇻LV_1|1.7MB/s'
-  - '[126ms] 🇸🇪[www.v2nodes.com] ss-SE-1615...'
-  - '[126ms] 🇨🇿[www.v2nodes.com] vless-CZ-8...'
-  - '[128ms] 🇺🇸US_2|2.8MB/s'
-  - '[128ms] 🏳[www.v2nodes.com] ss- #1'
-  - '[130ms] 🇮🇳 印度 | IND #1'
-  - '[132ms] 🇩🇪DE_5|2.3MB/s'
-  - '[132ms] 🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - '[133ms] 🇷🇺[www.v2nodes.com] ss-RU-1163...'
-  - '[133ms] 🇷🇴RO_1|1012KB/s'
-  - '[133ms] 🇨🇾CY_1|1.8MB/s'
-  - '[133ms] 🇫🇷[www.v2nodes.com] vless-FR-1...'
-  - '[133ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - '[134ms] 🇮🇱IL_1|2.3MB/s'
-  - '[134ms] 🇪🇬[www.v2nodes.com] ss-EG-1599...'
-  - '[135ms] 🇳🇱 荷兰 | NLD #4'
-  - '[135ms] RO_speednode_0024'
-  - '[135ms] 🇺🇸 美国 | USA #10'
-  - '[135ms] 🇧🇾[www.v2nodes.com] vless-BY-1... #1'
-  - '[135ms] 🇧🇾[www.v2nodes.com] vless-BY-1...'
-  - '[136ms] 🇳🇱 荷兰 | NLD 4'
-  - '[136ms] 🇦🇱[www.v2nodes.com] ss-AL-1490...'
-  - '[141ms] 🇫🇷[www.v2nodes.com] vless-FR-1... #4'
-  - '[141ms] 🇳🇱NL_4|1022KB/s'
-  - '[141ms] Telegram:@v2rayng3'
-  - '[142ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
-  - '[142ms] 🇯🇵[www.v2nodes.com] ss-JP-1624...'
-  - '[142ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #6'
-  - '[143ms] 🇩🇪 德国 | DEU #10'
-  - '[146ms] VMESS-美国>日本-NF解锁日本地区非自制剧-ChatGPT-YouTube-t1.620720.xyz:8443'
-  - '[147ms] 🏳[www.v2nodes.com] vless- #8'
-  - '[148ms] 🏳[www.v2nodes.com] vless- #7'
-  - '[148ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #5'
-  - '[149ms] 日本-003 |689KB/s'
-  - '[154ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #2'
-  - '[160ms] 🇺🇸 美国 | USA #15'
-  - '[161ms] 🇫🇮FI_1|1.1MB/s'
-  - '[162ms] 🏳[www.v2nodes.com] ss- #11'
-  - '[162ms] @OutlineReleasedKey #3'
-  - '[163ms] 🇷🇴RO_2|1.7MB/s'
-  - '[165ms] 🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
-  - '[172ms] 🇩🇪[www.v2nodes.com] ss-DE-1592...'
-  - '[174ms] 🇦🇪[www.v2nodes.com] vless-AE-1...'
-  - '[183ms] 🇦🇪[www.v2nodes.com] vless-AE-1... #1'
-  - '[187ms] 🇺🇸 美国 | USA #1'
-  - '[190ms] 🇰🇷[www.v2nodes.com] vless-KR-1...'
-  - '[192ms] 🇸🇬[www.v2nodes.com] vless-SG-9... #1'
-  - '[193ms] 🇮🇳[www.v2nodes.com] vless-IN-1...'
-  - '[194ms] 🇱🇻[www.v2nodes.com] vless-LV-1...'
-  - '[203ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  - '[203ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  - '[208ms] 🏳[www.v2nodes.com] vless- #5'
-  - '[209ms] 🇲🇾[www.v2nodes.com] trojan-MY-...'
-  - '[209ms] 🇸🇬[www.v2nodes.com] ss-SG-1615...'
-  - '[230ms] 🇿🇦[www.v2nodes.com] ss-ZA-1333...'
-  - '[236ms] 🏳[www.v2nodes.com] ss- #13'
-  - '[236ms] 🇺🇸 美国 | USA #6'
-  - '[241ms] 🏳[www.v2nodes.com] vless-'
-  - '[251ms] 🇸🇦[www.v2nodes.com] vless-SA-1...'
-  - '[261ms] [VMess] 🇺🇸 美国 东北部七州电讯网'
-  - '[264ms] 🇺🇸 美国 | USA #8'
-  - '[273ms] 🇺🇸 美国 | USA #3'
-  - '[355ms] 🇷🇺[www.v2nodes.com] vless-RU-1... #2'
-  - '[371ms] 🇫🇮[www.v2nodes.com] trojan-FI-...'
-  - '[487ms] 韩国-008 |4.2MB/s|GPT⁺|YT-KR|NF|D+'
-  - '[564ms] undefined - undefined - 1'
-  - '[600ms] 🏳[www.v2nodes.com] vless- #1'
-  - '[693ms] 🇺🇸 美国 | USA 5'
-  - '[702ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #4'
-  - '[1156ms] 🇫🇷[www.v2nodes.com] vless-FR-1... #1'
-  - '[1176ms] 🏳[www.v2nodes.com] ss-'
-  - '[1177ms] 🇩🇪[www.v2nodes.com] ss-DE-1608...'
-  - '[1186ms] 韩国-007 |821KB/s'
-  - '[1218ms] 🇷🇴RO_3|3.8MB/s'
+  - '[5ms] 🇩🇪DE_2|4.4MB/s'
+  - '[5ms] 🇳🇱NL_2|2.3MB/s'
+  - '[5ms] 🇸🇬[www.v2nodes.com] vless-SG-3...'
+  - '[5ms] 🇸🇬[www.v2nodes.com] vless-SG-9...'
+  - '[5ms] US_speednode_0027'
+  - '[5ms] 🏳[www.v2nodes.com] vless- #13'
+  - '[5ms] 🇩🇪DE_8|3.5MB/s'
+  - '[5ms] 🇺🇸US_1|1.0MB/s'
+  - '[6ms] 🇫🇮[www.v2nodes.com] vless-FI-1... #2'
+  - '[6ms] 🇸🇬[www.v2nodes.com] vless-SG-2...'
+  - '[6ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_1'
+  - '[6ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_2'
+  - '[6ms] [VMess] 🇺🇸 _US_美国_5'
+  - '[7ms] 🇱🇰[www.v2nodes.com] vless-LK-7...'
+  - '[7ms] 美国-002 |1.9MB/s|GPT|YT-GB|NF|D+'
+  - '[9ms] 🇸🇬[www.v2nodes.com] trojan-SG-...'
+  - '[9ms] 德国-002 |1.4MB/s|GPT|YT-US|NF|D+|GM'
+  - '[14ms] 🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+  - '[22ms] 🇸🇬[www.v2nodes.com] vless-SG-8...'
+  - '[24ms] 🇪🇸 西班牙 | ESP #1'
+  - '[25ms] 🇺🇸[www.v2nodes.com] ss-US-1615...'
+  - '[29ms] 🇨🇦 加拿大 | CAN #1'
+  - '[29ms] 🇺🇸US_4|2.3MB/s'
+  - '[29ms] 🇺🇸US_11|3.1MB/s'
+  - '[29ms] 🇺🇸US_13|1.9MB/s'
+  - '[29ms] 🇺🇸US_7|1.4MB/s'
+  - '[29ms] SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080'
+  - '[29ms] 🇳🇱 荷兰 | NLD #4'
+  - '[29ms] 🇺🇸US_18|3.3MB/s'
+  - '[29ms] 🇺🇸US_12|2.5MB/s'
+  - '[30ms] 🇺🇸US_6|1.4MB/s'
+  - '[30ms] 🇺🇸US_5|1.7MB/s'
+  - '[30ms] 🇺🇸US_17|1.3MB/s'
+  - '[30ms] 🏳[www.v2nodes.com] ss- #6'
+  - '[30ms] VMESS-美国>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-support.zoom.us:8080'
+  - '[31ms] 🇺🇸US_10|3.2MB/s'
+  - '[31ms] 🇺🇸US_16|2.8MB/s'
+  - '[36ms] 🇺🇸 美国 | USA #1'
+  - '[37ms] 🇸🇬[www.v2nodes.com] vless-SG #4'
+  - '[39ms] VMESS-美国>日本-NF解锁日本地区非自制剧-ChatGPT-YouTube-t1.620720.xyz:8443'
+  - '[40ms] VMESS-未知>澳大利亚-NF解锁澳大利亚自制剧-ChatGPT-TikTok-YouTube-sy4.620720.xyz:443'
+  - '[41ms] 🇸🇬[www.v2nodes.com] vless-SG-7...'
+  - '[43ms] 🇺🇸US_15|2.9MB/s'
+  - '[47ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-209.126.84.189:443'
+  - '[47ms] 🏳[www.v2nodes.com] vless- #12'
+  - '[50ms] 🇺🇸[www.v2nodes.com] ss-US-1615... #1'
+  - '[54ms] VMESS-未知>美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-hgtrojan.zabc.net:2083'
+  - '[57ms] 🇩🇪DE_7|3.3MB/s'
+  - '[57ms] 🇺🇸 美国 | USA #7'
+  - '[59ms] 🇺🇸[www.v2nodes.com] ss-US-1551...'
+  - '[59ms] 🇺🇸[www.v2nodes.com] ss-US-1539...'
+  - '[59ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c14.waimaojd.com:443'
+  - '[60ms] 🇺🇸 美国 | USA #6'
+  - '[62ms] SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-23.95.75.146:443'
+  - '[63ms] 🇺🇸US_9|3.3MB/s'
+  - '[63ms] SS-美国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-23.95.76.59:990'
+  - '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1559...'
+  - '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1546...'
+  - '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
+  - '[65ms] SS-阿塞拜疆-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-45.154.204.7:990'
+  - '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1545...'
+  - '[65ms] 🏳[www.v2nodes.com] ss- #1'
+  - '[66ms] 🇺🇸 美国 | USA #5'
+  - '[66ms] VMESS-加拿大-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-51.79.102.253:80'
+  - '[66ms] 🇨🇦[www.v2nodes.com] ss-CA-1558...'
+  - '[67ms] 🇲🇽MX_2|2.8MB/s'
+  - '[67ms] 🇺🇸US_2|3.7MB/s'
+  - '[67ms] 🇲🇽MX_3|2.3MB/s'
+  - '[69ms] 🇲🇽MX_1|1.9MB/s'
+  - '[69ms] 🇨🇦[www.v2nodes.com] ss-CA-1538...'
+  - '[69ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c01.waimaojd.com:443'
+  - '[70ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c04.waimaojd.com:443'
+  - '[77ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c07.waimaojd.com:443'
+  - '[80ms] 🇯🇵 日本 | JPN #1'
+  - '[91ms] 🇺🇸US_2|2.8MB/s'
+  - '[94ms] 🇺🇸US_14|2.9MB/s'
+  - '[98ms] 🇯🇵[www.v2nodes.com] vless-JP-1... #1'
+  - '[103ms] 🇯🇵[www.v2nodes.com] ss-JP-1624...'
+  - '[105ms] 日本-003 |689KB/s'
+  - '[106ms] 🇨🇦[www.v2nodes.com] ss-CA-1557...'
+  - '[111ms] 🇺🇸[www.v2nodes.com] ss-US-1544...'
+  - '[113ms] 🇯🇵JP_1|3.6MB/s'
+  - '[121ms] 韩国-007 |821KB/s'
+  - '[124ms] IE_speednode_0010'
+  - '[136ms] ❓Other_4|1.0MB/s'
+  - '[136ms] IE_speednode_0009'
+  - '[137ms] 🇨🇿[www.v2nodes.com] vless-CZ-1...'
+  - '[137ms] 🇬🇧GB_1|2.8MB/s'
+  - '[137ms] 🇳🇱NL_14|3.1MB/s'
+  - '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  - '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1247...'
+  - '[138ms] 🇳🇱[www.v2nodes.com] ss-NL-1614...'
+  - '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1602...'
+  - '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1616...'
+  - '[139ms] 🇳🇱[www.v2nodes.com] ss-NL-1618...'
+  - '[139ms] GB_speednode_0008'
+  - '[140ms] 🇳🇱NL_7|4.4MB/s'
+  - '[140ms] NL_speednode_0020'
+  - '[140ms] 🇳🇱NL_6|4.3MB/s'
+  - '[140ms] NL_speednode_0015'
+  - '[140ms] NL_speednode_0021'
+  - '[140ms] NL_speednode_0022'
+  - '[140ms] 🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
+  - '[140ms] 🇳🇱NL_11|3.2MB/s'
+  - '[141ms] FR_speednode_0007'
+  - '[141ms] 🇫🇷FR_2|3.6MB/s'
+  - '[142ms] 🏳[www.v2nodes.com] ss- #3'
+  - '[142ms] 🇳🇱NL_1|1.2MB/s'
+  - '[142ms] 🇫🇷[www.v2nodes.com] vless-FR-1...'
+  - '[142ms] 🇬🇧[www.v2nodes.com] ss-GB-1615...'
+  - '[144ms] 🇰🇷[www.v2nodes.com] vless-KR-1...'
+  - '[144ms] 🏳[www.v2nodes.com] vless- #8'
+  - '[144ms] 🇫🇷[www.v2nodes.com] ss-FR-1616...'
+  - '[145ms] 🇳🇱NL_15|3.5MB/s'
+  - '[145ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  - '[146ms] BE_speednode_0001'
+  - '[146ms] 🇧🇪BE_1|2.8MB/s'
+  - '[146ms] 🇫🇷[www.v2nodes.com] ss-FR-1615...'
+  - '[146ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
+  - '[147ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  - '[147ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  - '[147ms] 🇺🇸[www.v2nodes.com] ss-US-1620...'
+  - '[148ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+  - '[148ms] 🇩🇪DE_5|1.2MB/s'
+  - '[148ms] DK_speednode_0005'
+  - '[148ms] 🇩🇪DE_4|2.1MB/s'
+  - '[149ms] 🇩🇪DE_3|2.5MB/s'
+  - '[150ms] 🇨🇿CZ_1|3.4MB/s'
+  - '[150ms] DK_speednode_0004'
+  - '[151ms] 🇬🇧[www.v2nodes.com] ss-GB-9184...'
+  - '[151ms] 🏳[www.v2nodes.com] ss- #4'
+  - '[151ms] DE_speednode_0003'
+  - '[152ms] 🏳[www.v2nodes.com] vless- #5'
+  - '[152ms] 🇩🇪[www.v2nodes.com] ss-DE-1592...'
+  - '[152ms] 🇩🇪DE_1|2.2MB/s'
+  - '[153ms] 🇩🇪[www.v2nodes.com] ss-DE-1622...'
+  - '[153ms] 🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  - '[154ms] 🇩🇪 德国 | DEU #1'
+  - '[154ms] 🇫🇮[www.v2nodes.com] ss-FI-1621...'
+  - '[154ms] 🇳🇱[www.v2nodes.com] ss-NL-1564...'
+  - '[154ms] 🇩🇪[www.v2nodes.com] ss-DE-1608...'
+  - '[155ms] 🏳[www.v2nodes.com] ss-'
+  - '[155ms] 🏳[www.v2nodes.com] vless- #4'
+  - '[155ms] 🇩🇪DE_9|2.6MB/s'
+  - '[156ms] DK_speednode_0006'
+  - '[156ms] 德国-003 |773KB/s|GPT|YT-DE|NF'
+  - '[156ms] 🇸🇪SE_1|1.6MB/s'
+  - '[156ms] 🇫🇮[www.v2nodes.com] vless-FI-1... #1'
+  - '[156ms] 🇺🇸[www.v2nodes.com] vless-US-1... #4'
+  - '[157ms] 🇮🇹[www.v2nodes.com] ss-IT-1597...'
+  - '[157ms] 🇸🇪[www.v2nodes.com] vless-SE-1...'
+  - '[157ms] 🇳🇱[www.v2nodes.com] ss-NL-1510...'
+  - '[157ms] 🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
+  - '[157ms] 🇩🇪[www.v2nodes.com] ss-DE-1624...'
+  - '[158ms] 🇨🇿CZ_1|1.2MB/s'
+  - '[158ms] 🇨🇭[www.v2nodes.com] ss-CH-1616...'
+  - '[159ms] 🇳🇱NL_10|3.8MB/s'
+  - '[159ms] 🇳🇱NL_5|2.7MB/s'
+  - '[159ms] 🇳🇱NL_9|2.6MB/s'
+  - '[159ms] 🇳🇱NL_13|3.5MB/s'
+  - '[159ms] 🇨🇿[www.v2nodes.com] vless-CZ-8...'
+  - '[159ms] NL_speednode_0014'
+  - '[159ms] NL_speednode_0017'
+  - '[160ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - '[160ms] NL_speednode_0016'
+  - '[160ms] 🇳🇱NL_12|2.5MB/s'
+  - '[160ms] 🇯🇵JP_2|2.0MB/s'
+  - '[160ms] 🇸🇬[www.v2nodes.com] ss-SG-1615...'
+  - '[160ms] 🇳🇱NL_8|3.8MB/s'
+  - '[160ms] 🇨🇿CZ_2|2.8MB/s'
+  - '[160ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  - '[160ms] 🇮🇹 意大利 | ITA #1'
+  - '[160ms] 🇮🇹 意大利 | ITA #4'
+  - '[160ms] NL_speednode_0018'
+  - '[161ms] 🇮🇹 意大利 | ITA #6'
+  - '[161ms] 🇮🇹IT_7|1.6MB/s'
+  - '[161ms] 🏳[www.v2nodes.com] vless- #11'
+  - '[161ms] 🇮🇹IT_8|3.0MB/s'
+  - '[162ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  - '[162ms] Telegram@vpnjey #1'
+  - '[162ms] 🇮🇹IT_2|2.9MB/s'
+  - '[162ms] 意大利 - 米兰 - 8'
+  - '[162ms] 🇮🇹 意大利 | ITA #3'
+  - '[162ms] 🇮🇹 意大利 | ITA #2'
+  - '[162ms] 意大利 - 米兰 - 7'
+  - '[162ms] NL_speednode_0019'
+  - '[162ms] 🇮🇹 意大利 | ITA #8'
+  - '[162ms] 🇮🇹 意大利 | ITA #10'
+  - '[162ms] 🇮🇹 意大利 | ITA #9'
+  - '[162ms] 🇮🇹IT_1|2.4MB/s'
+  - '[162ms] 🇮🇹IT_4|3.6MB/s'
+  - '[162ms] 🇮🇹 意大利 | ITA #7'
+  - '[163ms] 🇮🇹 意大利 | ITA #5'
+  - '[164ms] 🇪🇸[www.v2nodes.com] ss-ES-1443...'
+  - '[164ms] 🇦🇹[www.v2nodes.com] ss-AT-1595...'
+  - '[165ms] 🏳[www.v2nodes.com] vless- #10'
+  - '[165ms] 🇸🇪[www.v2nodes.com] ss-SE-1615...'
+  - '[165ms] 意大利 - 米兰 - 5'
+  - '[166ms] 意大利 - 米兰 - 2'
+  - '[166ms] BR_speednode_0002'
+  - '[166ms] 🇮🇹IT_5|3.7MB/s'
+  - '[166ms] 意大利 - 米兰 - 6'
+  - '[166ms] 🇨🇭[www.v2nodes.com] ss-CH-1615...'
+  - '[166ms] 🇲🇾[www.v2nodes.com] trojan-MY-...'
+  - '[167ms] 🇱🇹LT_1|3.3MB/s'
+  - '[167ms] 🏳[www.v2nodes.com] vless- #2'
+  - '[169ms] 意大利 - 米兰 - 3'
+  - '[169ms] 🇮🇹IT_6|4.0MB/s'
+  - '[169ms] 🇮🇹IT_3|2.9MB/s'
+  - '[170ms] 意大利 - 米兰 - 1'
+  - '[170ms] 🏳[www.v2nodes.com] vless- #1'
+  - '[171ms] 意大利 - 米兰 - 4'
+  - '[172ms] 🇮🇩ID_1|1.6MB/s'
+  - '[173ms] 🇷🇴RO_13|2.7MB/s'
+  - '[173ms] 🇧🇾[www.v2nodes.com] vless-BY-1...'
+  - '[174ms] 🇷🇴RO_11|3.9MB/s'
+  - '[174ms] 🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  - '[175ms] 🇱🇻LV_1|1.2MB/s'
+  - '[175ms] RO_speednode_0024'
+  - '[177ms] 🇷🇴RO_8|3.1MB/s'
+  - '[178ms] 🇵🇱PL_1|4.8MB/s'
+  - '[178ms] 🇦🇺AU_1|1.3MB/s'
+  - '[179ms] 🇷🇴RO_2|2.2MB/s'
+  - '[181ms] 🇳🇱NL_4|1.7MB/s'
+  - '[181ms] 🇷🇺[www.v2nodes.com] ss-RU-1163...'
+  - '[181ms] 🇷🇴RO_10|1.2MB/s'
+  - '[181ms] 🇷🇴RO_3|2.0MB/s'
+  - '[181ms] 🇷🇴RO_5|1.1MB/s'
+  - '[183ms] Telegram:@v2rayng3'
+  - '[184ms] 🇷🇴RO_4|3.0MB/s'
+  - '[184ms] 🇩🇪 德国 | DEU #5'
+  - '[185ms] 🇺🇸 美国 | USA #4'
+  - '[187ms] 🇦🇱[www.v2nodes.com] ss-AL-1490...'
+  - '[187ms] 🇹🇭TH_1|2.2MB/s'
+  - '[187ms] 🇷🇴RO_6|3.3MB/s'
+  - '[190ms] 🇨🇾[www.v2nodes.com] vless-CY-1...'
+  - '[190ms] 🇷🇴RO_1|1.1MB/s'
+  - '[191ms] 🇷🇴RO_12|3.4MB/s'
+  - '[191ms] 🇷🇴RO_9|2.6MB/s'
+  - '[212ms] 🇧🇾[www.v2nodes.com] vless-BY-1... #1'
+  - '[217ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #11'
+  - '[221ms] 🇷🇴RO_7|1.3MB/s'
+  - '[223ms] 🇮🇳[www.v2nodes.com] vless-IN-1...'
+  - '[224ms] 🇩🇪DE_6|3.0MB/s'
+  - '[228ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #9'
+  - '[230ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #7'
+  - '[237ms] 🇱🇻[www.v2nodes.com] vless-LV-1...'
+  - '[242ms] 🏳[www.v2nodes.com] vless- #9'
+  - '[244ms] 🇦🇪[www.v2nodes.com] vless-AE-1...'
+  - '[244ms] 🇳🇬[www.v2nodes.com] ss-NG-1624...'
+  - '[245ms] 🇬🇧 英国 | GBR #1'
+  - '[246ms] 🏳[www.v2nodes.com] vless-'
+  - '[254ms] 🇯🇵[www.v2nodes.com] ss-JP-1544...'
+  - '[270ms] [VMess] 🇺🇸 美国 东北部七州电讯网'
+  - '[275ms] 🇿🇦[www.v2nodes.com] ss-ZA-1333...'
+  - '[279ms] 🇿🇦[www.v2nodes.com] ss-ZA-1336...'
+  - '[289ms] 🇸🇬[www.v2nodes.com] vless-SG-4...'
+  - '[338ms] undefined - undefined - 1'
+  - '[341ms] 🇩🇪 德国 | DEU #6'
+  - '[364ms] 🇩🇪 德国 | DEU 6'
+  - '[374ms] 🇺🇸[www.v2nodes.com] vless-US-1...'
+  - '[375ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  - '[381ms] 🇬🇧 英国 | GBR #2'
+  - '[410ms] 🇮🇹 意大利 | ITA #12'
+  - '[425ms] 🇮🇹 意大利 | ITA 12'
+  - '[458ms] 韩国-008 |4.2MB/s|GPT⁺|YT-KR|NF|D+'
+  - '[493ms] 🇩🇪[www.v2nodes.com] vless-DE-1...'
+  - '[862ms] 🇷🇺[www.v2nodes.com] vless-RU-1... #1'
+  - '[1098ms] 🇬🇧[www.v2nodes.com] vless-GB-1...'
+  - '[1179ms] 🇰🇷[www.v2nodes.com] ss-KR-1624...'
+  - '[4484ms] 🇷🇺RU_1|3.3MB/s'
 - name: 🌐 突破锁区
   type: select
   proxies:
@@ -3236,245 +3408,242 @@ proxy-groups:
   - 🇰🇷 韩国
   - 🇬🇧 英国
   - 🇩🇪 德国
+  - 🇫🇷 法国
+  - 🇷🇺 俄罗斯
   - 🇨🇦 加拿大
   - 🇦🇺 澳大利亚
-  - 🇮🇳 印度
 - name: 🇯🇵 日本
   type: select
   proxies:
-  - '[11ms] 🇯🇵[www.v2nodes.com] vless-JP-1... #1'
-  - '[142ms] 🇯🇵[www.v2nodes.com] ss-JP-1624...'
-  - '[146ms] VMESS-美国>日本-NF解锁日本地区非自制剧-ChatGPT-YouTube-t1.620720.xyz:8443'
-  - '[149ms] 日本-003 |689KB/s'
+  - '[39ms] VMESS-美国>日本-NF解锁日本地区非自制剧-ChatGPT-YouTube-t1.620720.xyz:8443'
+  - '[80ms] 🇯🇵 日本 | JPN #1'
+  - '[98ms] 🇯🇵[www.v2nodes.com] vless-JP-1... #1'
+  - '[103ms] 🇯🇵[www.v2nodes.com] ss-JP-1624...'
+  - '[105ms] 日本-003 |689KB/s'
+  - '[113ms] 🇯🇵JP_1|3.6MB/s'
+  - '[160ms] 🇯🇵JP_2|2.0MB/s'
+  - '[254ms] 🇯🇵[www.v2nodes.com] ss-JP-1544...'
 - name: 🇺🇸 美国
   type: select
   proxies:
-  - '[1ms] 🇺🇸[www.v2nodes.com] ss-US-1615... #1'
-  - '[2ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_1'
-  - '[2ms] US_speednode_0027'
-  - '[2ms] 🇺🇸US_10|1.0MB/s'
-  - '[2ms] 🇺🇸US_3|2.9MB/s'
-  - '[3ms] 美国-002 |1.9MB/s|GPT|YT-GB|NF|D+'
-  - '[4ms] 德国-002 |1.4MB/s|GPT|YT-US|NF|D+|GM'
-  - '[8ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-209.126.84.189:443'
-  - '[12ms] VMESS-未知>美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-hgtrojan.zabc.net:2083'
-  - '[19ms] SS-美国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-23.95.76.59:990'
-  - '[19ms] 🇺🇸US_6|1.3MB/s'
-  - '[24ms] SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-23.95.75.146:443'
-  - '[26ms] 🇺🇸 美国 | USA #14'
-  - '[27ms] [VMess] 🇺🇸 _US_美国_5'
-  - '[44ms] 🇺🇸US_4|1.4MB/s'
-  - '[46ms] 🇺🇸[www.v2nodes.com] ss-US-1615...'
-  - '[46ms] SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080'
-  - '[47ms] 🇺🇸 美国 | USA #12'
-  - '[51ms] 🇺🇸 美国 | USA #9'
-  - '[51ms] VMESS-美国>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-support.zoom.us:8080'
-  - '[53ms] 🇺🇸 美国 | USA #5'
-  - '[54ms] 🇺🇸 美国 | USA #4'
-  - '[54ms] 🇺🇸 美国 | USA #18'
-  - '[57ms] 🇺🇸US_5|2.5MB/s'
-  - '[58ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c14.waimaojd.com:443'
-  - '[59ms] 🇺🇸US_11|2.8MB/s'
-  - '[60ms] 🇺🇸 美国 | USA #7'
-  - '[62ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c01.waimaojd.com:443'
-  - '[65ms] 🇺🇸 美国 | USA #2'
-  - '[69ms] 🇺🇸US_9|2.3MB/s'
-  - '[82ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c04.waimaojd.com:443'
-  - '[86ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c07.waimaojd.com:443'
-  - '[92ms] 🇺🇸[www.v2nodes.com] ss-US-1620...'
-  - '[105ms] 🇺🇸 美国 | USA #17'
-  - '[105ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_2'
-  - '[107ms] 🇺🇸 美国 | USA #13'
-  - '[109ms] 🇺🇸US_7|1.2MB/s'
-  - '[128ms] 🇺🇸US_2|2.8MB/s'
-  - '[135ms] 🇺🇸 美国 | USA #10'
-  - '[160ms] 🇺🇸 美国 | USA #15'
-  - '[187ms] 🇺🇸 美国 | USA #1'
-  - '[236ms] 🇺🇸 美国 | USA #6'
-  - '[261ms] [VMess] 🇺🇸 美国 东北部七州电讯网'
-  - '[264ms] 🇺🇸 美国 | USA #8'
-  - '[273ms] 🇺🇸 美国 | USA #3'
-  - '[693ms] 🇺🇸 美国 | USA 5'
+  - '[5ms] US_speednode_0027'
+  - '[5ms] 🇺🇸US_1|1.0MB/s'
+  - '[6ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_1'
+  - '[6ms] [VMess] 🇮🇳 _US_美国->🇮🇳_IN_印度_2'
+  - '[6ms] [VMess] 🇺🇸 _US_美国_5'
+  - '[7ms] 美国-002 |1.9MB/s|GPT|YT-GB|NF|D+'
+  - '[9ms] 德国-002 |1.4MB/s|GPT|YT-US|NF|D+|GM'
+  - '[25ms] 🇺🇸[www.v2nodes.com] ss-US-1615...'
+  - '[29ms] 🇺🇸US_4|2.3MB/s'
+  - '[29ms] 🇺🇸US_11|3.1MB/s'
+  - '[29ms] 🇺🇸US_13|1.9MB/s'
+  - '[29ms] 🇺🇸US_7|1.4MB/s'
+  - '[29ms] SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080'
+  - '[29ms] 🇺🇸US_18|3.3MB/s'
+  - '[29ms] 🇺🇸US_12|2.5MB/s'
+  - '[30ms] 🇺🇸US_6|1.4MB/s'
+  - '[30ms] 🇺🇸US_5|1.7MB/s'
+  - '[30ms] 🇺🇸US_17|1.3MB/s'
+  - '[30ms] VMESS-美国>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-support.zoom.us:8080'
+  - '[31ms] 🇺🇸US_10|3.2MB/s'
+  - '[31ms] 🇺🇸US_16|2.8MB/s'
+  - '[36ms] 🇺🇸 美国 | USA #1'
+  - '[43ms] 🇺🇸US_15|2.9MB/s'
+  - '[47ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-209.126.84.189:443'
+  - '[50ms] 🇺🇸[www.v2nodes.com] ss-US-1615... #1'
+  - '[54ms] VMESS-未知>美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-hgtrojan.zabc.net:2083'
+  - '[57ms] 🇺🇸 美国 | USA #7'
+  - '[59ms] 🇺🇸[www.v2nodes.com] ss-US-1551...'
+  - '[59ms] 🇺🇸[www.v2nodes.com] ss-US-1539...'
+  - '[59ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c14.waimaojd.com:443'
+  - '[60ms] 🇺🇸 美国 | USA #6'
+  - '[62ms] SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-23.95.75.146:443'
+  - '[63ms] 🇺🇸US_9|3.3MB/s'
+  - '[63ms] SS-美国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-23.95.76.59:990'
+  - '[66ms] 🇺🇸 美国 | USA #5'
+  - '[67ms] 🇺🇸US_2|3.7MB/s'
+  - '[69ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c01.waimaojd.com:443'
+  - '[70ms] VMESS-美国-ChatGPT-TikTok-YouTube-cg1c04.waimaojd.com:443'
+  - '[77ms] VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c07.waimaojd.com:443'
+  - '[91ms] 🇺🇸US_2|2.8MB/s'
+  - '[94ms] 🇺🇸US_14|2.9MB/s'
+  - '[111ms] 🇺🇸[www.v2nodes.com] ss-US-1544...'
+  - '[147ms] 🇺🇸[www.v2nodes.com] ss-US-1620...'
+  - '[156ms] 🇺🇸[www.v2nodes.com] vless-US-1... #4'
+  - '[185ms] 🇺🇸 美国 | USA #4'
+  - '[270ms] [VMess] 🇺🇸 美国 东北部七州电讯网'
+  - '[374ms] 🇺🇸[www.v2nodes.com] vless-US-1...'
 - name: 🇸🇬 新加坡
   type: select
   proxies:
-  - '[1ms] 🇸🇬[www.v2nodes.com] vless-SG-1... #4'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-2... #2'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-2...'
-  - '[2ms] 🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  - '[9ms] 🇸🇬[www.v2nodes.com] vless-SG-8...'
-  - '[12ms] 🇸🇬[www.v2nodes.com] vless-SG-3... #1'
-  - '[19ms] 🇸🇬[www.v2nodes.com] vless-SG-9...'
-  - '[192ms] 🇸🇬[www.v2nodes.com] vless-SG-9... #1'
-  - '[203ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  - '[203ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  - '[209ms] 🇸🇬[www.v2nodes.com] ss-SG-1615...'
+  - '[5ms] 🇸🇬[www.v2nodes.com] vless-SG-3...'
+  - '[5ms] 🇸🇬[www.v2nodes.com] vless-SG-9...'
+  - '[6ms] 🇸🇬[www.v2nodes.com] vless-SG-2...'
+  - '[9ms] 🇸🇬[www.v2nodes.com] trojan-SG-...'
+  - '[14ms] 🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+  - '[22ms] 🇸🇬[www.v2nodes.com] vless-SG-8...'
+  - '[37ms] 🇸🇬[www.v2nodes.com] vless-SG #4'
+  - '[41ms] 🇸🇬[www.v2nodes.com] vless-SG-7...'
+  - '[160ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - '[160ms] 🇸🇬[www.v2nodes.com] ss-SG-1615...'
+  - '[162ms] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  - '[289ms] 🇸🇬[www.v2nodes.com] vless-SG-4...'
 - name: 🇰🇷 韩国
   type: select
   proxies:
-  - '[190ms] 🇰🇷[www.v2nodes.com] vless-KR-1...'
-  - '[487ms] 韩国-008 |4.2MB/s|GPT⁺|YT-KR|NF|D+'
-  - '[1186ms] 韩国-007 |821KB/s'
+  - '[121ms] 韩国-007 |821KB/s'
+  - '[144ms] 🇰🇷[www.v2nodes.com] vless-KR-1...'
+  - '[458ms] 韩国-008 |4.2MB/s|GPT⁺|YT-KR|NF|D+'
+  - '[1179ms] 🇰🇷[www.v2nodes.com] ss-KR-1624...'
 - name: 🇬🇧 英国
   type: select
   proxies:
-  - '[86ms] 🇬🇧[www.v2nodes.com] ss-GB-1615...'
-  - '[90ms] 🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
-  - '[94ms] 🇬🇧[www.v2nodes.com] ss-GB-1616...'
-  - '[95ms] 🇬🇧[www.v2nodes.com] ss-GB-9184...'
-  - '[98ms] 🇬🇧GB_2|2.3MB/s'
-  - '[99ms] GB_speednode_0008'
-  - '[99ms] 🇬🇧[www.v2nodes.com] ss-GB-1247...'
-  - '[124ms] 🇬🇧GB_3|1.2MB/s'
+  - '[137ms] 🇬🇧GB_1|2.8MB/s'
+  - '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  - '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1247...'
+  - '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1602...'
+  - '[138ms] 🇬🇧[www.v2nodes.com] ss-GB-1616...'
+  - '[139ms] GB_speednode_0008'
+  - '[142ms] 🇬🇧[www.v2nodes.com] ss-GB-1615...'
+  - '[151ms] 🇬🇧[www.v2nodes.com] ss-GB-9184...'
+  - '[245ms] 🇬🇧 英国 | GBR #1'
+  - '[381ms] 🇬🇧 英国 | GBR #2'
+  - '[1098ms] 🇬🇧[www.v2nodes.com] vless-GB-1...'
 - name: 🇩🇪 德国
   type: select
   proxies:
-  - '[2ms] 🏳[www.v2nodes.com] trojan-'
-  - '[2ms] 🇩🇪DE_2|2.1MB/s'
-  - '[2ms] 🇩🇪DE_9|2.0MB/s'
-  - '[11ms] 🇩🇪DE_6|3.1MB/s'
-  - '[19ms] 🇩🇪DE_4|1.2MB/s'
-  - '[19ms] 🇩🇪DE_18|3.2MB/s'
-  - '[19ms] 🇩🇪DE_17|2.9MB/s'
-  - '[19ms] 🇨🇦[www.v2nodes.com] trojan-CA-...'
-  - '[20ms] 🇩🇪DE_7|2.4MB/s'
-  - '[22ms] 🇩🇪DE_11|3.6MB/s'
-  - '[22ms] 🇨🇦[www.v2nodes.com] ss-CA-1538...'
-  - '[22ms] 🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
-  - '[23ms] 🇨🇦[www.v2nodes.com] ss-CA-1558...'
-  - '[23ms] 🇨🇦[www.v2nodes.com] ss-CA-1546...'
-  - '[24ms] 🇨🇦[www.v2nodes.com] ss-CA-1545...'
-  - '[25ms] 🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
-  - '[25ms] 🇨🇦[www.v2nodes.com] ss-CA-1557...'
-  - '[31ms] 🇨🇦[www.v2nodes.com] ss-CA-1559...'
-  - '[45ms] 🏳[www.v2nodes.com] ss- #12'
-  - '[48ms] 🏳[www.v2nodes.com] vless- #9'
-  - '[88ms] IE_speednode_0009'
-  - '[90ms] 🏳[www.v2nodes.com] ss- #6'
-  - '[93ms] IE_speednode_0010'
-  - '[95ms] 🏳[www.v2nodes.com] ss- #3'
-  - '[96ms] 🏳[www.v2nodes.com] ss- #5'
-  - '[97ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  - '[98ms] 🇳🇱[www.v2nodes.com] vless-NL-1...'
-  - '[98ms] 🏳[www.v2nodes.com] ss- #7'
-  - '[99ms] 🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  - '[100ms] NL_speednode_0016'
-  - '[100ms] 🇫🇷[www.v2nodes.com] ss-FR-1616...'
-  - '[100ms] NL_speednode_0015'
-  - '[101ms] NL_speednode_0014'
-  - '[101ms] 🇩🇪DE_16|3.2MB/s'
-  - '[102ms] NL_speednode_0021'
-  - '[102ms] NL_speednode_0020'
-  - '[102ms] 🇳🇱[www.v2nodes.com] ss-NL-1614...'
-  - '[102ms] FR_speednode_0007'
-  - '[103ms] NL_speednode_0022'
-  - '[103ms] 🇨🇿[www.v2nodes.com] vless-CZ-1...'
-  - '[103ms] 🏳[www.v2nodes.com] ss- #2'
-  - '[103ms] 🏳[www.v2nodes.com] ss- #4'
-  - '[104ms] NL_speednode_0019'
-  - '[104ms] DK_speednode_0006'
-  - '[104ms] NL_speednode_0017'
-  - '[104ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #3'
-  - '[105ms] NL_speednode_0018'
-  - '[105ms] 🇫🇷[www.v2nodes.com] ss-FR-1615...'
-  - '[106ms] BE_speednode_0001'
-  - '[106ms] 🇳🇱[www.v2nodes.com] ss-NL-1618...'
-  - '[106ms] 🇳🇱[www.v2nodes.com] ss-NL-1451...'
-  - '[108ms] 🇩🇪 德国 | DEU 11'
-  - '[109ms] DK_speednode_0004'
-  - '[109ms] DK_speednode_0005'
-  - '[109ms] 🇳🇱[www.v2nodes.com] ss-NL-1400...'
-  - '[110ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #2'
-  - '[110ms] 🇩🇪DE_3|1.1MB/s'
-  - '[110ms] DE_speednode_0003'
-  - '[112ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #4'
-  - '[112ms] 🇨🇭[www.v2nodes.com] ss-CH-1616...'
-  - '[112ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #5'
-  - '[113ms] 🇳🇱[www.v2nodes.com] ss-NL-1564...'
-  - '[113ms] 🏳[www.v2nodes.com] vless- #4'
-  - '[113ms] 🇳🇱[www.v2nodes.com] ss-NL-1452... #1'
-  - '[114ms] 🇩🇪DE_1|1.3MB/s'
-  - '[114ms] 🇩🇪[www.v2nodes.com] vless-DE-1...'
-  - '[114ms] 🇨🇭[www.v2nodes.com] ss-CH-1615...'
-  - '[114ms] 🇩🇪 德国 | DEU #11'
-  - '[114ms] 德国-003 |773KB/s|GPT|YT-DE|NF'
-  - '[114ms] BR_speednode_0002'
-  - '[115ms] 🇩🇪[www.v2nodes.com] ss-DE-1622...'
-  - '[116ms] 🇫🇮[www.v2nodes.com] ss-FI-1621...'
-  - '[117ms] 🇦🇹[www.v2nodes.com] ss-AT-1614...'
-  - '[117ms] 🇳🇱[www.v2nodes.com] ss-NL-1510...'
-  - '[117ms] 🇩🇪DE_3|3.1MB/s'
-  - '[119ms] 🇦🇹[www.v2nodes.com] ss-AT-1595...'
-  - '[119ms] 🇮🇹[www.v2nodes.com] ss-IT-1597...'
-  - '[124ms] 🇸🇪[www.v2nodes.com] vless-SE-1...'
-  - '[125ms] 🇫🇮[www.v2nodes.com] vless-FI-1... #1'
-  - '[126ms] 🇸🇪[www.v2nodes.com] ss-SE-1615...'
-  - '[126ms] 🇨🇿[www.v2nodes.com] vless-CZ-8...'
-  - '[128ms] 🏳[www.v2nodes.com] ss- #1'
-  - '[132ms] 🇩🇪DE_5|2.3MB/s'
-  - '[132ms] 🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - '[133ms] 🇷🇺[www.v2nodes.com] ss-RU-1163...'
-  - '[133ms] 🇫🇷[www.v2nodes.com] vless-FR-1...'
-  - '[133ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - '[134ms] 🇪🇬[www.v2nodes.com] ss-EG-1599...'
-  - '[135ms] RO_speednode_0024'
-  - '[135ms] 🇧🇾[www.v2nodes.com] vless-BY-1... #1'
-  - '[135ms] 🇧🇾[www.v2nodes.com] vless-BY-1...'
-  - '[136ms] 🇦🇱[www.v2nodes.com] ss-AL-1490...'
-  - '[141ms] 🇫🇷[www.v2nodes.com] vless-FR-1... #4'
-  - '[142ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
-  - '[142ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #6'
-  - '[143ms] 🇩🇪 德国 | DEU #10'
-  - '[147ms] 🏳[www.v2nodes.com] vless- #8'
-  - '[148ms] 🏳[www.v2nodes.com] vless- #7'
-  - '[148ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #5'
-  - '[154ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #2'
-  - '[162ms] 🏳[www.v2nodes.com] ss- #11'
-  - '[165ms] 🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
-  - '[172ms] 🇩🇪[www.v2nodes.com] ss-DE-1592...'
-  - '[174ms] 🇦🇪[www.v2nodes.com] vless-AE-1...'
-  - '[183ms] 🇦🇪[www.v2nodes.com] vless-AE-1... #1'
-  - '[193ms] 🇮🇳[www.v2nodes.com] vless-IN-1...'
-  - '[194ms] 🇱🇻[www.v2nodes.com] vless-LV-1...'
-  - '[208ms] 🏳[www.v2nodes.com] vless- #5'
-  - '[209ms] 🇲🇾[www.v2nodes.com] trojan-MY-...'
-  - '[230ms] 🇿🇦[www.v2nodes.com] ss-ZA-1333...'
-  - '[236ms] 🏳[www.v2nodes.com] ss- #13'
-  - '[241ms] 🏳[www.v2nodes.com] vless-'
-  - '[251ms] 🇸🇦[www.v2nodes.com] vless-SA-1...'
-  - '[355ms] 🇷🇺[www.v2nodes.com] vless-RU-1... #2'
-  - '[371ms] 🇫🇮[www.v2nodes.com] trojan-FI-...'
-  - '[564ms] undefined - undefined - 1'
-  - '[600ms] 🏳[www.v2nodes.com] vless- #1'
-  - '[702ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #4'
-  - '[1156ms] 🇫🇷[www.v2nodes.com] vless-FR-1... #1'
-  - '[1176ms] 🏳[www.v2nodes.com] ss-'
-  - '[1177ms] 🇩🇪[www.v2nodes.com] ss-DE-1608...'
+  - '[5ms] 🇩🇪DE_2|4.4MB/s'
+  - '[5ms] 🏳[www.v2nodes.com] vless- #13'
+  - '[5ms] 🇩🇪DE_8|3.5MB/s'
+  - '[6ms] 🇫🇮[www.v2nodes.com] vless-FI-1... #2'
+  - '[7ms] 🇱🇰[www.v2nodes.com] vless-LK-7...'
+  - '[30ms] 🏳[www.v2nodes.com] ss- #6'
+  - '[47ms] 🏳[www.v2nodes.com] vless- #12'
+  - '[57ms] 🇩🇪DE_7|3.3MB/s'
+  - '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1559...'
+  - '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1546...'
+  - '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
+  - '[65ms] 🇨🇦[www.v2nodes.com] ss-CA-1545...'
+  - '[65ms] 🏳[www.v2nodes.com] ss- #1'
+  - '[66ms] 🇨🇦[www.v2nodes.com] ss-CA-1558...'
+  - '[69ms] 🇨🇦[www.v2nodes.com] ss-CA-1538...'
+  - '[106ms] 🇨🇦[www.v2nodes.com] ss-CA-1557...'
+  - '[124ms] IE_speednode_0010'
+  - '[136ms] IE_speednode_0009'
+  - '[137ms] 🇨🇿[www.v2nodes.com] vless-CZ-1...'
+  - '[138ms] 🇳🇱[www.v2nodes.com] ss-NL-1614...'
+  - '[139ms] 🇳🇱[www.v2nodes.com] ss-NL-1618...'
+  - '[140ms] NL_speednode_0020'
+  - '[140ms] NL_speednode_0015'
+  - '[140ms] NL_speednode_0021'
+  - '[140ms] NL_speednode_0022'
+  - '[140ms] 🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
+  - '[141ms] FR_speednode_0007'
+  - '[142ms] 🏳[www.v2nodes.com] ss- #3'
+  - '[142ms] 🇫🇷[www.v2nodes.com] vless-FR-1...'
+  - '[144ms] 🏳[www.v2nodes.com] vless- #8'
+  - '[144ms] 🇫🇷[www.v2nodes.com] ss-FR-1616...'
+  - '[145ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  - '[146ms] BE_speednode_0001'
+  - '[146ms] 🇫🇷[www.v2nodes.com] ss-FR-1615...'
+  - '[146ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
+  - '[147ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  - '[147ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  - '[148ms] 🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+  - '[148ms] 🇩🇪DE_5|1.2MB/s'
+  - '[148ms] DK_speednode_0005'
+  - '[148ms] 🇩🇪DE_4|2.1MB/s'
+  - '[149ms] 🇩🇪DE_3|2.5MB/s'
+  - '[150ms] DK_speednode_0004'
+  - '[151ms] 🏳[www.v2nodes.com] ss- #4'
+  - '[151ms] DE_speednode_0003'
+  - '[152ms] 🏳[www.v2nodes.com] vless- #5'
+  - '[152ms] 🇩🇪[www.v2nodes.com] ss-DE-1592...'
+  - '[152ms] 🇩🇪DE_1|2.2MB/s'
+  - '[153ms] 🇩🇪[www.v2nodes.com] ss-DE-1622...'
+  - '[153ms] 🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  - '[154ms] 🇩🇪 德国 | DEU #1'
+  - '[154ms] 🇫🇮[www.v2nodes.com] ss-FI-1621...'
+  - '[154ms] 🇳🇱[www.v2nodes.com] ss-NL-1564...'
+  - '[154ms] 🇩🇪[www.v2nodes.com] ss-DE-1608...'
+  - '[155ms] 🏳[www.v2nodes.com] ss-'
+  - '[155ms] 🏳[www.v2nodes.com] vless- #4'
+  - '[155ms] 🇩🇪DE_9|2.6MB/s'
+  - '[156ms] DK_speednode_0006'
+  - '[156ms] 德国-003 |773KB/s|GPT|YT-DE|NF'
+  - '[156ms] 🇫🇮[www.v2nodes.com] vless-FI-1... #1'
+  - '[157ms] 🇮🇹[www.v2nodes.com] ss-IT-1597...'
+  - '[157ms] 🇸🇪[www.v2nodes.com] vless-SE-1...'
+  - '[157ms] 🇳🇱[www.v2nodes.com] ss-NL-1510...'
+  - '[157ms] 🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
+  - '[157ms] 🇩🇪[www.v2nodes.com] ss-DE-1624...'
+  - '[158ms] 🇨🇭[www.v2nodes.com] ss-CH-1616...'
+  - '[159ms] 🇨🇿[www.v2nodes.com] vless-CZ-8...'
+  - '[159ms] NL_speednode_0014'
+  - '[159ms] NL_speednode_0017'
+  - '[160ms] NL_speednode_0016'
+  - '[160ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  - '[160ms] NL_speednode_0018'
+  - '[161ms] 🏳[www.v2nodes.com] vless- #11'
+  - '[162ms] NL_speednode_0019'
+  - '[164ms] 🇪🇸[www.v2nodes.com] ss-ES-1443...'
+  - '[164ms] 🇦🇹[www.v2nodes.com] ss-AT-1595...'
+  - '[165ms] 🏳[www.v2nodes.com] vless- #10'
+  - '[165ms] 🇸🇪[www.v2nodes.com] ss-SE-1615...'
+  - '[166ms] BR_speednode_0002'
+  - '[166ms] 🇨🇭[www.v2nodes.com] ss-CH-1615...'
+  - '[166ms] 🇲🇾[www.v2nodes.com] trojan-MY-...'
+  - '[167ms] 🏳[www.v2nodes.com] vless- #2'
+  - '[170ms] 🏳[www.v2nodes.com] vless- #1'
+  - '[173ms] 🇧🇾[www.v2nodes.com] vless-BY-1...'
+  - '[174ms] 🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  - '[175ms] RO_speednode_0024'
+  - '[181ms] 🇷🇺[www.v2nodes.com] ss-RU-1163...'
+  - '[184ms] 🇩🇪 德国 | DEU #5'
+  - '[187ms] 🇦🇱[www.v2nodes.com] ss-AL-1490...'
+  - '[190ms] 🇨🇾[www.v2nodes.com] vless-CY-1...'
+  - '[212ms] 🇧🇾[www.v2nodes.com] vless-BY-1... #1'
+  - '[217ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #11'
+  - '[223ms] 🇮🇳[www.v2nodes.com] vless-IN-1...'
+  - '[224ms] 🇩🇪DE_6|3.0MB/s'
+  - '[228ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #9'
+  - '[230ms] 🇳🇱[www.v2nodes.com] vless-NL-1... #7'
+  - '[237ms] 🇱🇻[www.v2nodes.com] vless-LV-1...'
+  - '[242ms] 🏳[www.v2nodes.com] vless- #9'
+  - '[244ms] 🇦🇪[www.v2nodes.com] vless-AE-1...'
+  - '[244ms] 🇳🇬[www.v2nodes.com] ss-NG-1624...'
+  - '[246ms] 🏳[www.v2nodes.com] vless-'
+  - '[275ms] 🇿🇦[www.v2nodes.com] ss-ZA-1333...'
+  - '[279ms] 🇿🇦[www.v2nodes.com] ss-ZA-1336...'
+  - '[338ms] undefined - undefined - 1'
+  - '[341ms] 🇩🇪 德国 | DEU #6'
+  - '[364ms] 🇩🇪 德国 | DEU 6'
+  - '[375ms] 🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  - '[493ms] 🇩🇪[www.v2nodes.com] vless-DE-1...'
+  - '[862ms] 🇷🇺[www.v2nodes.com] vless-RU-1... #1'
 - name: 🇫🇷 法国
   type: select
   proxies:
-  - REJECT
+  - '[141ms] 🇫🇷FR_2|3.6MB/s'
 - name: 🇷🇺 俄罗斯
   type: select
   proxies:
-  - REJECT
+  - '[4484ms] 🇷🇺RU_1|3.3MB/s'
 - name: 🇨🇦 加拿大
   type: select
   proxies:
-  - '[15ms] 🇨🇦CA_1|1000KB/s'
-  - '[21ms] SS-阿塞拜疆-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-45.154.204.7:990'
-  - '[29ms] 🇨🇦CA_2|2.4MB/s'
+  - '[29ms] 🇨🇦 加拿大 | CAN #1'
+  - '[65ms] SS-阿塞拜疆-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-45.154.204.7:990'
+  - '[66ms] VMESS-加拿大-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-51.79.102.253:80'
 - name: 🇦🇺 澳大利亚
   type: select
   proxies:
-  - '[32ms] VMESS-未知>澳大利亚-NF解锁澳大利亚自制剧-ChatGPT-TikTok-YouTube-sy4.620720.xyz:443'
+  - '[40ms] VMESS-未知>澳大利亚-NF解锁澳大利亚自制剧-ChatGPT-TikTok-YouTube-sy4.620720.xyz:443'
+  - '[178ms] 🇦🇺AU_1|1.3MB/s'
 - name: 🇮🇳 印度
   type: select
   proxies:
-  - '[130ms] 🇮🇳 印度 | IND #1'
-  - '[162ms] @OutlineReleasedKey #3'
+  - REJECT
 - name: 🇧🇷 巴西
   type: select
   proxies:
